@@ -927,3 +927,6 @@ body[data-screen="work"] .ad-free { display: none; }
 .deco-bgs .bg-auto.on { background: var(--sw); }
 #decoLayoutPane .crop-zoom, #decoSelRow .crop-zoom { margin: 8px 0 2px; }
 #decoShapeRow .text-row { margin-top: 8px; }
+
+/* 결과 카드가 길어져도 사진은 왼쪽 위(파일 이름 옆)에 둔다 */
+.photo-card > .photo-thumb { align-self: start; }

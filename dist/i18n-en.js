@@ -619,6 +619,7 @@ window.PhotoSokEN = {
     [/^(\d+)장 처리 완료\. 비교 후 저장해주세요\.$/, '$1 done. Compare, then save.'],
     [/^(\d+) \/ (\d+)장 처리 중$/, 'Processing $1 of $2'],
     [/^(\d+)페이지를 추가했어요\.$/, 'Added $1.'],
+    [/^(\d+)장을 추가했어요\.$/, 'Added $1.'],
     [/^(\d+)장을 (.+)에 저장했어요\.$/, (m, n, w) => 'Saved ' + n + ' to ' + window.PhotoSokEN.core(w) + '.'],
     [/^(\d+)장 저장, (\d+)장은 저장하지 못했어요\.$/, 'Saved $1; $2 failed.'],
     [/^(.+)에 저장했어요\.$/, (m, w) => 'Saved to ' + window.PhotoSokEN.core(w) + '.'],
