@@ -54,7 +54,9 @@ function render(){if($('queueLabel'))$('queueLabel').textContent=state.mode==='p
  const list=$('photoList');list.replaceChildren();let cropFrame=null;try{const o=options();if(o.exactWidth&&o.fit==='cover')cropFrame={w:o.exactWidth,h:o.exactHeight};}catch{}
  for(const item of state.items){
   const card=document.createElement('article');card.className='photo-card';
-  const img=document.createElement('img');img.className='photo-thumb';img.loading='lazy';img.decoding='async';img.width=76;img.height=76;img.src=item.outURL||item.url;img.alt='';img.onerror=()=>{img.style.visibility='hidden';};card.append(img);
+  const img=document.createElement('img');img.className='photo-thumb';img.loading='lazy';img.decoding='async';img.width=76;img.height=76;img.src=item.outURL||item.url;img.alt='';img.onerror=()=>{img.style.visibility='hidden';};
+  // 사진을 누르면 편집(꾸미기) 화면이 바로 열린다.
+  img.classList.add('photo-thumb-edit');img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','사진 편집하기');const openEdit=()=>{if(!state.busy)PhotoSokDeco.open(item);};img.onclick=openEdit;img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEdit();}};card.append(img);
   const detail=document.createElement('div');detail.className='photo-detail';const title=document.createElement('p');title.className='filename';title.textContent=itemTitle(item);title.title=itemTitle(item);detail.append(title);
   const status=document.createElement('p');status.className='photo-status';
   if(item.error){status.textContent=item.error;status.classList.add('error');}

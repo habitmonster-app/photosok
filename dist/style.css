@@ -897,3 +897,8 @@ body[data-screen="work"] .ad-free { display: none; }
 #decoDialog .deco-fonts button { flex: 0 0 74px; min-height: 58px; }
 #decoDialog .small-button { background: var(--subtle); color: var(--text); border: 1px solid var(--line); }
 #decoDialog .deco-curve { max-height: 150px; width: auto; max-width: 100%; margin: 0 auto; }
+
+/* 담은 사진: 사진을 누르면 편집 화면이 열린다 */
+.photo-thumb-edit { cursor: pointer; transition: transform .12s ease, opacity .12s ease; -webkit-tap-highlight-color: transparent; }
+.photo-thumb-edit:active { transform: scale(.94); opacity: .85; }
+.photo-thumb-edit:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }

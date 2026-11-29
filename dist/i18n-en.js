@@ -275,7 +275,7 @@ window.PhotoSokEN = {
     '페이지나 저장 조건을 바꿨어요. 다시 만들면 반영돼요.': 'Pages or settings changed. Make the PDF again to apply.',
     'PDF 저장하기': 'Save PDF', 'PDF 저장': 'Save PDF', 'PDF 바로 공유': 'Share PDF', '이전 PDF 저장': 'Save previous PDF', '이전 PDF 저장하기': 'Save previous PDF', '이전 PDF 공유': 'Share previous PDF',
     'PDF 만드는 중…': 'Making PDF…', '파일 준비 중…': 'Preparing file…',
-    '페이지 앞으로': 'Move page up', '페이지 뒤로': 'Move page down', '페이지 90도 회전': 'Rotate page 90°', '페이지 서류 보정': 'Fix document page', '페이지 삭제': 'Delete page',
+    '페이지 앞으로': 'Move page up', '페이지 뒤로': 'Move page down', '페이지 90도 회전': 'Rotate page 90°', '페이지 서류 보정': 'Fix document page', '페이지 삭제': 'Delete page', '사진 편집하기': 'Edit photo',
     '회전 ↻': 'Rotate ↻',
     '파일 형식': 'File type', 'PDF 한 개': 'One PDF', '전체 용량': 'Total size', '제한 용량': 'Size limit', '설정하지 않음': 'Not set', '페이지 수': 'Pages', 'PDF 처리': 'PDF mode',
     '기존 PDF 페이지 내용 유지': 'Existing PDF pages kept', '사진 페이지로 생성': 'Made from image pages', '위치·촬영정보': 'Location & camera info', '제외됨': 'Removed', '일괄 제거하지 않음': 'Not removed',
