@@ -437,6 +437,7 @@ window.PhotoSokEN = {
     // v1.20
     "공간 확보": "Free up space",
     "큰 사진 줄이기 · 비슷한 사진 정리": "Shrink big photos · clean up similar ones",
+    "큰 사진 줄이기 · 똑같은·비슷한 사진 정리": "Shrink big photos · clean up duplicates & similar",
     "큰 사진 줄이기": "Shrink big photos",
     "비슷한 사진": "Similar",
     "사진 접근을 허용해 주세요": "Allow photo access",
@@ -446,6 +447,7 @@ window.PhotoSokEN = {
     "똑같은 사진": "Duplicates",
     "똑같은 사진 찾기": "Find duplicate photos",
     "똑같은 사진이 없어요.": "No duplicate photos found.",
+    "똑같은 사진 묶는 중…": "Grouping duplicates…",
     "★는 남기는 사진이에요(가장 크고 먼저 저장된 것). 나머지는 똑같은 사본이에요.": "★ is the one we keep (the largest, saved first). The rest are identical copies.",
     "바꾸거나 지우기 전에 안드로이드가 꼭 다시 물어봐요.": "Android always asks you before anything is replaced or removed.",
     "원본은 휴지통으로 가서 30일 안에 되살릴 수 있어요.": "Originals go to the trash and can be restored within 30 days.",

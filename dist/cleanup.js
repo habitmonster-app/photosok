@@ -209,7 +209,13 @@
     const gone = new Set(ids);
     for (const t of [sim, dup]) {
       if (!t.groups) continue;
-      t.groups = t.groups.map(g => ({ ...g, items: g.items.filter(p => !gone.has(p.id)) })).filter(g => g.items.length > 1 && g.items.some(p => p.id === g.best));
+      t.groups = t.groups.map(g => {
+        const items = g.items.filter(p => !gone.has(p.id));
+        // 남기던 사진(★)을 지웠으면, 남은 것 중에서 새로 남길 사진을 고르고 그 사진은 선택에서 뺀다.
+        const best = items.some(p => p.id === g.best) ? g.best : [...items].sort(pickBest(t.mode === 'dup'))[0]?.id;
+        if (best != null) t.selected.delete(best);
+        return { ...g, items, best };
+      }).filter(g => g.items.length > 1);
       ids.forEach(id => t.selected.delete(id));
     }
     showDone(`${fmt(size)} 확보했어요`, `${ids.length}장을 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
@@ -266,7 +272,8 @@
     const g = gray(cx, DETAIL, DETAIL); let sum = 0, sum2 = 0, n = 0;
     for (let y = 1; y < DETAIL - 1; y++) for (let x = 1; x < DETAIL - 1; x++) { const i = y * DETAIL + x, l = 4 * g[i] - g[i - 1] - g[i + 1] - g[i - DETAIL] - g[i + DETAIL]; sum += l; sum2 += l * l; n++; }
     const v = { rgb, sharp: sum2 / n - (sum / n) ** 2 };
-    details.set(id, v); return v;
+    // 큰 그림은 장당 약 200KB라 최근 것 150장까지만 기억한다(휴대폰 메모리 보호).
+    details.set(id, v); if (details.size > 150) details.delete(details.keys().next().value); return v;
   }
   async function sameImage(p, q) {
     if (!roughSame(p, q)) return false;
@@ -276,6 +283,10 @@
       return d.mean <= 3 && ratio >= .9;
     } catch (_) { return false; }
   }
+  // 남길 사진 고르기: 똑같은 사진은 가장 큰(원본에 가까운) 것, 같으면 먼저 저장된 것. 비슷한 사진은 가장 선명한 것.
+  const pickBest = exact => exact
+    ? (x, y) => y.w * y.h - x.w * x.h || y.size - x.size || x.date - y.date || x.id - y.id
+    : (x, y) => y.sharp - x.sharp || y.w * y.h - x.w * x.h || y.size - x.size;
   async function findGroups(st) {
     if (busy()) return;
     const exact = st.mode === 'dup';
@@ -296,21 +307,23 @@
       // 묶기(똑같은 사진): 찍은 시간과 상관없이 지문이 거의 같고, 색 그림까지 거의 그대로인 사진만.
       const parent = prints.map((_, i) => i);
       const find = i => { while (parent[i] !== i) i = parent[i] = parent[parent[i]]; return i; };
-      for (let i = 0; i < prints.length; i++) for (let j = i + 1; j < prints.length; j++) {
+      if (exact && !st.stop) { $('simProg').value = 0; $('simProg').max = prints.length; $('simProgText').textContent = '똑같은 사진 묶는 중…'; }
+      outer: for (let i = 0; i < prints.length; i++) {
+        if (exact && i % 50 === 0) { if (st.stop) break outer; $('simProg').value = i; await new Promise(r => setTimeout(r, 0)); }
+        for (let j = i + 1; j < prints.length; j++) {
         const p = prints[i], q = prints[j];
         if (Math.abs(p.w / p.h - q.w / q.h) > .03) continue;
         const d = ham(p, q);
         if (exact) { if (d <= 8 && find(i) !== find(j) && await sameImage(p, q)) parent[find(j)] = find(i); continue; }
         const near = Math.abs(p.date - q.date) <= 5 * 60e3;
         if (d <= 3 || (near && d <= 10)) parent[find(j)] = find(i);
+        }
       }
       const byRoot = new Map();
       prints.forEach((p, i) => { const r = find(i); if (!byRoot.has(r)) byRoot.set(r, []); byRoot.get(r).push(p); });
       const groups = [...byRoot.values()].filter(g => g.length > 1).map(g => {
         // 똑같은 사진은 가장 큰(원본에 가까운) 것, 같으면 먼저 저장된 것을 남긴다.
-        const best = [...g].sort(exact
-          ? (x, y) => y.w * y.h - x.w * x.h || y.size - x.size || x.date - y.date || x.id - y.id
-          : (x, y) => y.sharp - x.sharp || y.w * y.h - x.w * x.h || y.size - x.size)[0];
+        const best = [...g].sort(pickBest(exact))[0];
         return { items: g.sort((x, y) => x.date - y.date), best: best.id };
       }).sort((x, y) => y.items[0].date - x.items[0].date);
       st.sizes = new Map(prints.map(p => [p.id, p.size]));

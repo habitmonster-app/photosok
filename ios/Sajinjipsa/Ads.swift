@@ -1,5 +1,6 @@
 import AppTrackingTransparency
 import GoogleMobileAds
+import StoreKit
 import UIKit
 import UserMessagingPlatform
 
@@ -119,12 +120,31 @@ final class Ads: NSObject, BannerViewDelegate, NativeAdLoaderDelegate, FullScree
     /// 저장이 끝났을 때. 규칙에 맞으면 "저장했어요" 카드를 아래에서 띄우고 그 안에 네이티브 광고를 보여 준다.
     func adBreak(where place: String) {
         adBreaks += 1
-        if adFree || adBreaks < 2 || adBreaks % 2 != 0 || Date().timeIntervalSince(lastSheetAt) < 90 { return }
-        guard let ad = nativeAd, let host else { return }
-        nativeAd = nil
-        lastSheetAt = Date()
-        SavedSheet.show(ad: ad, where: place, in: host)
-        loadNative()
+        let defaults = UserDefaults.standard
+        let saves = defaults.integer(forKey: "saveCount") + 1
+        defaults.set(saves, forKey: "saveCount")
+        if !adFree, adBreaks >= 2, adBreaks % 2 == 0, Date().timeIntervalSince(lastSheetAt) >= 90, let ad = nativeAd, let host {
+            nativeAd = nil
+            lastSheetAt = Date()
+            SavedSheet.show(ad: ad, where: place, in: host)
+            loadNative()
+            return
+        }
+        // 광고 카드를 띄우지 않은 저장 때만 별점 요청을 생각한다(둘이 겹치지 않게).
+        maybeAskReview(saves: saves)
+    }
+
+    /// 별점 요청: 애플 공식 앱 안 별점 창. 저장을 3번 이상 해 본 뒤, 저장이 끝난 순간에만.
+    /// 한 번 물으면 90일 동안 다시 묻지 않고, 모두 합쳐 3번까지만(애플도 1년에 3번까지만 띄움).
+    private func maybeAskReview(saves: Int) {
+        let defaults = UserDefaults.standard
+        let now = Date().timeIntervalSince1970
+        let asks = defaults.integer(forKey: "reviewAsks")
+        if saves < 3 || asks >= 3 || now - defaults.double(forKey: "reviewAskedAt") < 90 * 86_400 { return }
+        guard let scene = host?.view.window?.windowScene, host?.presentedViewController == nil else { return }
+        defaults.set(asks + 1, forKey: "reviewAsks")
+        defaults.set(now, forKey: "reviewAskedAt")
+        AppStore.requestReview(in: scene)
     }
 
     // ---- 보상형: 끝까지 보면 24시간 광고 없이. 결과는 PhotoSokAds.onReward(만료 시각, 결과) ----

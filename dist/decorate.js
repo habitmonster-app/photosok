@@ -1173,8 +1173,14 @@
     if (item.textBase) return item.textBase; // 글씨 넣기 전 사진 위에서 꾸민다
     return null;
   }
+  // 사진을 여러 번 빠르게 눌러도 편집 창이 한 번만 열리게 한다(열리는 동안 다시 누르면 무시).
+  let opening = false;
   async function open(item) {
-    if (!item || state.busy) return;
+    if (!item || state.busy || opening || dialog?.open) return;
+    opening = true;
+    try { await openNow(item); } finally { opening = false; }
+  }
+  async function openNow(item) {
     if (!dialog) build();
     let base = baseOf(item);
     try {
