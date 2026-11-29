@@ -15,7 +15,11 @@
   const RECENT = 2000;
   let dialog = null, tab = 'big', status = 'unknown', blocked = false;
   const big = { list: null, min: 2e6, quality: 'keep', selected: new Set(), running: false, stop: false };
-  const sim = { groups: null, running: false, stop: false, selected: new Set(), sizes: new Map() };
+  // sim: 비슷한 사진(연속 촬영 포함), dup: 똑같은 사진(같은 사진이 두 번 이상 저장된 것)만.
+  const sim = { mode: 'sim', groups: null, running: false, stop: false, selected: new Set(), sizes: new Map() };
+  const dup = { mode: 'dup', groups: null, running: false, stop: false, selected: new Set(), sizes: new Map() };
+  const GROUPS = { sim, dup };
+  const busy = () => big.running || sim.running || dup.running;
   let trashResolve = null;
 
   // ---- 앱과 주고받기 ----
@@ -37,13 +41,13 @@
     dialog.id = 'cleanDialog'; dialog.className = 'fullsheet';
     dialog.innerHTML = `
       <div class="fs-head"><button type="button" class="icon-button" id="cleanClose" aria-label="공간 확보 닫기"><svg><use href="#i-back"/></svg></button><h2>공간 확보</h2></div>
-      <div class="fs-tabs" role="tablist"><button type="button" role="tab" data-ctab="big">큰 사진 줄이기</button><button type="button" role="tab" data-ctab="sim">비슷한 사진</button></div>
+      <div class="fs-tabs" role="tablist"><button type="button" role="tab" data-ctab="big">큰 사진</button><button type="button" role="tab" data-ctab="dup">똑같은 사진</button><button type="button" role="tab" data-ctab="sim">비슷한 사진</button></div>
       <div class="fs-body" id="cleanBody"></div>
       <div class="fs-bar" id="cleanBar" hidden></div>`;
     document.body.append(dialog);
     $('cleanClose').onclick = () => dialog.close();
-    dialog.addEventListener('cancel', e => { if (big.running || sim.running) { e.preventDefault(); big.stop = sim.stop = true; } });
-    dialog.querySelectorAll('[data-ctab]').forEach(b => b.onclick = () => { if (big.running || sim.running) return; tab = b.dataset.ctab; render(); load(); });
+    dialog.addEventListener('cancel', e => { if (busy()) { e.preventDefault(); big.stop = sim.stop = dup.stop = true; } });
+    dialog.querySelectorAll('[data-ctab]').forEach(b => b.onclick = () => { if (busy()) return; tab = b.dataset.ctab; render(); load(); });
   }
   function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; }
   function setBar(html) { const bar = $('cleanBar'); bar.hidden = !html; bar.innerHTML = html || ''; return bar; }
@@ -61,7 +65,7 @@
     }
     if (status === 'denied' || status === 'unknown') {
       body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#i-lock"/></svg></div><h3>사진 접근을 허용해 주세요</h3>
-        <p>큰 사진과 비슷한 사진을 찾으려면 갤러리를 살펴봐야 해요. 이 기능에서만 쓰고, 사진은 휴대폰 밖으로 보내지 않아요.</p>
+        <p>큰 사진과 똑같은·비슷한 사진을 찾으려면 갤러리를 살펴봐야 해요. 이 기능에서만 쓰고, 사진은 휴대폰 밖으로 보내지 않아요.</p>
         <ul class="fs-points"><li>바꾸거나 지우기 전에 안드로이드가 꼭 다시 물어봐요.</li><li>원본은 휴지통으로 가서 30일 안에 되살릴 수 있어요.</li></ul>
         <button type="button" class="primary fs-main" id="cleanAllow">${blocked ? '설정에서 허용하기' : '사진 접근 허용하기'}</button></div>`));
       $('cleanAllow').onclick = () => blocked ? bridge.openAppSettings() : bridge.requestMedia();
@@ -69,7 +73,7 @@
     }
     if (status === 'partial') body.append(el(`<p class="fs-note">일부 사진만 허용돼 있어요. 고른 사진 안에서만 찾아요. 전체를 정리하려면 <button type="button" class="link-button" id="cleanMore">설정에서 ‘모두 허용’</button>을 골라주세요.</p>`));
     $('cleanMore')?.addEventListener('click', () => bridge.openAppSettings());
-    if (tab === 'big') renderBig(body); else renderSim(body);
+    if (tab === 'big') renderBig(body); else renderGroups(body, GROUPS[tab]);
   }
 
   // ---- 큰 사진 줄이기 ----
@@ -157,18 +161,23 @@
     setBar(`<button type="button" class="primary fs-main" id="cleanAgain">계속 정리하기</button>`).querySelector('#cleanAgain').onclick = () => render();
   }
 
-  // ---- 비슷한 사진 ----
-  function renderSim(body) {
-    if (!sim.groups) {
-      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#i-sparkle"/></svg></div><h3>비슷한 사진 찾기</h3><p>최근 사진 ${RECENT.toLocaleString()}장에서 연속 촬영이나 같은 사진을 찾아 묶어요. 가장 선명한 한 장은 남기고 나머지를 고를 수 있어요.</p></div>`));
-      setBar(`<button type="button" class="primary fs-main" id="simGo">비슷한 사진 찾기</button>`).querySelector('#simGo').onclick = findSimilar;
+  // ---- 똑같은 사진 / 비슷한 사진 ----
+  const COPY = {
+    sim: { badge: 'i-sparkle', title: '비슷한 사진 찾기', intro: n => `최근 사진 ${n}장에서 연속 촬영이나 같은 사진을 찾아 묶어요. 가장 선명한 한 장은 남기고 나머지를 고를 수 있어요.`, none: '비슷한 사진이 없어요.', star: '★는 가장 선명해서 남기는 사진이에요. 사진을 눌러 지울지 고를 수 있어요.' },
+    dup: { badge: 'i-image', title: '똑같은 사진 찾기', intro: n => `최근 사진 ${n}장에서 똑같은 사진이 두 번 이상 저장된 것만 찾아요. 조금이라도 다른 사진은 묶지 않아요.`, none: '똑같은 사진이 없어요.', star: '★는 남기는 사진이에요(가장 크고 먼저 저장된 것). 나머지는 똑같은 사본이에요.' },
+  };
+  function renderGroups(body, st) {
+    const c = COPY[st.mode];
+    if (!st.groups) {
+      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#${c.badge}"/></svg></div><h3>${c.title}</h3><p>${c.intro(RECENT.toLocaleString())}</p></div>`));
+      setBar(`<button type="button" class="primary fs-main" id="grpGo">${c.title}</button>`).querySelector('#grpGo').onclick = () => findGroups(st);
       return;
     }
-    const groups = sim.groups;
+    const groups = st.groups;
     const extra = groups.reduce((s, g) => s + g.items.length - 1, 0);
-    body.append(el(`<div class="fs-summary"><strong>${groups.length}묶음 · ${extra}장</strong><span>최근 ${sim.scanned.toLocaleString()}장에서 찾았어요</span></div>`));
-    if (!groups.length) { body.append(el(`<p class="fs-note">비슷한 사진이 없어요.</p>`)); setBar(`<button type="button" class="small-button fs-main" id="simAgain">다시 찾기</button>`).querySelector('#simAgain').onclick = findSimilar; return; }
-    body.append(el(`<p class="fs-note">★는 가장 선명해서 남기는 사진이에요. 사진을 눌러 지울지 고를 수 있어요.</p>`));
+    body.append(el(`<div class="fs-summary"><strong>${groups.length}묶음 · ${extra}장</strong><span>최근 ${st.scanned.toLocaleString()}장에서 찾았어요</span></div>`));
+    if (!groups.length) { body.append(el(`<p class="fs-note">${c.none}</p>`)); setBar(`<button type="button" class="small-button fs-main" id="grpAgain">다시 찾기</button>`).querySelector('#grpAgain').onclick = () => findGroups(st); return; }
+    body.append(el(`<p class="fs-note">${c.star}</p>`));
     for (const g of groups) {
       const d = new Date(g.items[0].date);
       const box = el(`<section class="fs-group"><p class="fs-gtitle">${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')} · ${g.items.length}장</p><div class="fs-strip"></div></section>`);
@@ -176,36 +185,43 @@
       for (const p of g.items) {
         const keep = p.id === g.best;
         const cell = el(`<button type="button" class="fs-cell del" data-id="${p.id}"><img loading="lazy" decoding="async" alt="" src="${MEDIA}thumb/${p.id}/200">${keep ? '<span class="fs-star">★ 남김</span>' : ''}<span class="fs-check" aria-hidden="true"></span></button>`);
-        cell.classList.toggle('on', sim.selected.has(p.id));
-        cell.onclick = () => { if (sim.running) return; sim.selected.has(p.id) ? sim.selected.delete(p.id) : sim.selected.add(p.id); cell.classList.toggle('on', sim.selected.has(p.id)); syncSim(); };
+        cell.classList.toggle('on', st.selected.has(p.id));
+        cell.onclick = () => { if (st.running) return; st.selected.has(p.id) ? st.selected.delete(p.id) : st.selected.add(p.id); cell.classList.toggle('on', st.selected.has(p.id)); syncGroups(st); };
         strip.append(cell);
       }
       body.append(box);
     }
-    syncSim();
+    syncGroups(st);
   }
-  function syncSim() {
-    const ids = [...sim.selected];
-    const size = ids.reduce((s, id) => s + (sim.sizes.get(id) || 0), 0);
-    const bar = setBar(`<button type="button" class="primary fs-main danger" id="simTrash"${ids.length ? '' : ' disabled'}>${ids.length}장 휴지통으로 · ${fmt(size)}</button>`);
-    bar.querySelector('#simTrash').onclick = trashSimilar;
+  function syncGroups(st) {
+    const ids = [...st.selected];
+    const size = ids.reduce((s, id) => s + (st.sizes.get(id) || 0), 0);
+    const bar = setBar(`<button type="button" class="primary fs-main danger" id="grpTrash"${ids.length ? '' : ' disabled'}>${ids.length}장 휴지통으로 · ${fmt(size)}</button>`);
+    bar.querySelector('#grpTrash').onclick = () => trashGroups(st);
   }
-  async function trashSimilar() {
-    const ids = [...sim.selected]; if (!ids.length) return;
-    const size = ids.reduce((s, id) => s + (sim.sizes.get(id) || 0), 0);
+  async function trashGroups(st) {
+    const ids = [...st.selected]; if (!ids.length) return;
+    const size = ids.reduce((s, id) => s + (st.sizes.get(id) || 0), 0);
     const ok = await askTrash(ids);
     if (!ok) { toast('취소했어요. 지운 사진은 없어요.'); return; }
     recordFreed(size);
-    sim.groups = sim.groups.map(g => ({ ...g, items: g.items.filter(p => !sim.selected.has(p.id)) })).filter(g => g.items.length > 1);
-    sim.selected.clear();
+    // 지운 사진은 두 탭 결과 모두에서 뺀다.
+    const gone = new Set(ids);
+    for (const t of [sim, dup]) {
+      if (!t.groups) continue;
+      t.groups = t.groups.map(g => ({ ...g, items: g.items.filter(p => !gone.has(p.id)) })).filter(g => g.items.length > 1 && g.items.some(p => p.id === g.best));
+      ids.forEach(id => t.selected.delete(id));
+    }
     showDone(`${fmt(size)} 확보했어요`, `${ids.length}장을 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
   }
 
   // 작은 썸네일로 사진 지문(dHash 64비트)과 선명도를 구한다.
   const hashCanvas = document.createElement('canvas'); hashCanvas.width = 9; hashCanvas.height = 8;
   const sharpCanvas = document.createElement('canvas'); sharpCanvas.width = 64; sharpCanvas.height = 64;
+  const TILE = 32;
+  const tileCanvas = document.createElement('canvas'); tileCanvas.width = TILE; tileCanvas.height = TILE;
   function gray(ctx, w, h) { const d = ctx.getImageData(0, 0, w, h).data, g = new Float32Array(w * h); for (let i = 0; i < w * h; i++) g[i] = d[i * 4] * .299 + d[i * 4 + 1] * .587 + d[i * 4 + 2] * .114; return g; }
-  async function fingerprint(id) {
+  async function fingerprint(id, withTile) {
     const img = new Image(); img.decoding = 'async'; img.src = MEDIA + 'thumb/' + id + '/96';
     await img.decode();
     const hx = hashCanvas.getContext('2d', { willReadFrequently: true }); hx.drawImage(img, 0, 0, 9, 8);
@@ -214,44 +230,95 @@
     const sx = sharpCanvas.getContext('2d', { willReadFrequently: true }); sx.drawImage(img, 0, 0, 64, 64);
     const s = gray(sx, 64, 64); let sum = 0, sum2 = 0, n = 0;
     for (let y = 1; y < 63; y++) for (let x = 1; x < 63; x++) { const i = y * 64 + x, l = 4 * s[i] - s[i - 1] - s[i + 1] - s[i - 64] - s[i + 64]; sum += l; sum2 += l * l; n++; }
-    return { a: a >>> 0, b: b >>> 0, sharp: sum2 / n - (sum / n) ** 2 };
+    let tile = null;
+    if (withTile) {
+      const tx = tileCanvas.getContext('2d', { willReadFrequently: true }); tx.drawImage(img, 0, 0, TILE, TILE);
+      const d = tx.getImageData(0, 0, TILE, TILE).data; tile = new Uint8Array(TILE * TILE * 3);
+      for (let i = 0, j = 0; i < d.length; i += 4) { tile[j++] = d[i]; tile[j++] = d[i + 1]; tile[j++] = d[i + 2]; }
+    }
+    return { a: a >>> 0, b: b >>> 0, sharp: sum2 / n - (sum / n) ** 2, tile };
   }
   const pop = v => { v -= (v >>> 1) & 0x55555555; v = (v & 0x33333333) + ((v >>> 2) & 0x33333333); return (((v + (v >>> 4)) & 0x0f0f0f0f) * 0x01010101) >>> 24; };
   const ham = (x, y) => pop(x.a ^ y.a) + pop(x.b ^ y.b);
-  async function findSimilar() {
-    if (sim.running) return;
-    sim.running = true; sim.stop = false;
+  // 똑같은 사진인지: 작게 줄인 색 그림이 거의 그대로여야 한다. 평균 차이가 아주 작고, 어느 한 곳도 크게 다르지 않아야 한다
+  // (같은 장면이라도 사람이 조금 움직였거나 초점이 다르면 그 자리가 크게 달라져서 빠진다). 다시 저장하며 생긴 미세한 화질 차이는 허용한다.
+  function tileDiff(x, y) {
+    let sum = 0, max = 0;
+    for (let i = 0; i < x.length; i++) { const d = Math.abs(x[i] - y[i]); sum += d; if (d > max) max = d; }
+    return { mean: sum / x.length, max };
+  }
+  function roughSame(p, q) {
+    if (!p.tile || !q.tile) return false;
+    const d = tileDiff(p.tile, q.tile);
+    return d.mean <= 2.5 && d.max <= 40;
+  }
+  // 작은 그림에서는 흔들린 사진과 선명한 사진이 똑같아 보일 수 있어서, 후보만 더 크게(256px) 다시 비교한다.
+  const DETAIL = 256;
+  const detailCanvas = document.createElement('canvas'); detailCanvas.width = DETAIL; detailCanvas.height = DETAIL;
+  const details = new Map();
+  async function detail(id) {
+    if (details.has(id)) return details.get(id);
+    const img = new Image(); img.decoding = 'async'; img.src = MEDIA + 'thumb/' + id + '/512';
+    await img.decode();
+    const cx = detailCanvas.getContext('2d', { willReadFrequently: true }); cx.drawImage(img, 0, 0, DETAIL, DETAIL);
+    const d = cx.getImageData(0, 0, DETAIL, DETAIL).data, rgb = new Uint8Array(DETAIL * DETAIL * 3);
+    for (let i = 0, j = 0; i < d.length; i += 4) { rgb[j++] = d[i]; rgb[j++] = d[i + 1]; rgb[j++] = d[i + 2]; }
+    const g = gray(cx, DETAIL, DETAIL); let sum = 0, sum2 = 0, n = 0;
+    for (let y = 1; y < DETAIL - 1; y++) for (let x = 1; x < DETAIL - 1; x++) { const i = y * DETAIL + x, l = 4 * g[i] - g[i - 1] - g[i + 1] - g[i - DETAIL] - g[i + DETAIL]; sum += l; sum2 += l * l; n++; }
+    const v = { rgb, sharp: sum2 / n - (sum / n) ** 2 };
+    details.set(id, v); return v;
+  }
+  async function sameImage(p, q) {
+    if (!roughSame(p, q)) return false;
+    try {
+      const [x, y] = [await detail(p.id), await detail(q.id)];
+      const d = tileDiff(x.rgb, y.rgb), ratio = Math.min(x.sharp, y.sharp) / Math.max(x.sharp, y.sharp, 1e-6);
+      return d.mean <= 3 && ratio >= .9;
+    } catch (_) { return false; }
+  }
+  async function findGroups(st) {
+    if (busy()) return;
+    const exact = st.mode === 'dup';
+    st.running = true; st.stop = false;
     const body = $('cleanBody'); body.replaceChildren(el(`<p class="fs-loading" id="simProgText">사진을 불러오는 중…</p>`));
     const bar = setBar(`<div class="fs-progress"><progress id="simProg" max="1" value="0"></progress><button type="button" class="small-button" id="simStop">멈추기</button></div>`);
-    bar.querySelector('#simStop').onclick = () => { sim.stop = true; };
+    bar.querySelector('#simStop').onclick = () => { st.stop = true; };
+    details.clear();
     try {
       const list = (await getJSON('list/recent/' + RECENT + '.json')).filter(p => p.w > 0 && p.h > 0);
       $('simProg').max = list.length;
       const prints = [];
-      for (let i = 0; i < list.length && !sim.stop; i++) {
-        try { prints.push({ ...list[i], ...(await fingerprint(list[i].id)) }); } catch (_) {}
+      for (let i = 0; i < list.length && !st.stop; i++) {
+        try { prints.push({ ...list[i], ...(await fingerprint(list[i].id, exact)) }); } catch (_) {}
         if (i % 10 === 0) { $('simProg').value = i; $('simProgText').textContent = `${i} / ${list.length}장 비교 중…`; await new Promise(r => setTimeout(r, 0)); }
       }
-      // 묶기: 같은 사진(지문 거의 같음) 또는 5분 안에 찍은 비슷한 사진. 가로세로 비율이 다르면 묶지 않는다.
+      // 묶기(비슷한 사진): 같은 사진(지문 거의 같음) 또는 5분 안에 찍은 비슷한 사진. 가로세로 비율이 다르면 묶지 않는다.
+      // 묶기(똑같은 사진): 찍은 시간과 상관없이 지문이 거의 같고, 색 그림까지 거의 그대로인 사진만.
       const parent = prints.map((_, i) => i);
       const find = i => { while (parent[i] !== i) i = parent[i] = parent[parent[i]]; return i; };
       for (let i = 0; i < prints.length; i++) for (let j = i + 1; j < prints.length; j++) {
         const p = prints[i], q = prints[j];
         if (Math.abs(p.w / p.h - q.w / q.h) > .03) continue;
-        const d = ham(p, q), near = Math.abs(p.date - q.date) <= 5 * 60e3;
+        const d = ham(p, q);
+        if (exact) { if (d <= 8 && find(i) !== find(j) && await sameImage(p, q)) parent[find(j)] = find(i); continue; }
+        const near = Math.abs(p.date - q.date) <= 5 * 60e3;
         if (d <= 3 || (near && d <= 10)) parent[find(j)] = find(i);
       }
       const byRoot = new Map();
       prints.forEach((p, i) => { const r = find(i); if (!byRoot.has(r)) byRoot.set(r, []); byRoot.get(r).push(p); });
       const groups = [...byRoot.values()].filter(g => g.length > 1).map(g => {
-        const best = [...g].sort((x, y) => y.sharp - x.sharp || y.w * y.h - x.w * x.h || y.size - x.size)[0];
+        // 똑같은 사진은 가장 큰(원본에 가까운) 것, 같으면 먼저 저장된 것을 남긴다.
+        const best = [...g].sort(exact
+          ? (x, y) => y.w * y.h - x.w * x.h || y.size - x.size || x.date - y.date || x.id - y.id
+          : (x, y) => y.sharp - x.sharp || y.w * y.h - x.w * x.h || y.size - x.size)[0];
         return { items: g.sort((x, y) => x.date - y.date), best: best.id };
       }).sort((x, y) => y.items[0].date - x.items[0].date);
-      sim.sizes = new Map(prints.map(p => [p.id, p.size]));
-      sim.selected = new Set(groups.flatMap(g => g.items.filter(p => p.id !== g.best).map(p => p.id)));
-      sim.groups = groups; sim.scanned = prints.length;
+      st.sizes = new Map(prints.map(p => [p.id, p.size]));
+      st.selected = new Set(groups.flatMap(g => g.items.filter(p => p.id !== g.best).map(p => p.id)));
+      st.groups = groups; st.scanned = prints.length;
     } catch (e) { toast('사진을 불러오지 못했어요. 다시 시도해주세요.', true); }
-    sim.running = false;
+    details.clear();
+    st.running = false;
     render();
   }
 
