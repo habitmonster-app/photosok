@@ -144,7 +144,8 @@ final class Ads: NSObject, BannerViewDelegate, NativeAdLoaderDelegate, FullScree
         guard let scene = host?.view.window?.windowScene, host?.presentedViewController == nil else { return }
         defaults.set(asks + 1, forKey: "reviewAsks")
         defaults.set(now, forKey: "reviewAskedAt")
-        AppStore.requestReview(in: scene)
+        // requestReview 는 메인 스레드 전용(@MainActor)이라 메인 작업으로 넘겨서 부른다.
+        Task { @MainActor in AppStore.requestReview(in: scene) }
     }
 
     // ---- 보상형: 끝까지 보면 24시간 광고 없이. 결과는 PhotoSokAds.onReward(만료 시각, 결과) ----
