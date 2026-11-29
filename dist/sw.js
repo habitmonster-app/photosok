@@ -11,7 +11,7 @@ const SHELL_FILES = [
   'style.css', 'document-editor.css', 'file-delivery.css',
   'errors.js', 'compress.js', 'crop.js', 'text.js', 'decorate.js', 'face.js', 'mystickers.js', 'stickermaker.js', 'idphoto.js', 'mask.js', 'print.js', 'camera.js', 'sharpen.js', 'retouch.js', 'sheet.js', 'cleanup.js', 'ads.js', 'onboard.js', 'i18n-en.js', 'i18n-ja.js', 'i18n-zh.js', 'i18n-es.js', 'i18n-pt.js', 'i18n-de.js', 'i18n-fr.js', 'i18n-id.js', 'i18n-vi.js', 'i18n-th.js', 'i18n-hi.js', 'i18n-ar.js', 'i18n.js', 'pdf.js', 'pdf-tools.js', 'heic-support.js', 'heic-worker.js',
   'document-editor.js', 'file-delivery.js', 'ui-copy.js', 'app.js', 'submission.js', 'pwa.js', 'native.js', 'home.js', 'quick.js', 'fonts/PretendardVariable-subset.woff2',
-  'sounds/shutter.wav', 'assets/brand-mark.svg', 'assets/file-desk.svg', 'assets/inbox.svg',
+  'sounds/shutter.wav', 'assets/brand-mark.png', 'assets/file-desk.svg', 'assets/inbox.svg',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'
 ].concat(['love', 'animal', 'party', 'food', 'travel', 'weather', 'word'].flatMap(p => Array.from({ length: 16 }, (_, i) => `stickers/${p}/${i + 1}.webp`)));
 // 큰 도구 파일: 설치할 때 미리 받아 두면 첫 PDF·HEIC 작업도 인터넷 없이 된다.
