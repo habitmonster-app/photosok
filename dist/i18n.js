@@ -1,16 +1,49 @@
 'use strict';
-// 화면 언어: 한국어(기본) / English. 한국어 문구를 그대로 두고, 영어일 때 화면에 보이는 글자를 바꿔 끼운다.
+// 화면 언어: 한국어(기본) / English / 日本語 / Español / Português / Deutsch / Français / 繁體中文 / Bahasa Indonesia.
+// 한국어 문구를 그대로 두고, 다른 언어일 때 화면에 보이는 글자를 바꿔 끼운다. 영어는 i18n-en.js, 나머지는 i18n-<코드>.js(tools/l10n/gen.js가 만든다).
 // 사용자가 만든 내용(파일 이름, 입력한 글씨)은 바꾸지 않는다.
 (() => {
   const KEY = 'photosok-lang';
   const EN = window.PhotoSokEN;
+  const L10N = window.PhotoSokL10N || {};
+  // 고르는 목록에 보이는 순서와 이름(각 나라 말로). html은 <html lang> 값.
+  const LANGS = [
+    { code: 'ko', name: '한국어', short: '한', html: 'ko' },
+    { code: 'en', name: 'English', short: 'EN', html: 'en' },
+    { code: 'ja', name: '日本語', short: '日', html: 'ja' },
+    { code: 'zh', name: '繁體中文', short: '繁', html: 'zh-Hant' },
+    { code: 'es', name: 'Español', short: 'ES', html: 'es' },
+    { code: 'pt', name: 'Português', short: 'PT', html: 'pt-BR' },
+    { code: 'de', name: 'Deutsch', short: 'DE', html: 'de' },
+    { code: 'fr', name: 'Français', short: 'FR', html: 'fr' },
+    { code: 'id', name: 'Bahasa Indonesia', short: 'ID', html: 'id' },
+    { code: 'vi', name: 'Tiếng Việt', short: 'VI', html: 'vi' },
+    { code: 'th', name: 'ไทย', short: 'TH', html: 'th' },
+    { code: 'hi', name: 'हिन्दी', short: 'HI', html: 'hi' },
+    { code: 'ar', name: 'العربية', short: 'AR', html: 'ar', rtl: true },
+  ].filter(l => l.code === 'ko' || l.code === 'en' || L10N[l.code]);
+  const known = c => LANGS.some(l => l.code === c);
+  const dictOf = c => (c === 'en' ? EN : L10N[c]);
+  // 폰 언어로 처음 언어 정하기. 중국어는 번체(대만·홍콩·마카오)만, 간체는 영어로.
+  function fromPhone() {
+    const list = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'ko']);
+    for (const raw of list) {
+      const t = String(raw || '').toLowerCase();
+      const base = t.split(/[-_]/)[0];
+      if (base === 'zh') { if (/hant|tw|hk|mo/.test(t)) return known('zh') ? 'zh' : 'en'; return 'en'; }
+      const c = base === 'in' ? 'id' : base;
+      if (known(c)) return c;
+    }
+    return 'en';
+  }
   const HANGUL = /[가-힣]/;
   const SKIP = '.filename, #compareName, textarea, input, script, style, .no-i18n';
   const ATTRS = ['aria-label', 'placeholder', 'title', 'alt'];
   const orig = new WeakMap();
   let lang = 'ko';
-  try { lang = localStorage.getItem(KEY) || (/^ko/i.test(navigator.language || 'ko') ? 'ko' : 'en'); } catch (_) {}
-  if (lang !== 'en') lang = 'ko';
+  try { lang = localStorage.getItem(KEY) || fromPhone(); } catch (_) { try { lang = fromPhone(); } catch (__) {} }
+  if (!known(lang)) lang = 'ko';
+  let D = dictOf(lang) || EN;
 
   function tr(text) {
     const lead = text.match(/^\s*/)[0], tail = text.match(/\s*$/)[0];
@@ -18,29 +51,33 @@
     if (!t || !HANGUL.test(t)) return text;
     return lead + core(t) + tail;
   }
-  function core(t) {
-    if (EN.EXACT[t] != null) return EN.EXACT[t];
-    for (const [re, rep] of EN.RULES) {
+  function core(t) { return coreIn(D, t); }
+  function coreIn(X, t) {
+    if (X.EXACT[t] != null) return X.EXACT[t];
+    for (const [re, rep] of X.RULES) {
       const m = t.match(re);
       if (m) return typeof rep === 'function' ? rep(...m) : t.replace(re, rep);
     }
     for (const sep of [' · ', ' → ', '. ']) {
       if (t.includes(sep)) {
         const parts = t.split(sep);
-        if (parts.length > 1 && parts.every(Boolean)) return parts.map(p => core(p.trim())).join(sep);
+        if (parts.length > 1 && parts.every(Boolean)) return parts.map(p => coreIn(X, p.trim())).join(sep);
       }
     }
     let out = t;
-    for (const [k, v] of EN.PHRASES) out = out.split(k).join(v);
+    for (const [k, v] of X.PHRASES) out = out.split(k).join(v);
+    // 그 언어에 없는 새 문구는 한국어 대신 영어로
+    if (X !== EN && HANGUL.test(out)) { const e = coreIn(EN, t); if (!HANGUL.test(e) || e !== t) return e; }
     return out;
   }
 
-  EN.core = core;
+  EN.core = t => coreIn(EN, t);
+  for (const l of LANGS) if (L10N[l.code]) { const X = L10N[l.code]; X.core = t => coreIn(X, t); }
   function skip(node) { const el = node.nodeType === 1 ? node : node.parentElement; return !el || !!el.closest(SKIP); }
   function doText(node) {
     if (skip(node)) return;
     const cur = node.nodeValue;
-    if (lang === 'en') {
+    if (lang !== 'ko') {
       if (!HANGUL.test(cur)) return;
       orig.set(node, cur);
       const next = tr(cur);
@@ -53,7 +90,7 @@
     if (el.closest('script, style, .no-i18n')) return;
     for (const a of ATTRS) {
       const store = 'data-ko-' + a;
-      if (lang === 'en') {
+      if (lang !== 'ko') {
         const v = el.getAttribute(a);
         if (v && HANGUL.test(v)) { const next = tr(v); if (next !== v) { el.setAttribute(store, v); el.setAttribute(a, next); } }
       } else if (el.hasAttribute(store)) { el.setAttribute(a, el.getAttribute(store)); el.removeAttribute(store); }
@@ -68,7 +105,7 @@
   }
   let busy = false;
   const mo = new MutationObserver(list => {
-    if (busy || lang !== 'en') return;
+    if (busy || lang === 'ko') return;
     busy = true;
     try {
       for (const m of list) {
@@ -79,29 +116,72 @@
     } finally { busy = false; }
   });
 
-  const titles = { ko: document.title, en: 'Photo Butler · Shrink photos & PDFs on your phone' };
+  const TITLE_EN = 'Photo Butler · Shrink photos & PDFs on your phone';
+  const TITLES = {
+    ja: 'Photo Butler · 写真とPDFをスマホで軽く', zh: 'Photo Butler · 在手機上壓縮照片與 PDF',
+    es: 'Photo Butler · Reduce fotos y PDF en tu móvil', pt: 'Photo Butler · Reduza fotos e PDFs no celular',
+    de: 'Photo Butler · Fotos & PDFs am Handy verkleinern', fr: 'Photo Butler · Réduisez photos et PDF sur votre téléphone',
+    id: 'Photo Butler · Kecilkan foto & PDF di HP',
+    vi: 'Photo Butler · Giảm dung lượng ảnh & PDF trên điện thoại', th: 'Photo Butler · ย่อขนาดรูปและ PDF บนมือถือ',
+    hi: 'Photo Butler · फ़ोन पर फ़ोटो और PDF छोटे करें', ar: 'Photo Butler · صغّر الصور وملفات PDF على هاتفك',
+  };
+  const titleKo = document.title;
+  // 이름 칸·워터마크처럼 사용자가 고칠 수 있는 기본 글자는, 아직 기본값일 때만 언어에 맞춰 바꾼다.
+  const defaultName = c => (c === 'ko' ? '제출서류' : coreIn(dictOf(c), '제출서류'));
+  const allDefaultNames = () => LANGS.map(l => defaultName(l.code));
   function apply() {
-    document.documentElement.lang = lang;
+    const info = LANGS.find(l => l.code === lang) || LANGS[0];
+    D = dictOf(lang) || EN;
+    document.documentElement.lang = info.html;
+    document.documentElement.dir = info.rtl ? 'rtl' : 'ltr';
     // 앱(아이폰·안드로이드)의 저장 카드·확인 창도 같은 언어로
     try { if (window.PhotoSokNative && typeof window.PhotoSokNative.setLang === 'function') window.PhotoSokNative.setLang(lang); } catch (_) {}
-    document.title = titles[lang];
-    busy = true; try { walk(document.body); } finally { busy = false; }
+    document.title = lang === 'ko' ? titleKo : (TITLES[lang] || TITLE_EN);
+    busy = true;
+    try {
+      // 다른 언어에서 바로 바꿀 때: 먼저 한국어로 되돌린 뒤 새 언어로
+      const keep = lang; lang = 'ko'; walk(document.body); lang = keep;
+      if (lang !== 'ko') walk(document.body);
+    } finally { busy = false; }
     const name = document.getElementById('pdfName');
-    if (name) { if (lang === 'en' && name.value === '제출서류') name.value = 'documents'; else if (lang === 'ko' && name.value === 'documents') name.value = '제출서류'; }
+    if (name && allDefaultNames().includes(name.value)) name.value = defaultName(lang);
     const btn = document.getElementById('langToggle');
-    if (btn) { btn.textContent = lang === 'en' ? '한' : 'EN'; btn.setAttribute('aria-label', lang === 'en' ? '한국어로 보기' : 'View in English'); }
+    if (btn) { btn.textContent = info.short; btn.setAttribute('aria-label', 'Language · 언어 · ' + info.name); btn.setAttribute('aria-haspopup', 'menu'); }
   }
   function set(next) {
-    lang = next === 'en' ? 'en' : 'ko';
+    lang = known(next) ? next : 'ko';
     try { localStorage.setItem(KEY, lang); } catch (_) {}
+    closeMenu();
     apply();
+  }
+  // 언어 고르기 메뉴: 위쪽 버튼을 누르면 각 나라 말로 된 목록이 뜬다.
+  let menu = null;
+  function closeMenu() { if (menu) { menu.remove(); menu = null; document.removeEventListener('pointerdown', outside, true); } }
+  function outside(e) { if (menu && !menu.contains(e.target) && e.target.id !== 'langToggle') closeMenu(); }
+  function openMenu(btn) {
+    if (menu) { closeMenu(); return; }
+    menu = document.createElement('div');
+    menu.className = 'lang-menu no-i18n'; menu.setAttribute('role', 'menu');
+    for (const l of LANGS) {
+      const b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('role', 'menuitemradio'); b.setAttribute('aria-checked', String(l.code === lang)); b.lang = l.html;
+      b.textContent = l.name; b.onclick = () => set(l.code);
+      menu.appendChild(b);
+    }
+    document.body.appendChild(menu);
+    const r = btn.getBoundingClientRect();
+    menu.style.top = Math.round(r.bottom + 8) + 'px';
+    menu.style.right = Math.max(8, Math.round(window.innerWidth - r.right)) + 'px';
+    document.addEventListener('pointerdown', outside, true);
+    const cur = menu.querySelector('[aria-checked="true"]'); if (cur) cur.focus();
   }
   function start() {
     const btn = document.getElementById('langToggle');
-    if (btn) btn.onclick = () => set(lang === 'en' ? 'ko' : 'en');
+    if (btn) btn.onclick = () => openMenu(btn);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
     mo.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ATTRS });
     apply();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
-  window.PhotoSokLang = Object.freeze({ get: () => lang, set, t: s => lang === 'en' ? tr(s) : s });
+  window.PhotoSokLang = Object.freeze({ get: () => lang, set, list: () => LANGS.map(l => l.code), t: s => lang === 'ko' ? s : tr(s) });
 })();

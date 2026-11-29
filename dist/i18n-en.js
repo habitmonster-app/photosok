@@ -256,6 +256,7 @@ window.PhotoSokEN = {
     'PDF 전체 제한 용량 (KB)': 'PDF total limit (KB)',
     '완성할 파일 이름': 'File name',
     '예: 제출서류_이름': 'e.g. documents_name',
+    'PDF에 들어가는 페이지 사진': 'Page photo for the PDF',
     '제출서류': 'documents',
     '페이지 모양': 'Page shape', 'PDF 페이지 모양': 'PDF page shape',
     'A4 · 서류에 맞추기': 'A4 · fit to document', '사진 비율 그대로': 'Keep photo proportions',

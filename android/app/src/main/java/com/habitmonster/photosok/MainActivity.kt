@@ -79,6 +79,10 @@ import java.util.concurrent.Executors
  * 웹앱(dist/)을 앱 안에 넣어 인터넷 없이 연다. 파일은 기기 밖으로 보내지 않는다(인터넷 권한 없음).
  * 웹이 못 하는 일(갤러리 저장, 다른 앱으로 공유, 공유받기, 카메라)은 여기서 처리한다.
  */
+
+/** 화면 언어 코드(웹 i18n.js와 같은 목록). */
+private val SUPPORTED_LANGS = setOf("ko", "en", "ja", "zh", "es", "pt", "de", "fr", "id", "vi", "th", "hi", "ar")
+
 class MainActivity : Activity() {
 
     companion object {
@@ -97,8 +101,19 @@ class MainActivity : Activity() {
     private lateinit var adBox: FrameLayout
     private lateinit var root: LinearLayout
     /** 앱이 직접 그리는 글자(저장 카드 등)의 언어. 웹 화면이 PhotoSokNative.setLang으로 알려 준다. 처음 값은 폰 언어. */
-    @Volatile private var uiLang: String = if (java.util.Locale.getDefault().language == "ko") "ko" else "en"
-    private fun tr(ko: String, en: String): String = if (uiLang == "en") en else ko
+    @Volatile private var uiLang: String = phoneLang()
+    /** 한국어면 ko, 아니면 영어 문장을 그 나라 말로(NativeL10n). {0}이 있으면 arg로 바꾼다. */
+    private fun tr(ko: String, en: String, arg: String? = null): String {
+        if (uiLang == "ko") return ko
+        val s = if (uiLang == "en") en else NativeL10n.t(uiLang, en)
+        return if (arg != null) s.replace("{0}", arg) else s
+    }
+    private fun phoneLang(): String {
+        val loc = java.util.Locale.getDefault()
+        val base = when (loc.language) { "in" -> "id"; else -> loc.language }
+        if (base == "zh") return if (loc.script == "Hant" || loc.country in setOf("TW", "HK", "MO")) "zh" else "en"
+        return if (base in SUPPORTED_LANGS) base else "en"
+    }
 
     private var adView: AdView? = null
     private var nativeAd: NativeAd? = null
@@ -669,7 +684,7 @@ class MainActivity : Activity() {
             background = GradientDrawable().apply { setColor(bg); setCornerRadii(floatArrayOf(dp(24).toFloat(), dp(24).toFloat(), dp(24).toFloat(), dp(24).toFloat(), 0f, 0f, 0f, 0f)) }
         }
         box.addView(TextView(this).apply { text = tr("저장했어요", "Saved"); setTextColor(fg); textSize = 20f; setTypeface(typeface, Typeface.BOLD) })
-        if (where.isNotBlank()) box.addView(TextView(this).apply { text = tr("${where}에서 확인하세요.", "Find it in $where."); setTextColor(muted); textSize = 14f; setPadding(0, dp(4), 0, dp(14)) })
+        if (where.isNotBlank()) box.addView(TextView(this).apply { text = tr("${where}에서 확인하세요.", "Find it in {0}.", where); setTextColor(muted); textSize = 14f; setPadding(0, dp(4), 0, dp(14)) })
 
         // 네이티브 광고: 아이콘·제목·설명·이미지·버튼, 그리고 "광고" 표시
         val adView = NativeAdView(this)
@@ -795,7 +810,7 @@ class MainActivity : Activity() {
         }
 
         @JavascriptInterface
-        fun setLang(code: String) { uiLang = if (code == "en") "en" else "ko" }
+        fun setLang(code: String) { uiLang = if (code in SUPPORTED_LANGS) code else "ko" }
 
         @JavascriptInterface
         fun setTheme(theme: String) {

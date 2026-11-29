@@ -16,6 +16,17 @@
 	<array>
 		<string>ko</string>
 		<string>en</string>
+		<string>ja</string>
+		<string>zh-Hant</string>
+		<string>es</string>
+		<string>pt-BR</string>
+		<string>de</string>
+		<string>fr</string>
+		<string>id</string>
+		<string>vi</string>
+		<string>th</string>
+		<string>hi</string>
+		<string>ar</string>
 	</array>
 	<key>CFBundleName</key>
 	<string>사진집사</string>

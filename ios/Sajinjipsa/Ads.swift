@@ -206,7 +206,7 @@ enum SavedSheet {
         let title = label(Lang.t("저장했어요", "Saved"), size: 20, weight: .bold, color: theme.text)
         stack.addArrangedSubview(title)
         if !place.isEmpty {
-            let sub = label(Lang.t("\(place)에서 확인하세요.", "Find it in \(place)."), size: 14, weight: .regular, color: theme.muted)
+            let sub = label(Lang.t("\(place)에서 확인하세요.", "Find it in {0}.", place), size: 14, weight: .regular, color: theme.muted)
             stack.setCustomSpacing(4, after: title)
             stack.addArrangedSubview(sub)
             stack.setCustomSpacing(14, after: sub)

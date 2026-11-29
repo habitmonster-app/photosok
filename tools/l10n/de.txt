@@ -1,0 +1,920 @@
+0|Fotos
+1|dein Gerät
+2|Dateien › Auf meinem iPhone › Photo Butler
+3|den Ordner Eigene Dateien › Download › 사진집사
+4|Nichts zu speichern. Bitte verarbeite die Datei erneut.
+5|Speichern fehlgeschlagen. Prüfe den Speicherplatz und versuche es erneut.
+6|Um in Fotos zu speichern, erlaube „Nur Fotos hinzufügen“ unter Einstellungen › Photo Butler › Fotos.
+7|Speichern in Fotos fehlgeschlagen. Bitte versuche es erneut.
+8|Nichts zu senden.
+9|In Fotos speichern
+10|Auch in Fotos speichern
+11|Speichern in Fotos fehlgeschlagen.
+12|Nutzungsbedingungen
+13|Senden
+14|Weitere Einstellungen
+15|4-Ecken-Korrektur
+16|Rechteckig zuschneiden
+17|Ziehe die vier nummerierten Punkte an die Ecken des Dokuments.
+18|Das geht nicht automatisch. Du kannst auch die Pfeiltasten nutzen.
+19|Ecken zurücksetzen
+20|Fotos werden geladen…
+21|Abbrechen
+22|Ergebnisvorschau
+23|Verarbeitet mit bis zu 6 MP und 3.000 px an der langen Seite. Prüfe Text und Ränder in der Vorschau.
+24|Editor schließen
+25|Bearbeitungsmodus
+26|Foto zum Bearbeiten
+27|Android: Sieh unter „Eigene Dateien → Downloads“ oder in den Downloads deines Browsers nach. Fotos erscheinen evtl. nicht sofort in der Galerie.
+28|iPhone · iPad: Wähle im Teilen-Menü „In Dateien sichern“. Wenn du in Safari geladen hast, sieh im Ordner Downloads der Dateien-App nach.
+29|Wenn ein In-App-Browser das Speichern blockiert, öffne diese Seite über das Menü in Chrome oder Safari und wähle die Fotos dort erneut.
+30|Zuschnittvorschau
+31|Stilvorschau
+32|Textvorschau
+33|PDF fertig
+34|PDF fertig · Text erhalten
+35|한국어로 보기
+36|Aufgabe wählen
+37|Starte mit dem Ergebnis, das du brauchst.
+38|Hinzugefügte Seiten
+39|Hinzugefügte Fotos
+40|Erfüllt deine Dateivorgaben
+41|Seitenvorschau
+42|Größe, Format und Seitenzahl geprüft.
+43|Prüfe weitere Anforderungen und die Lesbarkeit bitte selbst.
+44|Die Seiten kommen von oben nach unten ins PDF. Mit den Pfeilen änderst du die Reihenfolge.
+45|Alle speichern (ZIP)
+46|Mehrere Fotos werden als eine ZIP gespeichert. Entpacke sie, um die Fotos zu erhalten.
+47|Stopp
+48|Getrennt von den Originalen gespeichert
+49|Deine Originaldateien bleiben unverändert
+50|Vor dem Speichern prüfen
+51|Seiten und Fotos prüfen, dann speichern
+52|Kein Datei-Upload
+53|Alles läuft auf diesem Gerät
+54|Grenzen und Hinweise zum Speichern
+55|Füge Fotos und PDFs zusammen hinzu und ordne die Seiten. „Text behalten · zusammenfügen“ erhält den PDF-Text, garantiert aber keine Größe. „Größe einhalten“ wandelt PDF-Seiten in Bilder um, dadurch gehen durchsuchbarer Text, Formularfelder und E-Signaturen verloren. Passwortgeschützte PDFs werden nicht unterstützt.
+56|Unter „Dokument korrigieren“ verschiebst du die vier Ecken, um Ränder und Neigung zu begradigen. Korrigierte PDF-Seiten werden zu Bildern. Automatische Randerkennung und OCR gibt es nicht.
+57|Bis zu 40 MB pro Datei, 200 MB Originale und 20 Seiten insgesamt. Sehr große Fotos werden evtl. auf 24 MP verkleinert. Lässt sich HEIC nicht direkt öffnen, wird es auf dem Gerät in PNG umgewandelt (bis 12 MP und 4.096 px an der langen Seite); HEIC über 32 MP kann zum Schutz des Geräts abgelehnt werden.
+58|Kameradaten werden aus Fotos und größenangepassten PDFs entfernt. „Text behalten · zusammenfügen“ entfernt keine Daten in vorhandenen PDFs und keinen Text in Fotos. Speichern bittet den Browser um den Download; dort kannst du auch „Datei öffnen“ oder „Teilen“ nutzen.
+59|PDF-Seiten prüfen
+60|PDFs aus Fotos sind nicht durchsuchbar.
+61|Ausgabe wählen
+62|Fotoaufgabe wählen
+63|Über die Qualität verkleinern
+64|PDF-Vorschau schließen
+65|Photo Butler
+66|Photo Butler · Dateien vor dem Senden aufräumen
+67|Fotos in der Größe, die du brauchst, Dokumente in einer Datei. Verkleinere, ordne und prüfe Fotos und PDFs in Photo Butler, bevor du speicherst.
+68|Der letzte Schritt vor dem Senden.
+69|Photo Butler Start
+70|Zum dunklen Modus wechseln
+71|Zum hellen Modus wechseln
+72|Fotos & PDFs verkleinern
+73|Reinlegen,
+74|sofort leichter
+75|Wähle eine Größe und wir bleiben darunter. Deine Originale bleiben unberührt.
+76|Dateigröße verringern
+77|Auf Zielgröße bringen
+78|Skalieren
+79|Lange Seite · genaue Pixel
+80|Format umwandeln
+81|JPG · PNG · WebP
+82|Zu PDF zusammenfügen
+83|Bis zu 20 Seiten
+84|Stil
+85|43 Filter · manuelle Feinabstimmung
+86|Filter · Sticker · Neontext
+87|Retusche & lokale Anpassung
+88|Flecken wegwischen · bemalte Stellen aufhellen
+89|Retusche schließen
+90|Foto zum Retuschieren
+91|Flecken entfernen
+92|Lokal anpassen
+93|Pinselgröße
+94|Malen
+95|Radierer
+96|Pinsel
+97|Helligkeit der Fläche
+98|Sättigung der Fläche
+99|Farbtemperatur der Fläche
+100|Bemalte Fläche zeigen
+101|Rückgängig
+102|Gedrückt halten fürs Original
+103|Retuschieren & speichern
+104|Wird nur auf deinem Handy bearbeitet. Nicht verwenden, wo bearbeitete Fotos nicht erlaubt sind.
+105|Wische über Flecken und kleine Spuren, um sie mit der Umgebungsfarbe zu füllen. Kurze, kleine Striche wirken am natürlichsten.
+106|Male einen Bereich an und ändere dann mit den Reglern nur diesen Bereich.
+107|Fleckenentfernung ist bei 3,5×4,5 cm ausgeschaltet.
+108|Wische oder male zuerst über die Stelle, die du korrigieren willst.
+109|Retuschiertes Foto gespeichert.
+110|Retusche angewendet.
+111|Retusche fehlgeschlagen. Bitte versuche es erneut.
+112|Sticker erstellen
+113|Personen oder Gesichter als Sticker ausschneiden
+114|Sticker-Werkstatt schließen
+115|Originalfoto
+116|Sticker-Vorschau
+117|Person wird gesucht…
+118|Ausschnitt
+119|Person ausschneiden
+120|Gesichtsoval
+121|Ovalgröße
+122|Weißer Rand
+123|Dünn
+124|Dick
+125|Keiner
+126|Ton
+127|Hell
+128|Pur
+129|Warm
+130|Herbst
+131|Wird nur auf deinem Handy ausgeschnitten. Klappt am besten, wenn sich die Person klar vom Hintergrund abhebt.
+132|PNG speichern
+133|Zu meinen Stickern
+134|Zieh das gestrichelte Oval links auf das Gesicht und passe die Größe an.
+135|Hintergrund entfernt. Rechts siehst du deinen Sticker.
+136|Kein Gesicht gefunden. Zieh das Oval passend.
+137|Keine Person gefunden. Versuche ein anderes Foto.
+138|Nichts ausgeschnitten. Bitte anpassen.
+139|Sticker konnte nicht erstellt werden. Bitte versuche es erneut.
+140|Auf diesem Gerät lassen sich keine Sticker speichern. Bitte als PNG speichern.
+141|Zu Meine Sticker hinzugefügt. Du findest ihn unter Stil → Sticker → Meine Sticker.
+142|Transparenter Sticker gespeichert.
+143|Sticker-Pakete
+144|Meine Sticker
+145|Herzen
+146|Gesichter
+147|Party
+148|Süß
+149|Reisen
+150|Essen
+151|Labels
+152|Auto-Farbe
+153|Text
+154|Stil-Werkzeuge
+155|Anpassungen
+156|Textstil
+157|Tiere
+158|Wetter
+159|Emoji
+160|Text-Labels
+161|+ Erstellen
+162|Gewählten Sticker auf Gesichter setzen
+163|Keine Gesichter gefunden.
+164|Klebeband
+165|Stempel
+166|Anpassen
+167|Effekte
+168|Sticker
+169|HDR
+170|Weiches Leuchten
+171|Drama
+172|Grunge
+173|Noir
+174|Retrolux
+175|Klarheit
+176|Leuchten
+177|Gradationskurve
+178|Ziehe Punkte nach oben oder unten, um die Helligkeit zu ändern
+179|Auto-Weißabgleich
+180|S-Kurve
+181|Kurve zurücksetzen
+182|Farben automatisch ausgeglichen. Feinschliff mit Farbtemperatur und Tönung.
+183|Keine Bereiche zum Ausgleichen gefunden.
+184|Porträt-Hintergrundunschärfe
+185|Unschärfe
+186|Hintergrund weich
+187|Aus
+188|Findet die Person und macht nur den Hintergrund unscharf. Fotos ohne Person bleiben gleich.
+189|Doppelbelichtung
+190|Foto zum Überblenden wählen
+191|Anderes Foto wählen
+192|Überblendetes Foto entfernen
+193|Mischmodus
+194|Aufhellen
+195|Abdunkeln
+196|Überlagern
+197|Nur in der Person
+198|Stärke der Überblendung
+199|Foto zum Überblenden ließ sich nicht öffnen.
+200|Keine Person gefunden, daher ist die Hintergrundunschärfe nicht verfügbar.
+201|Sticker & Text
+202|Text zum Einfügen
+203|Text hinzufügen
+204|Texteffekt
+205|Einfach
+206|Neon
+207|Textmarker
+208|Sprechblase
+209|Drehen
+210|Stickergröße
+211|Stickerdrehung
+212|Diesen Sticker löschen
+213|Alle Sticker entfernen
+214|Du kannst bis zu 20 Sticker hinzufügen.
+215|Gib zuerst den Text ein.
+216|Ziehe Sticker, um sie zu verschieben. Tippe einen an, um Größe oder Drehung zu ändern.
+217|Tippe auf ein Emoji oder gib Text ein, um ihn hinzuzufügen.
+218|Foto konnte nicht erneut gelesen werden. Entferne es und füge es neu hinzu.
+219|Foto konnte nicht gelesen werden. Prüfe, ob es auf dein Handy geladen ist, und wähle es erneut.
+220|Konnte nicht abgeschlossen werden. Bitte versuche es erneut.
+221|Band · Schatten · Box
+222|Fotogrößen-Vorlagen
+223|3×4 · 3,5×4,5 cm · Abzüge
+224|Fotos oder PDFs hinzufügen
+225|Du kannst Dateien auch hierher ziehen.
+226|Dateien hinzufügen
+227|Foto aufnehmen
+228|Aus Dateien wählen (inkl. PDF)
+229|JPG · PNG · WebP · HEIC · PDF-Seiten als Fotos
+230|JPG · PNG · WebP · bis zu 20 auf einmal
+231|Mit Beispieldokumenten testen
+232|Füge hinzu, was in eine Datei soll
+233|Fotos und PDFs zusammen · bis zu 20 Seiten
+234|Füge Dateien hinzu, um zu starten
+235|Dateien werden gelesen
+236|Fotos werden vorbereitet
+237|Seiten werden gesammelt
+238|PDF erstellen
+239|Dateien hinzufügen → Einstellungen wählen → Ergebnis prüfen
+240|Als Fotos speichern
+241|Größe · Maße · Format
+242|Seiten · Größe
+243|Größenlimit pro Foto
+244|Lange Seite des Fotos
+245|Speicherformat
+246|Speichert ein JPG · Original bleibt
+247|Speichert im gewählten Format · Original bleibt
+248|Erstellt ein neues JPG ohne Standort- und Kameradaten. Transparente Bereiche werden weiß.
+249|Bereits kleine Fotos behalten evtl. Format und Kameradaten. Beim Umwandeln in JPG werden transparente Bereiche weiß.
+250|Erstellt ein neues JPG mit gleichen Proportionen, ohne Kameradaten. Transparente Bereiche werden weiß.
+251|Die neue Datei enthält keine Kameradaten. PNG und WebP behalten die Transparenz.
+252|Speichert ein neues JPG ohne Standort- und Kameradaten.
+253|Transparente Hintergründe werden weiß.
+254|Größe wählen
+255|Zielgröße
+256|Winzig
+257|Kleiner Anhang
+258|Formulare · Bewerbungen
+259|Zum Teilen
+260|Andere Größe eingeben
+261|10–40.000 KB · 1 KB = 1.000 Byte
+262|100–40.000 KB · 1 MB = 1.000.000 Byte
+263|KB oder weniger
+264|Oder nach Qualität
+265|Hoch
+266|Mittel
+267|Niedrig
+268|Wir bleiben
+269|unter der Größe,
+270|die du wählst.
+271|Falls nötig, wird das Foto auch kleiner.
+272|Speichert neu in der gewählten Qualität,
+273|gleiche Maße
+274|.
+275|Die Dateigröße hängt vom Foto ab.
+276|Fotogrößen-Vorlagen (cm)
+277|Fotogrößen für Einreichungen
+278|Halbe Größe
+279|Klein
+280|3×4 cm · JPG unter 200 KB
+281|2,5×3,5 cm · JPG unter 200 KB
+282|3,5×4,5 cm · weißer Hintergrund
+283|3×4 cm, JPG, unter 200 KB, ohne Rand. 354×472 px entsprechen 300 dpi. Das stellt nur die Fotogröße ein; prüfe immer die Vorgaben der Stelle, an die du es schickst.
+284|2,5×3,5 cm, JPG, unter 200 KB, ohne Rand. 295×413 px entsprechen 300 dpi. Das stellt nur die Fotogröße ein; prüfe immer die Vorgaben der Stelle, an die du es schickst.
+285|3,5×4,5 cm, weißer Hintergrund, ohne Rahmen. 413×531 px entsprechen 300 dpi. Die Gesichtsposition wird automatisch angepasst, der Scheitel ist aber geschätzt. Viele Stellen akzeptieren in dieser Größe keine bearbeiteten Fotos, daher sind Hintergrundwechsel, Schärfen und Fleckenentfernung aus. Prüfe immer die Vorgaben der Stelle, an die du es schickst.
+286|Alle Hintergründe weiß machen
+287|Breite und Höhe festlegen
+288|Breite (px)
+289|Höhe (px)
+290|Von der Mitte zuschneiden und füllen
+291|Ganzes Foto mit weißem Rand behalten
+292|Wenn die Proportionen abweichen
+293|Kein Zuschneiden oder Strecken; weiße Ränder füllen die Lücke. Prüfe die geforderte Größe bitte selbst.
+294|Bei abweichenden Proportionen schneiden wir von der Mitte zu. Tippe bei jedem Foto auf „Zuschnitt anpassen“, um Position und Zoom festzulegen.
+295|Lange Seite
+296|800 px · klein
+297|1.280 px · leicht
+298|1.600 px · Standard
+299|2.048 px · scharf
+300|Eigene
+301|Lange Seite (100–8.000 px)
+302|Behält die Proportionen.
+303|Kleine Fotos werden nie vergrößert.
+304|Format
+305|JPG · ideal zum Teilen
+306|PNG · behält Transparenz
+307|WebP · leicht fürs Web
+308|Manche Formate machen die Datei größer.
+309|JPG macht transparente Hintergründe weiß.
+310|Standort & Kameradaten entfernen
+311|Text und Gesichter im Foto bleiben unverändert
+312|Ausgabe
+313|Wartet
+314|Wird verarbeitet…
+315|Wird verarbeitet…
+316|Originale bleiben erhalten
+317|Mit neuen Einstellungen erneut verarbeiten
+318|Ergebnis alter Einstellungen · erneut verarbeiten zum Aktualisieren
+319|Frühere Ergebnisse bleiben. Verarbeite erneut, um die neuen Einstellungen anzuwenden.
+320|Standort & Kameradaten entfernt
+321|Vergleichen
+322|Speichern
+323|Teilen
+324|Hinzufügen
+325|Leeren
+326|OK
+327|Zurück
+328|Weiter
+329|Zuschnitt anpassen
+330|Zuschnitt neu anpassen
+331|Weißer Hintergrund
+332|Stil bearbeiten
+333|Text bearbeiten
+334|Dokument korrigieren
+335|Änderungen verwerfen
+336|Foto speichern
+337|Fotos vergleichen
+338|Vergleich schließen
+339|Schieberegler bewegen, um vorher und nachher zu vergleichen
+340|Dieses Foto speichern
+341|Original
+342|Ergebnis
+343|Bearbeitetes Foto
+344|Fotos und Ergebnisse
+345|Hinzugefügte Dateien
+346|Neuestes Ergebnis
+347|Ergebnis alter Einstellungen
+348|Bisher gespart
+349|Insgesamt eingesparter Speicher bei deinen gespeicherten Fotos.
+350|Wähle unten die Einstellungen und verkleinere sofort.
+351|Wähle unten eine PDF-Größe und erstelle es.
+352|Größe einhalten
+353|Text behalten · zusammenfügen
+354|PDF-Modus
+355|PDF-Seiten werden zu Bildern und verlieren durchsuchbaren Text. Gespeichert passend zur Gesamtgröße.
+356|Das ist die
+357|Größe des ganzen PDFs
+358|, nicht pro Foto
+359|Ganze Datei
+360|PDF-Gesamtlimit (KB)
+361|Dateiname
+362|z. B. Unterlagen_Name
+363|Unterlagen
+364|Seitenform
+365|PDF-Seitenform
+366|A4 · ans Dokument anpassen
+367|Fotoproportionen behalten
+368|A4 fügt Ränder hinzu, ohne zuzuschneiden.
+369|Müsste zu stark verkleinert werden, bitten wir dich, die Größe zu erhöhen. Prüfe den Text vor dem Speichern in der Vorschau.
+370|Größenlimit für das PDF
+371|Seiten in eine Datei packen
+372|Um die Größe einzuhalten, werden PDF-Seiten zu Bildern. Durchsuchbarer und markierbarer Text geht verloren.
+373|Behält vorhandene PDF-Seiten. Fotos werden nicht durchsuchbar gemacht. Die Größe ist nicht begrenzt, Formulare oder E-Signaturen bleiben evtl. nicht erhalten.
+374|Seiten werden als Bilder ohne Standort- und Kameradaten gespeichert. Sichtbarer Text und persönliche Daten bleiben.
+375|PDF-Seiten behalten ihre Größe; Fotos nutzen die gewählte Seitenform. Vorhandene Metadaten werden nicht entfernt.
+376|Dieses PDF besteht aus Bildseiten. Text lässt sich nicht suchen oder markieren, zoome also hinein, um Kleingedrucktes zu prüfen.
+377|Durchsuchbarer Text in vorhandenen PDFs bleibt erhalten. Fotos und Scans erhalten keine OCR. Prüfe Formulare und E-Signaturen separat.
+378|Fertig innerhalb deines Größenlimits
+379|Größe geprüft
+380|Seiten in einer Datei zusammengefasst
+381|Seiten bereit
+382|Das vorherige PDF ist noch da
+383|Prüfe vor dem Speichern Seitenreihenfolge und Kleingedrucktes.
+384|Seiten oder Einstellungen haben sich geändert. Erstelle das PDF neu, um sie anzuwenden.
+385|PDF speichern
+386|PDF teilen
+387|Vorheriges PDF speichern
+388|Vorheriges PDF teilen
+389|PDF wird erstellt…
+390|Datei wird vorbereitet…
+391|Seite nach oben
+392|Seite nach unten
+393|Seite 90° drehen
+394|Dokumentseite korrigieren
+395|Seite löschen
+396|Foto bearbeiten
+397|Drehen ↻
+398|Dateityp
+399|Ein PDF
+400|Gesamtgröße
+401|Größenlimit
+402|Nicht festgelegt
+403|Seiten
+404|Vorhandene PDF-Seiten behalten
+405|Aus Bildseiten erstellt
+406|Standort & Kameradaten
+407|Entfernt
+408|Nicht entfernt
+409|Neu erstellen, um neue Einstellungen anzuwenden
+410|Behält vorhandene PDF-Seiten
+411|Passt die Größe des ganzen PDFs an
+412|Wie klein?
+413|Alles erledigt
+414|Erneut verkleinern
+415|Wird verkleinert…
+416|Gestoppt.
+417|Verkleinern fehlgeschlagen.
+418|Zuschnitt schließen
+419|Mitte
+420|So zuschneiden
+421|Ans Gesicht anpassen
+422|Zoom
+423|Ziehe, um das Foto zu verschieben; zum Zoomen Finger spreizen oder Regler nutzen.
+424|Zum Verschieben seitlich ziehen. Hineinzoomen, um auch nach oben und unten zu verschieben.
+425|Zum Verschieben nach oben oder unten ziehen. Hineinzoomen, um auch seitlich zu verschieben.
+426|Hineinzoomen, um das Foto zu ziehen.
+427|Gesichter werden gesucht…
+428|Ans Gesicht angepasst
+429|Kein Gesicht gefunden, daher von der Mitte zugeschnitten.
+430|Kein Gesicht gefunden. Bitte von Hand anpassen.
+431|Das Kinn ist abgeschnitten
+432|Der Scheitel ist abgeschnitten. Ein Foto aus etwas größerer Entfernung klappt besser
+433|Das Gesicht ist zu groß. Nimm ein Foto aus größerer Entfernung
+434|Das Gesicht ist zu klein. Bitte hineinzoomen
+435|Gesichtserkennung ist auf diesem Gerät nicht verfügbar.
+436|Gesichtserkennung ist nicht verfügbar.
+437|Hintergrundwechsel ist bei 3,5×4,5 cm ausgeschaltet.
+438|Hintergrund in Weiß geändert. Prüfe die Haarränder unter Vergleichen.
+439|Hintergrund konnte nicht geändert werden.
+440|Text schließen
+441|Ziehe den Text, um ihn zu verschieben.
+442|Band
+443|Schatten
+444|Box
+445|Textfarbe
+446|Weiß
+447|Schwarz
+448|Limette
+449|Gelb
+450|Größe
+451|Textgröße
+452|Nur anwenden
+453|Text einfügen & speichern
+454|Bitte gib einen Text ein.
+455|Text hinzugefügt. Du kannst jetzt verkleinern oder speichern.
+456|Text hinzugefügt und gespeichert.
+457|Text konnte nicht hinzugefügt werden. Bitte versuche es erneut.
+458|Stil schließen
+459|Filter
+460|Stärke
+461|Filterstärke
+462|Format
+463|Instagram-Format
+464|Stil anwenden & speichern
+465|Zurücksetzen
+466|Als meinen Filter speichern
+467|Diesen Filter löschen
+468|Ziehe das Foto, um den sichtbaren Ausschnitt zu wählen.
+469|Wähle ein Instagram-Format für 1080 px Breite.
+470|Wähle ein Format für 1080 px Breite.
+471|Fügt Ränder hinzu, damit das ganze Foto zu sehen ist.
+472|Quadrat 1:1
+473|Hochformat 4:5
+474|Story 9:16
+475|Querformat 1,91:1
+476|Füllen
+477|Weiße Ränder
+478|Schwarze Ränder
+479|Weicher Hintergrund
+480|Helligkeit
+481|Kontrast
+482|Sättigung
+483|Farbtemperatur
+484|Tönung
+485|Verblassen
+486|Schärfe
+487|Vignette
+488|Körnung
+489|Stil angewendet. Du kannst jetzt Text hinzufügen oder verkleinern.
+490|Foto mit Stil gespeichert.
+491|Stil konnte nicht angewendet werden. Bitte versuche es erneut.
+492|Filter gelöscht.
+493|Du kannst bis zu 30 Filter speichern.
+494|Auf diesem Gerät lassen sich keine Filter speichern.
+495|Schärfen
+496|Kühl
+497|Sanft
+498|Matt
+499|Frisch
+500|Mintschatten
+501|Cremeweiß
+502|Frühlingsrosa
+503|Pastell
+504|Lavendel
+505|Pfirsich
+506|Morgensonne
+507|Regentag
+508|Café
+509|Lecker
+510|Dessert
+511|Klarer Alltag
+512|Haustiere
+513|Sonnenuntergang
+514|Blauer Himmel
+515|Wald
+516|Meer
+517|Winterschnee
+518|Film
+519|Verblasster Film
+520|90er
+521|Sofortbild
+522|Warmer Film
+523|Teal & Orange
+524|Nachtstraße
+525|Kino warm
+526|Kino kühl
+527|Alter Film
+528|S/W
+529|S/W kräftig
+530|S/W weich
+531|Sepia
+532|S/W blau
+533|S/W-Film
+534|Zuschnitt gesetzt. Zum Anwenden erneut verarbeiten.
+535|Dokumentkorrektur gesetzt. Zum Anwenden erneut verarbeiten.
+536|Zurück zur unbearbeiteten Seite.
+537|Mit diesen Einstellungen schon erledigt. Du kannst jetzt speichern.
+538|Gestoppt. Fertige Fotos lassen sich noch speichern.
+539|An das Teilen-Menü gesendet.
+540|Dieser Browser kann Fotos nicht direkt teilen. Erst speichern, dann senden.
+541|Teilen-Menü ließ sich nicht öffnen. Speichere das Foto zuerst und sende es dann.
+542|Alles auf einmal speichern ging nicht. Bitte speichere die Fotos einzeln.
+543|Gespeichert.
+544|Speichern fehlgeschlagen. Bitte versuche es erneut.
+545|Beispiel-Landschaft hinzugefügt. Wähle Einstellungen und vergleiche das Ergebnis.
+546|Beispiel konnte nicht geladen werden. Bitte wähle ein Foto.
+547|Import gestoppt. Bereits hinzugefügte Seiten bleiben.
+548|Du kannst insgesamt bis zu 20 Seiten hinzufügen.
+549|Dateien über 40 MB wurden übersprungen.
+550|Leere Dateien wurden übersprungen.
+551|Originale dürfen zusammen bis zu 200 MB groß sein.
+552|Bitte wähle ein Foto oder PDF.
+553|Dateien werden vorbereitet.
+554|PDF-Seiten werden gelesen.
+555|Fotos werden vorbereitet.
+556|So klein wird es schwer. Bitte erhöhe die Zielgröße etwas.
+557|Bei dieser Breite und Höhe wird die Zielgröße überschritten. Erhöhe die Größe oder verringere die Maße.
+558|Foto konnte nicht verarbeitet werden. Bitte versuche ein anderes.
+559|Gib ein Ziel zwischen 10 und 40.000 KB ein.
+560|Gib ganze Zahlen zwischen 100 und 4.000 px ein.
+561|Gib eine lange Seite zwischen 100 und 8.000 px ein.
+562|Gib eine PDF-Größe zwischen 100 und 40.000 KB ein.
+563|PDF gespeichert.
+564|PDF konnte nicht gespeichert werden. Bitte versuche es erneut.
+565|PDF an das Teilen-Menü gesendet.
+566|Teilen-Menü ließ sich nicht öffnen. Speichere das PDF zuerst und sende es dann.
+567|Speichere das PDF zuerst und sende es dann. Dieser Browser kann Dateien nicht direkt teilen.
+568|Dein PDF ist fertig. Prüfe die Seiten und speichere dann.
+569|PDF konnte nicht erstellt werden. Prüfe die Dateien und die Zielgröße.
+570|PDF konnte nicht erstellt werden. Bitte sieh dir die Hinweise an.
+571|Gestoppt. Ein vorheriges PDF bleibt erhalten.
+572|Ein PDF mit diesen Einstellungen gibt es schon. Du kannst es jetzt speichern.
+573|PDF wird vorbereitet
+574|Seiten werden zusammengefügt
+575|Seiten werden zusammengefügt und Größe geprüft
+576|Eine neue Version ist da.
+577|Neu laden
+578|Nichts geteilt. Nutze „Dateien hinzufügen“.
+579|Geteilte Dateien konnten nicht gelesen werden. Nutze „Dateien hinzufügen“.
+580|Geteilte Dateien konnten nicht gelesen werden.
+581|Bis zu 20 auf einmal. Nur die ersten 20 wurden hinzugefügt.
+582|Verkleinern fehlgeschlagen. Wähle in den Detaileinstellungen eine andere Größe.
+583|Vom Handy teilen
+584|Dateien werden gespeichert
+585|Schließen
+586|Dieser Browser kann das Speichern nicht bestätigen. Sieh in deinen Downloads nach oder nutze eine der Optionen unten.
+587|Download angefordert.
+588|Download erneut angefordert.
+589|Erneut herunterladen
+590|Datei öffnen
+591|Datei öffnen · neuer Tab
+592|Teilen · in Dateien sichern
+593|Open-Source-Software
+594|Info
+595|Nur auf deinem Gerät verarbeitet
+596|Fotos werden nicht auf einen Server hochgeladen
+597|Dieser Bildschirm sendet keine Dateien an einen Server.
+598|Ecken erneut anpassen
+599|Bearbeitung abgebrochen.
+600|Wird korrigiert…
+601|Anwenden
+602|Richte die vier Ecken an den Dokumenträndern aus, ohne dass sie sich überschneiden.
+603|Oben links
+604|Oben rechts
+605|Unten rechts
+606|Unten links
+607|Dokumente begradigen
+608|Ränder zuschneiden · Perspektive korrigieren
+609|Datenschutzerklärung
+610|Foto mit Gesichtsrahmen
+611|Sagt dir, wann dein Gesicht im Rahmen sitzt
+612|Kamera schließen
+613|Kamera wechseln
+614|Foto aufnehmen
+615|Kamera startet…
+616|Sorge für gutes Licht und eine schlichte Wand hinter dir. Schau in die Kamera und vermeide Spiegelungen in der Brille und Schatten.
+617|Kamera nicht verfügbar. Erlaube den Kamerazugriff in den Einstellungen oder nutze die normale Kamera.
+618|Bring dein Gesicht in die gestrichelte Linie
+619|Kein Gesicht gefunden. Schau innerhalb der gestrichelten Linie in die Kamera
+620|Etwas näher kommen
+621|Etwas zurückgehen
+622|Etwas nach rechts
+623|Etwas nach links
+624|Kamera etwas anheben
+625|Kamera etwas senken
+626|Gut. Jetzt auslösen
+627|Foto konnte nicht aufgenommen werden. Bitte versuche es erneut.
+628|Foto hinzugefügt. Wird ans Gesicht angepasst.
+629|Druckbogen erstellen (Papier und Abstand)
+630|Hintergrund aller Fotos ändern
+631|Hintergrundfarbe
+632|Hintergrund ändern
+633|Hintergrund schließen
+634|Hellgrau
+635|Hellblau
+636|Himmelblau
+637|Behält die Person und füllt den Hintergrund mit der gewählten Farbe. Für Profil- oder Bewerbungsfotos, bei denen der Hintergrund frei ist. Nicht verfügbar bei 3,5×4,5 cm.
+638|Papier
+639|Abstand
+640|2 mm
+641|4 mm
+642|10×15 cm (4×6 Zoll)
+643|13×18 cm (5×7 Zoll)
+644|A4 (Drucker zu Hause)
+645|Die grüne Linie ist die Mitte; blaue Striche markieren Scheitel und Kinn
+646|Scheitel
+647|Kinn
+648|Unscharfe Fotos klären · Rauschen mindern
+649|Schärfen schließen
+650|Vorher
+651|Nachher
+652|Ziehe die Mittellinie, um vorher und nachher zu vergleichen.
+653|Leicht
+654|Stark
+655|Feines Rauschen mindern
+656|Macht weiche Kanten schärfer und mindert körniges Rauschen, alles auf deinem Handy. Stark verwackelte Fotos werden evtl. kaum besser. Nicht verwenden, wo bearbeitete Fotos nicht erlaubt sind.
+657|Geschärft speichern
+658|Schärfen ist bei 3,5×4,5 cm ausgeschaltet.
+659|Geschärftes Foto gespeichert.
+660|Geschärft. Prüfe es unter Vergleichen.
+661|Schärfen fehlgeschlagen. Bitte versuche es erneut.
+662|Ohne Werbung nutzen
+663|Gerade werbefrei
+664|Eine Werbung ansehen, 24 Stunden werbefrei
+665|Für die nächsten 24 Stunden keine Werbung.
+666|Die Werbung lädt noch. Bitte versuche es gleich noch einmal.
+667|Sieh die Werbung bis zum Ende, um werbefrei zu werden.
+668|Werbung konnte nicht geöffnet werden. Bitte versuche es später.
+669|Werbe-Datenschutz
+670|Speicher freigeben
+671|Große Fotos verkleinern · ähnliche aufräumen
+672|Große Fotos verkleinern · Duplikate & Ähnliche aufräumen
+673|Große Fotos verkleinern
+674|Ähnliche
+675|Fotozugriff erlauben
+676|Um große und ähnliche Fotos zu finden, müssen wir deine Galerie durchsehen. Das passiert nur hier, und Fotos verlassen nie dein Handy.
+677|Um große, doppelte und ähnliche Fotos zu finden, müssen wir deine Galerie durchsehen. Das passiert nur hier, und Fotos verlassen nie dein Handy.
+678|Groß
+679|Duplikate
+680|Doppelte Fotos finden
+681|Keine doppelten Fotos gefunden.
+682|Duplikate werden gruppiert…
+683|★ ist das Foto, das bleibt (das größte, zuerst gespeicherte). Die anderen sind identische Kopien.
+684|Android fragt immer nach, bevor etwas ersetzt oder entfernt wird.
+685|Originale kommen in den Papierkorb und lassen sich 30 Tage lang wiederherstellen.
+686|In den Einstellungen erlauben
+687|Speicher freigeben schließen
+688|Fast Originalqualität behalten
+689|Kleiner (2.560 px an der langen Seite)
+690|Aufnahmedatum und Fotoinfos bleiben erhalten. Fotos, die nicht kleiner werden, werden übersprungen.
+691|Auswahl aufheben
+692|Alle auswählen
+693|Zu suchende Fotogröße
+694|Wie stark verkleinern
+695|Weiter aufräumen
+696|Abgebrochen. Originale sind unverändert und die kleineren Kopien wurden entfernt.
+697|Abgebrochen. Nichts wurde entfernt.
+698|★ ist das schärfste Foto, das bleibt. Tippe auf Fotos, um auszuwählen, was weg soll.
+699|★ Behalten
+700|Ähnliche Fotos finden
+701|Keine großen Fotos zum Verkleinern.
+702|Keine ähnlichen Fotos gefunden.
+703|Erneut suchen
+704|Fotos werden durchsucht…
+705|Android fragt, ob die Originale in den Papierkorb sollen.
+706|Kein Foto wurde kleiner. Nichts hat sich geändert.
+707|Fotos konnten nicht verkleinert werden.
+708|Fotos konnten nicht geladen werden.
+709|Fotos konnten nicht geladen werden. Bitte versuche es erneut.
+710|In der Android-App verfügbar
+711|Speicher freigeben räumt direkt die Galerie deines Handys auf und funktioniert daher nur in der Photo Butler App.
+712|Benötigt Android 11 oder neuer
+713|Originale sicher in den Papierkorb zu verschieben gibt es erst ab Android 11, daher geht es auf diesem Handy nicht.
+714|Nur die Fotos, die du wählst
+715|Keine Fotoberechtigung nötig: Nur die gewählten Fotos werden geöffnet. Dateien verlassen nie dein Handy.
+716|Verkleinern und Stile brauchen keine Fotoberechtigung. Galeriezugriff fragen wir nur für Speicher freigeben an. Dateien verlassen nie dein Handy.
+717|Fotos wählen und verkleinern
+718|Schnelle Zielgröße
+719|Genau die Größe, die du brauchst
+720|Wähle 100 KB, 200 KB, 500 KB … und wir bleiben darunter. Dein Original bleibt, wie es ist.
+721|Keine Fotozugriffs-Berechtigung
+722|Wir öffnen nur die Fotos, die du wählst, und Dateien verlassen nie dein Handy. Alles läuft auf dem Gerät.
+723|Von der Dateigröße bis zur lustigen Bearbeitung
+724|Fotogrößen, Filter und Text, Privates verdecken – alles in einer App.
+725|Überspringen
+726|Los geht’s
+727|Am häufigsten genutzt
+728|Weitere Werkzeuge
+729|Bearbeiten
+730|Zurück zum Start
+731|Kontur · Wasserzeichen
+732|Private Daten verdecken
+733|Nummern · Namen · Gesichter
+734|Verdecken
+735|Mehr verdecken
+736|Kontur
+737|Wiederholtes Wasserzeichen
+738|Deckkraft
+739|Ausrichtung
+740|Rot
+741|Pink
+742|Marine
+743|Textdeckkraft
+744|Links
+745|Rechts
+746|Der Text wiederholt sich diagonal über das Foto. Verringere die Deckkraft, um ihn blasser zu machen.
+747|Nur zur Einreichung
+748|KOPIE
+749|Für andere Zwecke ungültig
+750|Nur zur Identitätsprüfung
+751|Heutiges Datum
+752|Rahmen
+753|Schwarzer Rand
+754|Polaroid
+755|Abgerundet
+756|Datumsstempel
+757|Auf alle Fotos anwenden
+758|Zieh ein Feld über das, was du verdecken willst. Ein neuer Stil gilt ab dem nächsten Feld.
+759|Mosaik
+760|Für Ausweis- oder Kontonummern ist Schwarz am sichersten.
+761|Kleiner Text kann durch ein Mosaik noch lesbar sein. Nutze Schwarz für wichtige Nummern.
+762|Unschärfe passt zu Gesichtern und Hintergründen. Für Text ist Schwarz sicherer.
+763|Gesichter finden und verdecken
+764|Gesichter werden gesucht…
+765|Alles löschen
+766|Verdecken und speichern
+767|Verdecken schließen
+768|Zieh Felder über das, was verdeckt werden soll
+769|Verdeckungsstil
+770|Keine Gesichter gefunden. Bitte zieh die Felder selbst.
+771|Verdecken fehlgeschlagen. Bitte versuche es erneut.
+772|Verdecktes Foto gespeichert.
+773|Druckbogen erstellen (mehrere auf 10×15 cm)
+774|Druckbogen
+775|Druckbogen schließen
+776|Drucke in 10×15 cm (4×6 Zoll) im Fotoladen oder am Fotoautomaten, in Originalgröße ohne Seitenanpassung oder Rand. Drucker weichen etwas ab, prüfe also den ersten Abzug.
+777|Druckbogen speichern
+778|Druckbogen-Vorschau
+779|Wird erstellt…
+780|Druckbogen gespeichert.
+781|Druckbogen konnte nicht erstellt werden.
+782|Wähle zuerst ein Fotoformat.
+783|Wähle zuerst ein Foto.
+784|Das Foto ist größer als das Druckpapier.
+785|Fotos aufnehmen
+786|In-App-Kamera · Selbstauslöser · Raster
+787|Selbstauslöser aus
+788|Selbstauslöser
+789|Raster
+790|In der Galerie speichern
+791|Auch in der Galerie speichern
+792|Vollbild
+793|Mach mehrere Fotos und tippe auf Fertig, um alle hinzuzufügen. Die Fotos bleiben auf deinem Handy.
+794|Du kannst bis zu 20 auf einmal aufnehmen. Tippe zum Hinzufügen auf Fertig.
+795|Speichern in der Galerie fehlgeschlagen.
+796|Fertig
+797|Liebe
+798|Liebes-Sticker
+799|Layout
+800|Hochformat 3:4
+801|Querformat 4:3
+802|Ränder hinzufügen
+803|Hintergrund
+804|Creme
+805|Aprikose
+806|Mint
+807|Farbe aus dem Foto
+808|Einzeln
+809|Oben & unten
+810|Nebeneinander
+811|Groß oben
+812|Groß links
+813|3 Zeilen
+814|3 Spalten
+815|Groß links + 2
+816|Groß oben + 2
+817|4er-Raster
+818|6er-Raster
+819|Kreis
+820|Foto darüberlegen
+821|Foto zum Hinzufügen
+822|Ziehe ein platziertes Foto, um es zu verschieben, und ändere Größe und Form unten.
+823|Foto für ein Feld
+824|Feldfoto zoomen
+825|Spiegeln
+826|Mit nächstem Feld tauschen
+827|Leeres Feld
+828|Feldabstand
+829|Ecken
+830|Feldecken abrunden
+831|Fotoform
+832|Quadrat
+833|Duplizieren
+834|Nach vorne
+835|Dieses Foto entfernen
+836|Alle Fotos entfernen
+837|Album
+838|Dieses Foto ins Feld legen
+839|Dieses Foto hinzufügen
+840|Du kannst bis zu 6 Fotos hinzufügen.
+841|Du kannst bis zu 12 Fotos verwenden.
+842|Person wird gesucht…
+843|Keine Person im Foto gefunden. Bitte wähle eine andere Form.
+844|Foto ließ sich nicht öffnen.
+845|Tippe zuerst auf das Feld, das du ändern willst.
+846|Tippe auf ein leeres Feld, um ein Foto hinzuzufügen.
+847|Einige Felder sind leer. Tippe auf ein Feld, um ein Foto hinzuzufügen.
+848|Tippe auf ein Feld, um es zu wählen, und ziehe dann, um den Ausschnitt festzulegen.
+849|Wähle ein Layout, um mehrere Fotos in eins zu packen.
+850|Ziehe Fotos, um sie zu verschieben. Tippe eins an, um Größe und Form zu ändern.
+851|Foto für Feld $1
+852|Sticker auf $1 Gesicht(er) gesetzt.
+853|Selbstauslöser $1 s
+854|Fertig $1
+855|$2 auf $1 Gesicht(er) gesetzt.
+856|Du kannst bis zu $1 Sticker behalten. Lösche die, die du nicht mehr brauchst.
+857|$1 mm · $2 px
+858|$1 Gesichter gefunden. Bitte allein aufnehmen
+859|Erwartetes Ergebnis $1 × $2 px
+860|$1 Seiten → ein PDF
+861|Seite $1
+862|$1 / unter $2
+863|$1 ausgewählt
+864|Fertig · $1
+865|Alle $1 in der Galerie speichern
+866|Alle $1 in Fotos speichern
+867|$1 Foto(s) hinzugefügt. Auch in Fotos gespeichert.
+868|Alle $1 speichern (ZIP)
+869|$1 fertig. Vergleichen, dann speichern.
+870|Verarbeite $1 von $2
+871|$1 hinzugefügt.
+872|$1 gespeichert; $2 fehlgeschlagen.
+873|das Album „사진집사“
+874|$1 · bereits unter dem Ziel
+875|$1 % kleiner · $2
+876|$1 % größer · $2
+877|$1 · $2
+878| Dateien · $1
+879|Kopf etwa $1 cm (Vorgabe $2–$3 cm)$4
+880|$1 Gesichter gefunden
+881|Von Hand angepasst
+882|Ausgabe $1 × $2 px · die grüne Linie ist die Mitte
+883|★ Mein Filter $1
+884|Als Mein Filter $1 gespeichert. Er steht ganz oben in der Liste.
+885|$1 · Seite $2
+886|PDF-Vorschau $1 / $2
+887|Auf unter $1 verkleinern
+888|$1 Seiten · $2
+889|unter $1 gebracht
+890|Gleichen Text zu $1 Fotos hinzugefügt.
+891|Gleichen Stil auf $1 Fotos angewendet.
+892|Wird angewendet… $1 / $2
+893|Über $1
+894|$1 ausgewählt · $2
+895|Verkleinere $1 / $2 · $3 werden frei
+896|$1 freigegeben
+897|$1 Gruppen · $2 Fotos
+898|Die letzten $1 Fotos durchsucht
+899|$1 · $2 Fotos
+900|$1 in den Papierkorb · $2
+901|$1 in den Papierkorb verschoben. Du kannst sie 30 Tage lang wiederherstellen.
+902|Vergleiche $1 / $2…
+903|Wir suchen unter deinen letzten $1 Fotos nur nach Fotos, die mehrfach gespeichert wurden. Fotos mit kleinsten Unterschieden werden nicht gruppiert.
+904|Wir gruppieren Serienbilder und Duplikate unter deinen letzten $1 Fotos. Das schärfste bleibt, den Rest wählst du.
+905|Nur einige Fotos sind freigegeben, daher suchen wir nur darin. Um alles aufzuräumen, wähle
+906|„Alle erlauben“ in den Einstellungen
+907|ohne Größenlimit zusammengefügt
+908|HEIC umgewandelt
+909|zum Speicherschutz verkleinert
+910|PDF-Seite →
+911|wird verarbeitet…
+912|wartet
+913|bearbeitet
+914|Seiten → ein PDF
+915|PDF aus Seiten erstellen
+916|kein Größenlimit
+917|Byte oder weniger
+918|Byte
+919|Seitenfoto für das PDF

@@ -1,0 +1,920 @@
+0|Foto
+1|perangkatmu
+2|File › Di iPhone Saya › Photo Butler
+3|folder File Saya › Download › 사진집사
+4|Tidak ada yang bisa disimpan. Proses file lagi.
+5|Gagal menyimpan. Cek ruang penyimpanan lalu coba lagi.
+6|Untuk menyimpan ke Foto, izinkan "Hanya Tambahkan Foto" di Pengaturan › Photo Butler › Foto.
+7|Gagal menyimpan ke Foto. Coba lagi.
+8|Tidak ada yang bisa dikirim.
+9|Simpan ke Foto
+10|Simpan juga ke Foto
+11|Gagal menyimpan ke Foto.
+12|Ketentuan penggunaan
+13|Kirim
+14|Pengaturan lain
+15|Perbaikan 4 sudut
+16|Potong persegi
+17|Seret empat titik bernomor ke sudut dokumen.
+18|Ini tidak otomatis. Kamu juga bisa pakai tombol panah.
+19|Atur ulang sudut
+20|Memuat foto…
+21|Batal
+22|Pratinjau hasil
+23|Diproses hingga 6 MP dan 3.000 px sisi panjang. Cek teks dan tepi di pratinjau.
+24|Tutup editor
+25|Mode edit
+26|Foto untuk diedit
+27|Android: cek "File Saya → Download" atau unduhan browser. Foto mungkin tidak langsung muncul di galeri.
+28|iPhone · iPad: pilih "Simpan ke File" di menu bagikan. Jika mengunduh di Safari, cek folder Unduhan di app File.
+29|Jika browser di dalam app memblokir penyimpanan, buka halaman ini di Chrome atau Safari dari menu browser lalu pilih fotonya lagi.
+30|Pratinjau potongan
+31|Pratinjau gaya
+32|Pratinjau teks
+33|PDF siap
+34|PDF siap · teks tetap
+35|한국어로 보기
+36|Pilih tugas
+37|Mulai dari hasil yang kamu butuhkan.
+38|Halaman ditambahkan
+39|Foto ditambahkan
+40|Sesuai pengaturan file
+41|Pratinjau halaman
+42|Ukuran, format, dan jumlah halaman sudah dicek.
+43|Cek sendiri syarat lain dan keterbacaannya.
+44|Halaman masuk ke PDF dari atas. Pakai panah untuk mengubah urutan.
+45|Simpan semua (ZIP)
+46|Beberapa foto disimpan sebagai satu ZIP. Ekstrak untuk mendapatkan fotonya.
+47|Berhenti
+48|Disimpan terpisah dari aslinya
+49|File aslimu tidak berubah
+50|Cek sebelum menyimpan
+51|Tinjau halaman dan foto, lalu simpan
+52|Tanpa unggah file
+53|Semua berjalan di perangkat ini
+54|Batasan dan catatan penyimpanan
+55|Tambahkan foto dan PDF bersamaan lalu urutkan halamannya. "Simpan teks · gabung" mempertahankan teks PDF tapi tidak menjamin ukuran. "Sesuaikan ukuran" mengubah halaman PDF jadi gambar, sehingga teks yang bisa dicari, kolom formulir, dan tanda tangan elektronik hilang. PDF dengan kata sandi tidak didukung.
+56|Di "Perbaiki dokumen" kamu menggeser empat sudut untuk meluruskan tepi dan kemiringan. Halaman PDF yang diperbaiki menjadi gambar. Deteksi tepi otomatis dan OCR tidak didukung.
+57|Maks. 40 MB per file, 200 MB file asli, dan total 20 halaman. Foto yang sangat besar bisa dikecilkan ke 24 MP. Jika HEIC tidak bisa dibuka langsung, akan diubah ke PNG di perangkat (maks. 12 MP dan 4.096 px sisi panjang); HEIC di atas 32 MP bisa ditolak demi melindungi perangkat.
+58|Info kamera dihapus dari foto dan PDF yang disesuaikan ukurannya. "Simpan teks · gabung" tidak menghapus info di dalam PDF yang ada maupun teks di foto. Simpan meminta browser mengunduh; dari sana kamu juga bisa pakai "Buka file" atau "Bagikan".
+59|Cek halaman PDF
+60|PDF dari foto tidak bisa dicari teksnya.
+61|Pilih hasil
+62|Pilih tugas foto
+63|Kecilkan lewat kualitas
+64|Tutup pratinjau PDF
+65|Photo Butler
+66|Photo Butler · Rapikan file sebelum dikirim
+67|Foto seukuran yang kamu butuhkan, dokumen dalam satu file. Kecilkan, urutkan, dan cek foto serta PDF di Photo Butler sebelum menyimpan.
+68|Langkah terakhir sebelum mengirim.
+69|Beranda Photo Butler
+70|Ganti ke mode gelap
+71|Ganti ke mode terang
+72|Kecilkan foto & PDF
+73|Masukkan saja,
+74|langsung lebih ringan
+75|Pilih ukuran, kami buat di bawahnya. Foto aslimu tetap utuh.
+76|Kecilkan ukuran
+77|Sesuaikan ke ukuran target
+78|Ubah dimensi
+79|Sisi panjang · piksel pas
+80|Ubah format
+81|JPG · PNG · WebP
+82|Gabung jadi PDF
+83|Maks. 20 halaman
+84|Gaya
+85|43 filter · atur manual
+86|Filter · stiker · teks neon
+87|Perbaikan & atur lokal
+88|Hapus noda · terangkan area yang diwarnai
+89|Tutup perbaikan
+90|Foto untuk diperbaiki
+91|Hapus noda
+92|Atur lokal
+93|Ukuran kuas
+94|Warnai
+95|Penghapus
+96|Kuas
+97|Kecerahan area
+98|Saturasi area
+99|Suhu warna area
+100|Tampilkan area
+101|Urungkan
+102|Tahan untuk lihat asli
+103|Perbaiki & simpan
+104|Diedit hanya di HP-mu. Jangan dipakai di tempat yang tidak menerima foto editan.
+105|Gosok noda dan bekas kecil agar terisi warna di sekitarnya. Goresan pendek dan kecil terlihat paling alami.
+106|Warnai area, lalu pakai slider untuk mengubah area itu saja.
+107|Hapus noda tidak tersedia untuk ukuran 3,5×4,5 cm.
+108|Gosok atau warnai dulu area yang mau diperbaiki.
+109|Foto hasil perbaikan disimpan.
+110|Perbaikan diterapkan.
+111|Gagal menerapkan perbaikan. Coba lagi.
+112|Buat stiker
+113|Potong orang atau wajah jadi stiker
+114|Tutup pembuat stiker
+115|Foto asli
+116|Pratinjau stiker
+117|Mencari orang…
+118|Gaya potong
+119|Potong orang
+120|Oval wajah
+121|Ukuran oval
+122|Pinggiran putih
+123|Tipis
+124|Tebal
+125|Tidak ada
+126|Nada
+127|Cerah
+128|Murni
+129|Hangat
+130|Musim gugur
+131|Dipotong hanya di HP-mu. Hasil terbaik jika orangnya terlihat jelas dari latar.
+132|Simpan PNG
+133|Tambah ke stikerku
+134|Seret oval bertitik di kiri ke wajah, lalu atur ukurannya.
+135|Latar dihapus. Stikermu ada di sebelah kanan.
+136|Wajah tidak ditemukan. Seret ovalnya agar pas.
+137|Orang tidak ditemukan. Coba foto lain.
+138|Belum ada yang terpotong. Silakan atur.
+139|Gagal membuat stiker. Coba lagi.
+140|Perangkat ini tidak bisa menyimpan stiker. Simpan sebagai PNG.
+141|Ditambahkan ke Stikerku. Ada di Gaya → Stiker → Stikerku.
+142|Stiker transparan disimpan.
+143|Paket stiker
+144|Stikerku
+145|Hati
+146|Wajah
+147|Pesta
+148|Imut
+149|Jalan-jalan
+150|Makanan
+151|Label
+152|Warna otomatis
+153|Teks
+154|Alat gaya
+155|Penyesuaian
+156|Gaya teks
+157|Hewan
+158|Cuaca
+159|Emoji
+160|Label teks
+161|+ Buat
+162|Tempel stiker pilihan ke wajah
+163|Wajah tidak ditemukan.
+164|Selotip
+165|Cap
+166|Atur
+167|Efek
+168|Stiker
+169|HDR
+170|Cahaya lembut
+171|Drama
+172|Grunge
+173|Noir
+174|Retrolux
+175|Kejernihan
+176|Cahaya
+177|Kurva
+178|Seret titik ke atas atau bawah untuk mengubah kecerahan
+179|White balance otomatis
+180|Kurva S
+181|Atur ulang kurva
+182|Warna diseimbangkan otomatis. Sempurnakan dengan Suhu dan Rona.
+183|Tidak ada area yang bisa diseimbangkan.
+184|Blur latar potret
+185|Blur
+186|Blur latar
+187|Mati
+188|Mencari orang dan memburamkan latarnya saja. Foto tanpa orang tidak berubah.
+189|Eksposur ganda
+190|Pilih foto untuk dipadukan
+191|Pilih foto lain
+192|Hapus foto paduan
+193|Mode paduan
+194|Terangkan
+195|Gelapkan
+196|Overlay
+197|Di dalam orang
+198|Kekuatan paduan
+199|Gagal membuka foto paduan.
+200|Orang tidak ditemukan, jadi blur latar tidak tersedia.
+201|Stiker & teks
+202|Teks yang ditambahkan
+203|Tambah teks
+204|Efek teks
+205|Dasar
+206|Neon
+207|Stabilo
+208|Balon kata
+209|Putar
+210|Ukuran stiker
+211|Rotasi stiker
+212|Hapus stiker ini
+213|Hapus semua stiker
+214|Kamu bisa menambah hingga 20 stiker.
+215|Ketik teksnya dulu.
+216|Seret stiker untuk memindahkan. Ketuk untuk mengubah ukuran atau rotasi.
+217|Ketuk emoji atau ketik teks untuk menambahkannya.
+218|Gagal membaca foto lagi. Hapus lalu tambahkan lagi.
+219|Gagal membaca foto. Pastikan sudah terunduh di HP-mu lalu pilih lagi.
+220|Gagal menyelesaikan. Coba lagi.
+221|Pita · bayangan · kotak
+222|Preset ukuran foto
+223|3×4 · 3,5×4,5 cm · cetak
+224|Tambah foto atau PDF
+225|Kamu juga bisa menyeret file ke sini.
+226|Tambah file
+227|Ambil foto
+228|Pilih dari File (termasuk PDF)
+229|JPG · PNG · WebP · HEIC · halaman PDF jadi foto
+230|JPG · PNG · WebP · maks. 20 sekaligus
+231|Coba dengan dokumen contoh
+232|Tambahkan yang mau dijadikan satu file
+233|Foto dan PDF bersama · maks. 20 halaman
+234|Tambah file untuk mulai
+235|Membaca file
+236|Menyiapkan foto
+237|Mengumpulkan halaman
+238|Buat PDF
+239|Tambah file → pilih pengaturan → cek hasil
+240|Simpan sebagai foto
+241|Ukuran · dimensi · format
+242|Halaman · ukuran
+243|Batas ukuran per foto
+244|Sisi panjang foto
+245|Format simpan
+246|Simpan JPG · asli tetap
+247|Simpan dalam format pilihan · asli tetap
+248|Membuat JPG baru tanpa lokasi dan info kamera. Area transparan jadi putih.
+249|Foto yang sudah cukup kecil mungkin tetap dengan format dan info kameranya. Saat diubah ke JPG, area transparan jadi putih.
+250|Membuat JPG baru dengan proporsi sama, tanpa info kamera. Area transparan jadi putih.
+251|File baru tidak punya info kamera. PNG dan WebP tetap transparan.
+252|Menyimpan JPG baru tanpa lokasi dan info kamera.
+253|Latar transparan jadi putih.
+254|Pilih ukuran
+255|Ukuran target
+256|Super kecil
+257|Lampiran kecil
+258|Formulir · pendaftaran
+259|Untuk dibagikan
+260|Masukkan ukuran lain
+261|10–40.000 KB · 1 KB = 1.000 byte
+262|100–40.000 KB · 1 MB = 1.000.000 byte
+263|KB atau kurang
+264|Atau lewat kualitas
+265|Tinggi
+266|Sedang
+267|Rendah
+268|Kami buat
+269|di bawah ukuran
+270|yang kamu pilih.
+271|Jika perlu, dimensi foto juga bisa mengecil.
+272|Simpan ulang dengan kualitas pilihan,
+273|dimensi sama
+274|.
+275|Ukuran file berbeda tiap foto.
+276|Preset ukuran foto (cm)
+277|Ukuran foto untuk pengajuan
+278|Setengah badan
+279|Kecil
+280|3×4 cm · JPG di bawah 200 KB
+281|2,5×3,5 cm · JPG di bawah 200 KB
+282|3,5×4,5 cm · latar putih
+283|3×4 cm, JPG, di bawah 200 KB, tanpa margin. 354×472 px setara 300 dpi. Ini hanya mengatur ukuran foto; selalu cek aturan tempat kamu mengirimnya.
+284|2,5×3,5 cm, JPG, di bawah 200 KB, tanpa margin. 295×413 px setara 300 dpi. Ini hanya mengatur ukuran foto; selalu cek aturan tempat kamu mengirimnya.
+285|3,5×4,5 cm, latar putih, tanpa bingkai. 413×531 px setara 300 dpi. Posisi wajah disesuaikan otomatis, tapi puncak kepala hanya perkiraan. Banyak tempat tidak menerima foto editan di ukuran ini, jadi ganti latar, pertajam, dan hapus noda dimatikan. Selalu cek aturan tempat kamu mengirimnya.
+286|Jadikan semua latar putih
+287|Atur lebar dan tinggi
+288|Lebar (px)
+289|Tinggi (px)
+290|Potong dari tengah agar penuh
+291|Pertahankan seluruh foto, tambah margin putih
+292|Jika proporsi berbeda
+293|Tanpa memotong atau meregangkan; margin putih mengisi celah. Cek sendiri ukuran yang diminta.
+294|Jika proporsi berbeda, kami potong dari tengah. Ketuk "Atur potongan" di tiap foto untuk mengatur posisi dan zoom.
+295|Sisi panjang
+296|800px · kecil
+297|1.280px · ringan
+298|1.600px · bawaan
+299|2.048px · tajam
+300|Kustom
+301|Sisi panjang (100–8.000 px)
+302|Proporsi tetap.
+303|Foto kecil tidak pernah diperbesar.
+304|Format
+305|JPG · terbaik untuk dibagikan
+306|PNG · tetap transparan
+307|WebP · ringan untuk web
+308|Beberapa format bisa membuat file lebih besar.
+309|JPG membuat latar transparan jadi putih.
+310|Hapus lokasi & info kamera
+311|Teks dan wajah di foto tetap seperti semula
+312|Hasil
+313|Menunggu
+314|Memproses…
+315|Sedang memproses…
+316|File asli tetap disimpan
+317|Proses lagi dengan pengaturan baru
+318|Hasil pengaturan lama · proses lagi untuk memperbarui
+319|Hasil sebelumnya tetap ada. Proses lagi untuk menerapkan pengaturan baru.
+320|Lokasi & info kamera dihapus
+321|Bandingkan
+322|Simpan
+323|Bagikan
+324|Tambah
+325|Kosongkan
+326|OK
+327|Kembali
+328|Lanjut
+329|Atur potongan
+330|Atur ulang potongan
+331|Latar putih
+332|Edit gaya
+333|Edit teks
+334|Perbaiki dokumen
+335|Urungkan edit
+336|Simpan foto
+337|Bandingkan foto
+338|Tutup perbandingan
+339|Geser slider untuk membandingkan sebelum dan sesudah
+340|Simpan foto ini
+341|Asli
+342|Hasil
+343|Foto yang diproses
+344|Foto dan hasil
+345|File yang ditambahkan
+346|Hasil terbaru
+347|Hasil pengaturan lama
+348|Hemat sejauh ini
+349|Total ukuran yang berkurang dari foto yang kamu simpan.
+350|Pilih pengaturan di bawah dan langsung kecilkan.
+351|Pilih ukuran PDF di bawah lalu buat.
+352|Sesuaikan ukuran
+353|Simpan teks · gabung
+354|Mode PDF
+355|Halaman PDF jadi gambar dan teksnya tidak bisa dicari lagi. Disimpan sesuai ukuran total.
+356|Ini adalah
+357|ukuran seluruh PDF
+358|, bukan per foto
+359|Seluruh file
+360|Batas total PDF (KB)
+361|Nama file
+362|mis. dokumen_nama
+363|dokumen
+364|Bentuk halaman
+365|Bentuk halaman PDF
+366|A4 · sesuaikan dokumen
+367|Pertahankan proporsi foto
+368|A4 menambah margin tanpa memotong.
+369|Jika harus dikecilkan terlalu banyak, kami akan minta kamu menaikkan ukuran. Cek teks di pratinjau sebelum menyimpan.
+370|Batas ukuran PDF
+371|Satukan halaman dalam satu file
+372|Agar sesuai ukuran, halaman PDF jadi gambar. Teks yang bisa dicari dan dipilih hilang.
+373|Halaman PDF yang ada tetap dipertahankan. Foto tidak diberi pencarian teks. Ukuran tidak dibatasi, dan formulir atau tanda tangan elektronik mungkin tidak terjaga.
+374|Halaman disimpan sebagai gambar tanpa lokasi dan info kamera. Teks yang terlihat dan data pribadi tetap ada.
+375|Halaman PDF tetap ukurannya; foto memakai bentuk halaman pilihan. Metadata yang ada tidak dihapus.
+376|PDF ini terdiri dari halaman gambar. Teks tidak bisa dicari atau dipilih, jadi perbesar untuk cek tulisan kecil.
+377|Teks yang bisa dicari di PDF yang ada tetap dipertahankan. Foto atau hasil pindai tidak diberi OCR. Cek formulir dan tanda tangan elektronik secara terpisah.
+378|Siap dalam batas ukuranmu
+379|Ukuran sudah dicek
+380|Halaman disatukan dalam satu file
+381|Halaman siap
+382|PDF sebelumnya masih ada
+383|Cek urutan halaman dan tulisan kecil sebelum menyimpan.
+384|Halaman atau pengaturan berubah. Buat ulang PDF untuk menerapkannya.
+385|Simpan PDF
+386|Bagikan PDF
+387|Simpan PDF sebelumnya
+388|Bagikan PDF sebelumnya
+389|Membuat PDF…
+390|Menyiapkan file…
+391|Naikkan halaman
+392|Turunkan halaman
+393|Putar halaman 90°
+394|Perbaiki halaman dokumen
+395|Hapus halaman
+396|Edit foto
+397|Putar ↻
+398|Jenis file
+399|Satu PDF
+400|Ukuran total
+401|Batas ukuran
+402|Belum diatur
+403|Halaman
+404|Halaman PDF yang ada dipertahankan
+405|Dibuat dari halaman gambar
+406|Lokasi & info kamera
+407|Dihapus
+408|Tidak dihapus
+409|Buat ulang untuk menerapkan pengaturan baru
+410|Mempertahankan halaman PDF yang ada
+411|Sesuai ukuran seluruh PDF
+412|Seberapa kecil?
+413|Selesai semua
+414|Kecilkan lagi
+415|Mengecilkan…
+416|Dihentikan.
+417|Gagal mengecilkan.
+418|Tutup potong
+419|Tengah
+420|Potong seperti ini
+421|Pas ke wajah
+422|Zoom
+423|Seret untuk memindahkan foto; cubit atau pakai slider untuk zoom.
+424|Seret ke samping untuk memindahkan. Zoom agar bisa ke atas dan bawah juga.
+425|Seret ke atas atau bawah untuk memindahkan. Zoom agar bisa ke samping juga.
+426|Zoom dulu untuk menyeret foto.
+427|Mencari wajah…
+428|Sudah pas ke wajah
+429|Wajah tidak ditemukan, jadi dipotong dari tengah.
+430|Wajah tidak ditemukan. Atur secara manual.
+431|Dagu terpotong
+432|Puncak kepala terpotong. Foto yang diambil dari lebih jauh lebih cocok
+433|Wajah terlalu besar. Pakai foto yang diambil dari lebih jauh
+434|Wajah terlalu kecil. Zoom dulu
+435|Deteksi wajah tidak tersedia di perangkat ini.
+436|Deteksi wajah tidak tersedia.
+437|Ganti latar tidak tersedia untuk ukuran 3,5×4,5 cm.
+438|Latar diganti jadi putih. Cek tepi rambut di Bandingkan.
+439|Gagal mengganti latar.
+440|Tutup teks
+441|Seret teks untuk memindahkannya.
+442|Pita
+443|Bayangan
+444|Kotak
+445|Warna teks
+446|Putih
+447|Hitam
+448|Hijau limau
+449|Kuning
+450|Ukuran
+451|Ukuran teks
+452|Terapkan saja
+453|Tambah teks & simpan
+454|Ketik teksnya dulu.
+455|Teks ditambahkan. Sekarang kamu bisa mengecilkan atau menyimpan.
+456|Teks ditambahkan dan disimpan.
+457|Gagal menambahkan teks. Coba lagi.
+458|Tutup gaya
+459|Filter
+460|Kekuatan
+461|Kekuatan filter
+462|Rasio
+463|Rasio Instagram
+464|Beri gaya & simpan
+465|Atur ulang
+466|Simpan sebagai filterku
+467|Hapus filter ini
+468|Seret foto untuk memilih bagian yang tampil.
+469|Pilih rasio Instagram dengan lebar 1080 px.
+470|Pilih rasio dengan lebar 1080 px.
+471|Menambah margin agar seluruh foto terlihat.
+472|Persegi 1:1
+473|Potret 4:5
+474|Story 9:16
+475|Lanskap 1,91:1
+476|Penuhi
+477|Margin putih
+478|Margin hitam
+479|Latar blur
+480|Kecerahan
+481|Kontras
+482|Saturasi
+483|Suhu warna
+484|Rona
+485|Pudar
+486|Ketajaman
+487|Vinyet
+488|Butiran
+489|Gaya diterapkan. Sekarang kamu bisa menambah teks atau mengecilkan.
+490|Foto bergaya disimpan.
+491|Gagal menerapkan gaya. Coba lagi.
+492|Filter dihapus.
+493|Kamu bisa menyimpan hingga 30 filter.
+494|Perangkat ini tidak bisa menyimpan filter.
+495|Pertajam
+496|Sejuk
+497|Lembut
+498|Matte
+499|Segar
+500|Bayangan mint
+501|Putih krem
+502|Pink musim semi
+503|Pastel
+504|Lavender
+505|Persik
+506|Matahari pagi
+507|Hari hujan
+508|Kafe
+509|Menggugah selera
+510|Dessert
+511|Harian bersih
+512|Hewan peliharaan
+513|Senja
+514|Langit biru
+515|Hutan
+516|Laut
+517|Salju musim dingin
+518|Film
+519|Film pudar
+520|Era 90-an
+521|Instan
+522|Film hangat
+523|Teal & oranye
+524|Jalan malam
+525|Sinema hangat
+526|Sinema sejuk
+527|Film lawas
+528|Hitam putih
+529|Hitam putih kuat
+530|Hitam putih lembut
+531|Sepia
+532|Hitam putih biru
+533|Film hitam putih
+534|Potongan diatur. Proses lagi untuk menerapkan.
+535|Perbaikan dokumen diatur. Proses lagi untuk menerapkan.
+536|Kembali ke halaman sebelum diedit.
+537|Sudah selesai dengan pengaturan ini. Kamu bisa langsung menyimpan.
+538|Dihentikan. Foto yang sudah selesai tetap bisa disimpan.
+539|Dikirim ke menu bagikan.
+540|Browser ini tidak bisa membagikan foto langsung. Simpan dulu, lalu kirim.
+541|Gagal membuka menu bagikan. Simpan fotonya dulu, lalu kirim.
+542|Gagal menyimpan semuanya sekaligus. Simpan foto satu per satu.
+543|Disimpan.
+544|Gagal menyimpan. Coba lagi.
+545|Contoh pemandangan ditambahkan. Pilih pengaturan dan bandingkan hasilnya.
+546|Gagal memuat contoh. Pilih foto.
+547|Impor dihentikan. Halaman yang sudah ditambahkan tetap ada.
+548|Kamu bisa menambah total hingga 20 halaman.
+549|File di atas 40 MB dilewati.
+550|File kosong dilewati.
+551|Total file asli maks. 200 MB.
+552|Pilih foto atau PDF.
+553|Menyiapkan file.
+554|Membaca halaman PDF.
+555|Menyiapkan foto.
+556|Sulit mengecilkan sampai segini. Naikkan sedikit ukuran targetnya.
+557|Dengan lebar dan tinggi ini file melebihi target. Naikkan ukuran atau kurangi dimensinya.
+558|Gagal memproses foto. Coba foto lain.
+559|Masukkan target antara 10 dan 40.000 KB.
+560|Masukkan bilangan bulat antara 100 dan 4.000 px.
+561|Masukkan sisi panjang antara 100 dan 8.000 px.
+562|Masukkan ukuran PDF antara 100 dan 40.000 KB.
+563|PDF disimpan.
+564|Gagal menyimpan PDF. Coba lagi.
+565|PDF dikirim ke menu bagikan.
+566|Gagal membuka menu bagikan. Simpan PDF dulu, lalu kirim.
+567|Simpan PDF dulu, lalu kirim. Browser ini tidak bisa membagikan file langsung.
+568|PDF-mu siap. Cek halamannya, lalu simpan.
+569|Gagal membuat PDF. Cek file dan ukuran target.
+570|Gagal membuat PDF. Lihat catatannya.
+571|Dihentikan. PDF sebelumnya tetap ada.
+572|PDF dengan pengaturan ini sudah ada. Kamu bisa langsung menyimpannya.
+573|Menyiapkan PDF
+574|Menggabungkan halaman
+575|Menggabungkan halaman dan mengecek ukuran
+576|Versi baru sudah siap.
+577|Muat ulang
+578|Tidak ada yang dibagikan. Pakai Tambah file.
+579|Gagal membaca file yang dibagikan. Pakai Tambah file.
+580|Gagal membaca file yang dibagikan.
+581|Maks. 20 sekaligus. Hanya 20 pertama yang ditambahkan.
+582|Gagal mengecilkan. Pilih ukuran lain di pengaturan detail.
+583|Bagikan dari HP
+584|Menyimpan file
+585|Tutup
+586|Browser ini tidak bisa memastikan file tersimpan. Cek unduhanmu atau pakai salah satu opsi di bawah.
+587|Unduhan diminta.
+588|Unduhan diminta lagi.
+589|Unduh lagi
+590|Buka file
+591|Buka file · tab baru
+592|Bagikan · simpan ke File
+593|Perangkat lunak sumber terbuka
+594|Tentang
+595|Diproses hanya di perangkatmu
+596|Foto tidak diunggah ke server
+597|Layar ini tidak mengirim file ke server.
+598|Atur ulang sudut
+599|Edit dibatalkan.
+600|Memperbaiki…
+601|Terapkan
+602|Sejajarkan empat sudut dengan tepi dokumen tanpa saling bertumpuk.
+603|Kiri atas
+604|Kanan atas
+605|Kanan bawah
+606|Kiri bawah
+607|Luruskan dokumen
+608|Potong tepi · perbaiki perspektif
+609|Kebijakan privasi
+610|Foto dengan panduan wajah
+611|Memberi tahu saat wajahmu pas di panduan
+612|Tutup kamera
+613|Ganti kamera
+614|Ambil foto
+615|Membuka kamera…
+616|Cari cahaya yang bagus dan dinding polos di belakangmu. Hadap kamera dan hindari pantulan kacamata serta bayangan.
+617|Kamera tidak bisa dipakai. Izinkan akses kamera di Pengaturan, atau pakai kamera biasa.
+618|Posisikan wajah di dalam garis titik-titik
+619|Wajah tidak ditemukan. Hadap kamera di dalam garis titik-titik
+620|Mendekat sedikit
+621|Mundur sedikit
+622|Geser sedikit ke kanan
+623|Geser sedikit ke kiri
+624|Naikkan kamera sedikit
+625|Turunkan kamera sedikit
+626|Bagus. Ambil foto sekarang
+627|Gagal mengambil foto. Coba lagi.
+628|Foto ditambahkan. Menyesuaikan dengan wajahmu.
+629|Buat lembar cetak (kertas dan jarak)
+630|Ganti latar semua foto
+631|Warna latar
+632|Ganti latar
+633|Tutup latar
+634|Abu-abu muda
+635|Biru muda
+636|Biru langit
+637|Mempertahankan orangnya dan mengisi latar dengan warna pilihan. Cocok untuk foto profil atau CV yang latarnya bebas. Tidak tersedia untuk ukuran 3,5×4,5 cm.
+638|Kertas
+639|Jarak
+640|2 mm
+641|4 mm
+642|4R (10×15 cm)
+643|5R (13×18 cm)
+644|A4 (printer rumah)
+645|Garis hijau adalah tengah; garis putus biru menandai puncak kepala dan dagu
+646|Puncak kepala
+647|Dagu
+648|Jernihkan foto buram · kurangi noise
+649|Tutup pertajam
+650|Sebelum
+651|Sesudah
+652|Seret garis tengah untuk membandingkan sebelum dan sesudah.
+653|Ringan
+654|Kuat
+655|Kurangi noise halus
+656|Membuat tepi yang lembut lebih tajam dan mengurangi noise berbutir, semuanya di HP-mu. Foto yang sangat buram mungkin tidak banyak membaik. Jangan dipakai di tempat yang tidak menerima foto editan.
+657|Simpan hasil pertajam
+658|Pertajam tidak tersedia untuk ukuran 3,5×4,5 cm.
+659|Foto yang dipertajam disimpan.
+660|Sudah dipertajam. Cek di Bandingkan.
+661|Gagal mempertajam. Coba lagi.
+662|Pakai tanpa iklan
+663|Sedang bebas iklan
+664|Tonton satu iklan, bebas iklan 24 jam
+665|Tanpa iklan selama 24 jam ke depan.
+666|Iklan masih dimuat. Coba lagi sebentar lagi.
+667|Tonton iklan sampai habis untuk bebas iklan.
+668|Gagal membuka iklan. Coba lagi nanti.
+669|Pengaturan privasi iklan
+670|Kosongkan ruang
+671|Kecilkan foto besar · rapikan foto mirip
+672|Kecilkan foto besar · rapikan duplikat & mirip
+673|Kecilkan foto besar
+674|Mirip
+675|Izinkan akses foto
+676|Untuk menemukan foto besar dan mirip, kami perlu melihat galerimu. Hanya dipakai di sini, dan foto tidak pernah keluar dari HP-mu.
+677|Untuk menemukan foto besar, duplikat, dan mirip, kami perlu melihat galerimu. Hanya dipakai di sini, dan foto tidak pernah keluar dari HP-mu.
+678|Besar
+679|Duplikat
+680|Cari foto duplikat
+681|Tidak ada foto duplikat.
+682|Mengelompokkan duplikat…
+683|★ adalah yang disimpan (paling besar, disimpan pertama). Sisanya salinan yang sama persis.
+684|Android selalu bertanya sebelum ada yang diganti atau dihapus.
+685|File asli masuk ke sampah dan bisa dipulihkan dalam 30 hari.
+686|Izinkan di Pengaturan
+687|Tutup kosongkan ruang
+688|Pertahankan kualitas hampir asli
+689|Lebih kecil (2.560 px sisi panjang)
+690|Tanggal ambil dan info foto tetap ada. Foto yang tidak bisa lebih kecil dilewati.
+691|Batalkan semua pilihan
+692|Pilih semua
+693|Ukuran foto yang dicari
+694|Seberapa kecil
+695|Lanjut merapikan
+696|Dibatalkan. File asli tidak berubah dan salinan kecil sudah dihapus.
+697|Dibatalkan. Tidak ada yang dihapus.
+698|★ adalah yang paling tajam dan disimpan. Ketuk foto untuk memilih yang dihapus.
+699|★ Simpan
+700|Cari foto mirip
+701|Tidak ada foto besar untuk dikecilkan.
+702|Tidak ada foto mirip.
+703|Cari lagi
+704|Melihat foto…
+705|Android akan bertanya apakah file asli dipindahkan ke sampah.
+706|Tidak ada foto yang mengecil. Tidak ada yang berubah.
+707|Gagal mengecilkan foto.
+708|Gagal memuat foto.
+709|Gagal memuat foto. Coba lagi.
+710|Tersedia di app Android
+711|Kosongkan ruang merapikan galeri HP-mu langsung, jadi hanya berfungsi di app Photo Butler.
+712|Butuh Android 11 atau lebih baru
+713|Memindahkan file asli ke sampah dengan aman baru ada di Android 11, jadi tidak bisa dipakai di HP ini.
+714|Hanya foto yang kamu pilih
+715|Tanpa izin foto: hanya foto yang kamu pilih yang dibuka. File tidak pernah keluar dari HP-mu.
+716|Mengecilkan dan memberi gaya tidak butuh izin foto. Akses galeri hanya diminta untuk Kosongkan ruang. File tidak pernah keluar dari HP-mu.
+717|Pilih foto & kecilkan
+718|Ukuran target cepat
+719|Pas dengan ukuran yang kamu butuhkan
+720|Pilih 100 KB, 200 KB, 500 KB… dan kami buat di bawahnya. Foto aslimu tetap utuh.
+721|Tanpa izin akses foto
+722|Kami hanya membuka foto yang kamu pilih, dan file tidak pernah keluar dari HP-mu. Semua berjalan di perangkat.
+723|Dari ukuran file sampai edit seru
+724|Ukuran foto, filter dan teks, sembunyikan data pribadi — semua dalam satu app.
+725|Lewati
+726|Mulai
+727|Paling sering dipakai
+728|Alat lainnya
+729|Edit
+730|Kembali ke beranda
+731|Garis tepi · watermark
+732|Sembunyikan data pribadi
+733|Nomor · nama · wajah
+734|Sembunyikan
+735|Sembunyikan lagi
+736|Garis tepi
+737|Watermark berulang
+738|Opasitas
+739|Perataan
+740|Merah
+741|Pink
+742|Biru dongker
+743|Opasitas teks
+744|Kiri
+745|Kanan
+746|Teks berulang miring di seluruh foto. Turunkan opasitas agar lebih samar.
+747|Hanya untuk pengajuan
+748|SALINAN
+749|Tidak berlaku untuk keperluan lain
+750|Hanya untuk verifikasi identitas
+751|Tanggal hari ini
+752|Bingkai
+753|Pinggiran hitam
+754|Polaroid
+755|Membulat
+756|Cap tanggal
+757|Terapkan ke semua foto
+758|Tarik kotak di atas bagian yang mau disembunyikan. Gaya baru berlaku untuk kotak berikutnya.
+759|Mosaik
+760|Untuk nomor identitas atau rekening, hitam paling aman.
+761|Teks kecil masih bisa terbaca lewat mosaik. Pakai hitam untuk nomor penting.
+762|Blur cocok untuk wajah dan latar. Hitam lebih aman untuk teks.
+763|Cari & sembunyikan wajah
+764|Mencari wajah…
+765|Hapus semua
+766|Sembunyikan & simpan
+767|Tutup sembunyikan
+768|Tarik kotak di atas yang mau disembunyikan
+769|Gaya sembunyikan
+770|Wajah tidak ditemukan. Tarik kotaknya sendiri.
+771|Gagal menyembunyikan. Coba lagi.
+772|Foto yang disembunyikan disimpan.
+773|Buat lembar cetak (beberapa di 4R)
+774|Lembar cetak
+775|Tutup lembar cetak
+776|Cetak di 4R (10×15 cm) di studio foto atau kios cetak, ukuran asli tanpa penyesuaian halaman atau pinggiran. Tiap printer sedikit berbeda, jadi cek cetakan pertama.
+777|Simpan lembar cetak
+778|Pratinjau lembar cetak
+779|Membuat…
+780|Lembar cetak disimpan.
+781|Gagal membuat lembar cetak.
+782|Pilih ukuran foto dulu.
+783|Pilih foto dulu.
+784|Foto lebih besar dari kertas cetak.
+785|Ambil foto
+786|Kamera di app · timer · grid
+787|Timer mati
+788|Timer
+789|Grid
+790|Simpan ke galeri
+791|Simpan juga ke galeri
+792|Penuh
+793|Ambil beberapa foto, lalu ketuk Selesai untuk menambahkan semuanya. Foto tetap di HP-mu.
+794|Kamu bisa mengambil hingga 20 sekaligus. Ketuk Selesai untuk menambahkan.
+795|Gagal menyimpan ke galeri.
+796|Selesai
+797|Cinta
+798|Stiker cinta
+799|Tata letak
+800|Potret 3:4
+801|Lanskap 4:3
+802|Tambah margin
+803|Latar
+804|Krem
+805|Aprikot
+806|Mint
+807|Warna dari foto
+808|Tunggal
+809|Atas & bawah
+810|Berdampingan
+811|Besar di atas
+812|Besar di kiri
+813|3 baris
+814|3 kolom
+815|Besar kiri + 2
+816|Besar atas + 2
+817|Grid 4
+818|Grid 6
+819|Lingkaran
+820|Taruh foto di atas
+821|Foto yang ditambahkan
+822|Seret foto yang ditaruh untuk memindahkannya, ubah ukuran dan bentuk di bawah.
+823|Foto untuk kotak
+824|Zoom foto kotak
+825|Balik
+826|Tukar dengan kotak berikutnya
+827|Kotak kosong
+828|Jarak kotak
+829|Sudut
+830|Sudut kotak membulat
+831|Bentuk foto
+832|Persegi
+833|Duplikat
+834|Bawa ke depan
+835|Hapus foto ini
+836|Hapus semua foto
+837|Album
+838|Taruh foto ini di kotak
+839|Tambah foto ini
+840|Kamu bisa menambah hingga 6 foto.
+841|Kamu bisa memakai hingga 12 foto.
+842|Mencari orang…
+843|Orang tidak ditemukan di foto. Pilih bentuk lain.
+844|Gagal membuka foto.
+845|Ketuk dulu kotak yang mau diganti.
+846|Ketuk kotak kosong untuk menambah foto.
+847|Ada kotak yang kosong. Ketuk kotak untuk menambah foto.
+848|Ketuk kotak untuk memilih, lalu seret untuk menentukan bagian yang tampil.
+849|Pilih tata letak untuk menggabungkan beberapa foto jadi satu.
+850|Seret foto untuk memindahkan. Ketuk untuk mengubah ukuran dan bentuk.
+851|Foto untuk kotak $1
+852|Stiker ditempel di $1 wajah.
+853|Timer $1 dtk
+854|Selesai $1
+855|$2 ditempel di $1 wajah.
+856|Kamu bisa menyimpan hingga $1 stiker. Hapus yang tidak dipakai lagi.
+857|$1 mm · $2 px
+858|$1 wajah ditemukan. Foto sendirian saja
+859|Perkiraan hasil $1 × $2 px
+860|$1 halaman → satu PDF
+861|Halaman $1
+862|$1 / di bawah $2
+863|$1 dipilih
+864|Selesai · $1
+865|Simpan semua $1 ke galeri
+866|Simpan semua $1 ke Foto
+867|$1 foto ditambahkan. Juga disimpan ke Foto.
+868|Simpan semua $1 (ZIP)
+869|$1 selesai. Bandingkan, lalu simpan.
+870|Memproses $1 dari $2
+871|$1 ditambahkan.
+872|$1 disimpan; $2 gagal.
+873|album "사진집사"
+874|$1 · sudah di bawah target
+875|$1% lebih kecil · $2
+876|$1% lebih besar · $2
+877|$1 · $2
+878| file · $1
+879|Kepala sekitar $1 cm (aturan $2–$3 cm)$4
+880|$1 wajah ditemukan
+881|Diatur manual
+882|Hasil $1 × $2 px · garis hijau adalah tengah
+883|★ Filterku $1
+884|Disimpan sebagai Filterku $1. Ada di urutan pertama.
+885|$1 · halaman $2
+886|Pratinjau PDF $1 / $2
+887|Kecilkan ke bawah $1
+888|$1 halaman · $2
+889|dibuat di bawah $1
+890|Teks yang sama ditambahkan ke $1 foto.
+891|Gaya yang sama diterapkan ke $1 foto.
+892|Menerapkan… $1 / $2
+893|Di atas $1
+894|$1 dipilih · $2
+895|Mengecilkan $1 / $2 · $3 akan kosong
+896|$1 dikosongkan
+897|$1 grup · $2 foto
+898|Sudah mencari di $1 foto terbaru
+899|$1 · $2 foto
+900|Pindahkan $1 ke sampah · $2
+901|$1 dipindahkan ke sampah. Bisa dipulihkan dalam 30 hari.
+902|Membandingkan $1 / $2…
+903|Kami hanya mencari foto yang disimpan lebih dari sekali di antara $1 foto terbarumu. Foto yang sedikit saja berbeda tidak dikelompokkan.
+904|Kami mengelompokkan foto beruntun dan duplikat di antara $1 foto terbarumu. Yang paling tajam disimpan dan sisanya kamu pilih.
+905|Hanya sebagian foto yang diizinkan, jadi kami mencari di situ saja. Untuk merapikan semua, pilih
+906|"Izinkan semua" di Pengaturan
+907|digabung tanpa batas ukuran
+908|HEIC diubah
+909|dikecilkan untuk hemat memori
+910|Halaman PDF →
+911|memproses…
+912|menunggu
+913|sudah diedit
+914|halaman → satu PDF
+915|Buat PDF dari halaman
+916|tanpa batas ukuran
+917|byte atau kurang
+918|byte
+919|Foto halaman untuk PDF
