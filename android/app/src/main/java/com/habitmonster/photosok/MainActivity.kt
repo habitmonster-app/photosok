@@ -37,6 +37,7 @@ import android.widget.TextView
 import com.google.android.ump.ConsentInformation
 import com.google.android.ump.ConsentRequestParameters
 import com.google.android.ump.UserMessagingPlatform
+import com.google.android.play.core.review.ReviewManagerFactory
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 import android.app.Activity
@@ -625,13 +626,35 @@ class MainActivity : Activity() {
     /** 저장이 끝났을 때. 규칙에 맞으면 "저장했어요" 카드를 아래에서 띄우고 그 안에 네이티브 광고를 보여 준다. */
     private fun adBreak(where: String) {
         adBreaks++
+        val saves = prefs.getInt("saveCount", 0) + 1
+        prefs.edit().putInt("saveCount", saves).apply()
         val now = System.currentTimeMillis()
-        if (adFree() || adBreaks < 2 || adBreaks % 2 != 0 || now - lastSheetAt < 90_000) return
-        val ad = nativeAd ?: return
-        nativeAd = null
-        lastSheetAt = now
-        showSavedSheet(ad, where)
-        loadNative()
+        val ad = nativeAd
+        if (!adFree() && adBreaks >= 2 && adBreaks % 2 == 0 && now - lastSheetAt >= 90_000 && ad != null) {
+            nativeAd = null
+            lastSheetAt = now
+            showSavedSheet(ad, where)
+            loadNative()
+            return
+        }
+        // 광고 카드를 띄우지 않은 저장 때만 별점 요청을 생각한다(둘이 겹치지 않게).
+        maybeAskReview(saves)
+    }
+
+    /**
+     * 별점 요청: 구글 플레이 공식 "앱 안 리뷰" 창. 저장을 3번 이상 해 본 뒤, 저장이 끝난 순간에만.
+     * 한 번 물으면 90일 동안 다시 묻지 않고, 모두 합쳐 3번까지만. 실제로 창을 띄울지는 구글이 정한다(안 뜰 수도 있음).
+     */
+    private fun maybeAskReview(saves: Int) {
+        val now = System.currentTimeMillis()
+        val asks = prefs.getInt("reviewAsks", 0)
+        if (saves < 3 || asks >= 3 || now - prefs.getLong("reviewAskedAt", 0L) < 90L * 86_400_000L) return
+        if (isFinishing || isDestroyed) return
+        prefs.edit().putInt("reviewAsks", asks + 1).putLong("reviewAskedAt", now).apply()
+        val manager = ReviewManagerFactory.create(this)
+        manager.requestReviewFlow().addOnCompleteListener { task ->
+            if (task.isSuccessful && !isFinishing && !isDestroyed) manager.launchReviewFlow(this, task.result)
+        }
     }
 
     private fun showSavedSheet(ad: NativeAd, where: String) {

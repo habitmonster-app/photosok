@@ -54,7 +54,9 @@ function render(){if($('queueLabel'))$('queueLabel').textContent=state.mode==='p
  const list=$('photoList');list.replaceChildren();let cropFrame=null;try{const o=options();if(o.exactWidth&&o.fit==='cover')cropFrame={w:o.exactWidth,h:o.exactHeight};}catch{}
  for(const item of state.items){
   const card=document.createElement('article');card.className='photo-card';
-  const img=document.createElement('img');img.className='photo-thumb';img.loading='lazy';img.decoding='async';img.width=76;img.height=76;img.src=item.outURL||item.url;img.alt='';img.onerror=()=>{img.style.visibility='hidden';};card.append(img);
+  const img=document.createElement('img');img.className='photo-thumb';img.loading='lazy';img.decoding='async';img.width=76;img.height=76;img.src=item.outURL||item.url;img.alt='';img.onerror=()=>{img.style.visibility='hidden';};
+  // 사진을 누르면 편집(꾸미기) 화면이 바로 열린다.
+  img.classList.add('photo-thumb-edit');img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','사진 편집하기');const openEdit=()=>{if(!state.busy)PhotoSokDeco.open(item);};img.onclick=openEdit;img.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEdit();}};card.append(img);
   const detail=document.createElement('div');detail.className='photo-detail';const title=document.createElement('p');title.className='filename';title.textContent=itemTitle(item);title.title=itemTitle(item);detail.append(title);
   const status=document.createElement('p');status.className='photo-status';
   if(item.error){status.textContent=item.error;status.classList.add('error');}
@@ -136,7 +138,7 @@ async function addFiles(files){
    state.items.push(...pending);added+=pending.length;render();
   }catch(e){for(const p of pending)disposeItem(p);if(pdfInput)await PDFTools.release(file);if(e.name==='AbortError')break;problems.push(file.name+': '+errText(e,'파일을 열지 못했어요.'));}
   $('progress').value=(at+1)/list.length*100;
- }}finally{const cancelled=signal.aborted;state.busy=false;state.importing=false;state.controller=null;render();if(skipped)problems.push('전체 20페이지까지 선택할 수 있어요.');if(problems.length)toast([...new Set(problems)].join(' '),true);else if(cancelled)toast('불러오기를 중단했어요. 추가된 페이지는 그대로예요.');else if(added)toast(added+'페이지를 추가했어요.');window.PhotoSokText?.afterAdd(state.items.slice(startLen));window.PhotoSokDeco?.afterAdd(state.items.slice(startLen));window.PhotoSokMask?.afterAdd(state.items.slice(startLen));window.PhotoSokSharpen?.afterAdd(state.items.slice(startLen));window.PhotoSokRetouch?.afterAdd(state.items.slice(startLen));window.PhotoSokStickerMaker?.afterAdd(state.items.slice(startLen));if(state.spec&&added)window.PhotoSokID?.fitAll(state.items.slice(startLen));}
+ }}finally{const cancelled=signal.aborted;state.busy=false;state.importing=false;state.controller=null;render();if(skipped)problems.push('전체 20페이지까지 선택할 수 있어요.');if(problems.length)toast([...new Set(problems)].join(' '),true);else if(cancelled)toast('불러오기를 중단했어요. 추가된 페이지는 그대로예요.');else if(added)toast(added+(state.mode==='pdf'?'페이지를 추가했어요.':'장을 추가했어요.'));window.PhotoSokText?.afterAdd(state.items.slice(startLen));window.PhotoSokDeco?.afterAdd(state.items.slice(startLen));window.PhotoSokMask?.afterAdd(state.items.slice(startLen));window.PhotoSokSharpen?.afterAdd(state.items.slice(startLen));window.PhotoSokRetouch?.afterAdd(state.items.slice(startLen));window.PhotoSokStickerMaker?.afterAdd(state.items.slice(startLen));if(state.spec&&added)window.PhotoSokID?.fitAll(state.items.slice(startLen));}
 }
 // 앱에서는 사진 고르기를 갤러리(안드로이드 사진 선택 화면)로, PDF는 파일 앱으로.
 $('choose').onclick=$('addMore').onclick=()=>$(window.PhotoSokApp&&state.mode!=='pdf'?'gallery':'files').click();

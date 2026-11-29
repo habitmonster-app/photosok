@@ -33,7 +33,7 @@ android {
         targetSdk = 36
         // CI 빌드 번호를 버전으로: 덮어 설치 가능
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-        versionName = "1.30." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+        versionName = "1.31." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
     }
 
     signingConfigs {
@@ -90,4 +90,6 @@ dependencies {
     implementation("androidx.exifinterface:exifinterface:1.3.7")
     implementation("com.google.android.gms:play-services-ads:23.6.0")
     implementation("com.google.android.ump:user-messaging-platform:3.1.0")
+    // 앱 안에서 별점·리뷰 요청(구글 플레이 공식)
+    implementation("com.google.android.play:review:2.0.2")
 }
