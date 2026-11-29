@@ -256,6 +256,7 @@ window.PhotoSokEN = {
     'PDF 전체 제한 용량 (KB)': 'PDF total limit (KB)',
     '완성할 파일 이름': 'File name',
     '예: 제출서류_이름': 'e.g. documents_name',
+    'PDF에 들어가는 페이지 사진': 'Page photo for the PDF',
     '제출서류': 'documents',
     '페이지 모양': 'Page shape', 'PDF 페이지 모양': 'PDF page shape',
     'A4 · 서류에 맞추기': 'A4 · fit to document', '사진 비율 그대로': 'Keep photo proportions',
@@ -591,6 +592,7 @@ window.PhotoSokEN = {
     '사진을 끌어서 옮기고, 눌러서 고른 뒤 크기·모양을 바꿔요.': 'Drag photos to move them. Tap one to change its size and shape.',
   },
   RULES: [
+    [/^(\d+)페이지로 PDF 만들기$/, 'Make a $1-page PDF'],
     [/^(\d+)번 칸에 넣을 사진$/, 'Photo for cell $1'],
     [/^얼굴 (\d+)곳에 고른 스티커를 붙였어요\.$/, 'Put the sticker on $1 face(s).'],
     [/^타이머 (\d+)초$/, 'Timer $1s'],

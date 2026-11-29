@@ -49,7 +49,7 @@ enum Files {
                 let docs = try FileManager.default.url(for: .documentDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
                 let dest = unique(docs.appendingPathComponent(file.lastPathComponent))
                 try FileManager.default.moveItem(at: file, to: dest)
-                done(json(["status": "saved", "where": Lang.t("파일 앱의 '나의 \(Lang.deviceName) → 사진집사' 폴더", "Files › On My \(Lang.deviceName) › Photo Butler")]))
+                done(json(["status": "saved", "where": Lang.t("파일 앱의 '나의 \(Lang.deviceName) → 사진집사' 폴더", "Files › On My {0} › Photo Butler", Lang.deviceName)]))
             } catch {
                 done(json(["status": "failed", "message": Lang.t("저장하지 못했어요. 저장 공간을 확인하고 다시 시도해주세요.", "Couldn't save. Check your storage space and try again.")]))
             }

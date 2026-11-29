@@ -154,7 +154,7 @@
     $('textSize').oninput = () => { session.spec.size = Number($('textSize').value); draw(); };
     dialog.querySelectorAll('[data-tstyle]').forEach(b => b.onclick = () => {
       const was = session.spec.style; session.spec.style = b.dataset.tstyle;
-      if (b.dataset.tstyle === 'watermark' && was !== 'watermark') { session.spec.opacity = 35; if (!session.spec.text.trim()) { const t = window.PhotoSokLang?.get() === 'en' ? 'COPY' : '제출용'; session.spec.text = t; $('textInput').value = t; } }
+      if (b.dataset.tstyle === 'watermark' && was !== 'watermark') { session.spec.opacity = 35; if (!session.spec.text.trim()) { const L = window.PhotoSokLang; const t = !L || L.get() === 'ko' ? '제출용' : L.t('사본'); session.spec.text = t; $('textInput').value = t; } }
       else if (was === 'watermark' && b.dataset.tstyle !== 'watermark') session.spec.opacity = 100;
       sync(); draw();
     });

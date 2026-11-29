@@ -1,0 +1,921 @@
+0|Photos
+1|your device
+2|Files › On My iPhone › Photo Butler
+3|the My Files › Download › 사진집사 folder
+4|Nothing to save. Please process the file again.
+5|Couldn't save. Check your storage and try again.
+6|To save to Photos, allow 'Add Photos Only' in Settings › Photo Butler › Photos.
+7|Couldn't save to Photos. Please try again.
+8|Nothing to send.
+9|Save to Photos
+10|Also save to Photos
+11|Couldn't save to Photos.
+12|Terms of use
+13|Send
+14|More settings
+15|Four-corner fix
+16|Rectangle crop
+17|Drag the four numbered dots to the document's corners.
+18|This isn't automatic. You can also use the arrow keys.
+19|Reset corners
+20|Loading photos…
+21|Cancel
+22|Result preview
+23|Processed at up to 6 MP and 3,000 px on the long edge. Check the text and edges in the preview.
+24|Close editor
+25|Edit mode
+26|Photo to edit
+27|Android: check 'My Files → Downloads' or your browser's downloads. Photos may not appear in the gallery right away.
+28|iPhone · iPad: choose 'Save to Files' in the share menu. If you downloaded in Safari, check the Downloads folder in the Files app.
+29|If saving is blocked in an in-app browser, reopen this page in Chrome or Safari from the browser menu and pick the photos again there.
+30|Crop preview
+31|Style preview
+32|Text preview
+33|PDF ready
+34|PDF ready · text kept
+35|한국어로 보기
+36|Choose a task
+37|Start with the result you need.
+38|Added pages
+39|Added photos
+40|Meets your file settings
+41|Page preview
+42|Size, format and page count checked.
+43|Please check other requirements and readability yourself.
+44|Pages go into the PDF from the top. Use the arrows to reorder.
+45|Save all (ZIP)
+46|Several photos are saved as one ZIP. Unzip it to get the photos.
+47|Stop
+48|Saved separately from originals
+49|Your original files aren't changed
+50|Check before saving
+51|Review pages and photos, then save
+52|No file uploads
+53|Everything runs on this device
+54|Limits and saving notes
+55|Add photos and PDFs together and put the pages in order. 'Keep text · merge' keeps PDF text but doesn't guarantee a size. 'Fit size' turns PDF pages into images, so searchable text, form fields and e-signatures are lost. Password-protected PDFs aren't supported.
+56|In 'Fix document' you move the four corners to straighten edges and tilt. Fixed PDF pages become images. Automatic edge detection and OCR aren't supported.
+57|Up to 40 MB per file, 200 MB of originals and 20 pages in total. Very large photos may be reduced to 24 MP. If HEIC can't be opened directly it's converted to PNG on the device, up to 12 MP and 4,096 px on the long edge; HEIC over 32 MP may be refused to protect the device.
+58|Camera info is removed from photos and size-fitted PDFs. 'Keep text · merge' doesn't remove information inside existing PDFs or text in photos. Save asks the browser to download; you can also use 'Open file' or 'Share' from there.
+59|Check PDF pages
+60|PDFs made from photos aren't text-searchable.
+61|Choose output
+62|Choose photo task
+63|Shrink by quality
+64|Close PDF preview
+65|Photo Butler
+66|Photo Butler · Tidy files before you send
+67|Photos at the size you need, documents in one file. Shrink, order and check your photos and PDFs in Photo Butler before saving.
+68|The last step before you send.
+69|Photo Butler home
+70|Switch to dark mode
+71|Switch to light mode
+72|Shrink photos & PDFs
+73|Drop it in,
+74|lighter right away
+75|Pick a size and we keep it under that. Your originals stay untouched.
+76|Shrink size
+77|Fit a target size
+78|Resize
+79|Long edge · exact pixels
+80|Convert format
+81|JPG · PNG · WebP
+82|Combine into PDF
+83|Up to 20 pages
+84|Style
+85|43 filters · manual tweaks
+86|Filters · stickers · neon text
+87|Spot fix & local edits
+88|Rub away spots · brighten painted areas
+89|Close spot fix
+90|Photo to fix
+91|Remove spots
+92|Local adjust
+93|Brush size
+94|Paint
+95|Eraser
+96|Brush
+97|Painted area brightness
+98|Painted area saturation
+99|Painted area temperature
+100|Show painted area
+101|Undo
+102|Hold to see original
+103|Fix & save
+104|Edited on your phone only. Don't use it where edited photos aren't accepted.
+105|Rub over spots and small marks to fill them with nearby color. Short, small strokes look most natural.
+106|Paint an area, then use the sliders to change only that area.
+107|Spot fixes are off at the 3.5×4.5 cm size.
+108|Rub or paint the area to fix first.
+109|Saved the fixed photo.
+110|Applied your fixes.
+111|Couldn't apply the fix. Please try again.
+112|Make a sticker
+113|Cut out people or faces as stickers
+114|Close sticker maker
+115|Original photo
+116|Sticker preview
+117|Finding the person…
+118|Cut style
+119|Cut out person
+120|Face oval
+121|Oval size
+122|White border
+123|Thin
+124|Thick
+125|None
+126|Tone
+127|Bright
+128|Pure
+129|Warm
+130|Autumn
+131|Cut out on your phone only. Works best when the person stands out from the background.
+132|Save PNG
+133|Add to my stickers
+134|Drag the dotted oval on the left onto the face, then adjust the size.
+135|Background removed. The right side shows your sticker.
+136|Couldn't find a face. Drag the oval to fit.
+137|Couldn't find a person. Try another photo.
+138|Nothing is cut out. Please adjust it.
+139|Couldn't make the sticker. Please try again.
+140|Stickers can't be stored on this device. Please save as PNG.
+141|Added to My stickers. Find it in Style → Stickers → My stickers.
+142|Saved the transparent sticker.
+143|Sticker packs
+144|My stickers
+145|Hearts
+146|Faces
+147|Party
+148|Cute
+149|Travel
+150|Food
+151|Labels
+152|Auto color
+153|Text
+154|Style tools
+155|Adjustments
+156|Text style
+157|Animals
+158|Weather
+159|Emoji
+160|Text labels
+161|+ Make
+162|Put the chosen sticker on faces
+163|Couldn't find faces.
+164|Tape
+165|Stamp
+166|Adjust
+167|Effects
+168|Stickers
+169|HDR
+170|Soft glow
+171|Drama
+172|Grunge
+173|Noir
+174|Retrolux
+175|Clarity
+176|Glow
+177|Curves
+178|Drag points up or down to change brightness
+179|Auto white balance
+180|S-curve
+181|Reset curve
+182|Colors balanced automatically. Fine-tune with Temperature and Tint.
+183|Couldn't find areas to balance.
+184|Portrait background blur
+185|Blur
+186|Background blur
+187|Off
+188|Finds the person and blurs only the background. Photos without a person won't change.
+189|Double exposure
+190|Choose a photo to blend
+191|Choose another photo
+192|Remove blended photo
+193|Blend mode
+194|Lighten
+195|Darken
+196|Overlay
+197|Inside the person
+198|Blend strength
+199|Couldn't open the photo to blend.
+200|Couldn't find a person, so background blur isn't available.
+201|Stickers & text
+202|Text to add
+203|Add text
+204|Text effect
+205|Basic
+206|Neon
+207|Highlighter
+208|Speech bubble
+209|Rotate
+210|Sticker size
+211|Sticker rotation
+212|Delete this sticker
+213|Clear all stickers
+214|You can add up to 20 stickers.
+215|Type the text first.
+216|Drag stickers to move them. Tap one to change its size or rotation.
+217|Tap an emoji or type some text to add it.
+218|Couldn't read the photo again. Remove it and add it again.
+219|Couldn't read the photo. Make sure it's downloaded to your phone and choose it again.
+220|Couldn't finish. Please try again.
+221|Band · shadow · box
+222|Photo size presets
+223|3×4 · 3.5×4.5 cm · prints
+224|Add photos or PDFs
+225|You can also drag files here.
+226|Add files
+227|Take a photo
+228|Pick from Files (incl. PDF)
+229|JPG · PNG · WebP · HEIC · PDF pages as photos
+230|JPG · PNG · WebP · up to 20 at once
+231|Try with sample documents
+232|Add what you want in one file
+233|Photos and PDFs together · up to 20 pages
+234|Add files to start
+235|Reading your files
+236|Preparing your photos
+237|Collecting pages
+238|Make PDF
+239|Add files → choose settings → check result
+240|Save as photos
+241|Size · dimensions · format
+242|Pages · size
+243|Size limit per photo
+244|Long edge of the photo
+245|Format to save
+246|Saves a JPG · original kept
+247|Saves in chosen format · original kept
+248|Makes a new JPG without location and camera info. Transparent areas turn white.
+249|Photos already small enough may keep their format and camera info. Converting to JPG turns transparent areas white.
+250|Makes a new JPG with the same proportions, without camera info. Transparent areas turn white.
+251|The new file has no camera info. PNG and WebP keep transparency.
+252|Saves a new JPG without location and camera info.
+253|Transparent backgrounds turn white.
+254|Choose a size
+255|Target size
+256|Tiny
+257|Small attachment
+258|Forms · applications
+259|For sharing
+260|Enter another size
+261|10–40,000 KB · 1 KB = 1,000 bytes
+262|100–40,000 KB · 1 MB = 1,000,000 bytes
+263|KB or less
+264|Or by quality
+265|High
+266|Medium
+267|Low
+268|We keep it
+269|under the size
+270|you choose.
+271|The photo may also get smaller if needed.
+272|Re-saves at the chosen quality,
+273|same dimensions
+274|.
+275|File size varies by photo.
+276|Photo size presets (cm)
+277|Photo sizes for submissions
+278|Half size
+279|Small
+280|3×4 cm · JPG under 200 KB
+281|2.5×3.5 cm · JPG under 200 KB
+282|3.5×4.5 cm · white background
+283|3×4 cm, JPG, under 200 KB, no margins. 354×472 px is the 300 dpi equivalent. This only sets the photo size; always check the rules of where you are sending it.
+284|2.5×3.5 cm, JPG, under 200 KB, no margins. 295×413 px is the 300 dpi equivalent. This only sets the photo size; always check the rules of where you are sending it.
+285|3.5×4.5 cm, white background, no border. 413×531 px is the 300 dpi equivalent. Face position is fitted automatically, but the top of the head is estimated. Many places do not allow edited photos at this size, so background change, sharpen and spot fixes are turned off. Always check the rules of where you are sending it.
+286|Make all backgrounds white
+287|Set width and height
+288|Width (px)
+289|Height (px)
+290|Crop from the center to fill
+291|Keep whole photo, add white margins
+292|When proportions differ
+293|No cropping or stretching; white margins fill the gap. Please check the required size yourself.
+294|If proportions differ we crop from the center. Tap 'Adjust crop' on each photo to set position and zoom.
+295|Long edge
+296|800px · small
+297|1,280px · light
+298|1,600px · default
+299|2,048px · sharp
+300|Custom
+301|Long edge (100–8,000 px)
+302|Keeps the proportions.
+303|Small photos are never enlarged.
+304|Format
+305|JPG · best for sharing
+306|PNG · keeps transparency
+307|WebP · light for the web
+308|Some formats may make the file bigger.
+309|JPG turns transparent backgrounds white.
+310|Remove location & camera info
+311|Text and faces in the photo stay as they are
+312|Output
+313|Waiting
+314|Working…
+315|Processing…
+316|Originals are kept
+317|Process again with the new settings
+318|Result from previous settings · process again to update
+319|Previous results are kept. Process again to apply new settings.
+320|Location & camera info removed
+321|Compare
+322|Save
+323|Share
+324|Add
+325|Clear
+326|OK
+327|Back
+328|Next
+329|Adjust crop
+330|Re-adjust crop
+331|White background
+332|Edit style
+333|Edit text
+334|Fix document
+335|Undo edits
+336|Save photo
+337|Compare photos
+338|Close compare
+339|Move the slider to compare before and after
+340|Save this photo
+341|Original
+342|Result
+343|Processed photo
+344|Photos and results
+345|Added files
+346|Latest result
+347|Result from previous settings
+348|Saved so far
+349|Total size reduced across photos you saved.
+350|Choose settings below and shrink right away.
+351|Choose a PDF size below and make it.
+352|Fit size
+353|Keep text · merge
+354|PDF mode
+355|PDF pages become images and lose searchable text. Saved to fit the total size.
+356|This is the
+357|whole PDF size
+358|, not per photo
+359|Whole file
+360|PDF total limit (KB)
+361|File name
+362|e.g. documents_name
+363|documents
+364|Page shape
+365|PDF page shape
+366|A4 · fit to document
+367|Keep photo proportions
+368|A4 adds margins without cropping.
+369|If it would need to shrink too much, we'll ask you to raise the size. Check the text in the preview before saving.
+370|Size limit for the PDF
+371|Put pages into one file
+372|To fit the size, PDF pages become images. Searchable and selectable text is lost.
+373|Keeps existing PDF pages. No text search is added to photos. Size is not limited, and forms or e-signatures may not be preserved.
+374|Pages are saved as images without location and camera info. Visible text and personal info remain.
+375|PDF pages keep their size; photos use the chosen page shape. Existing metadata is not removed.
+376|This PDF is made of image pages. Text cannot be searched or selected, so zoom in to check small print.
+377|Searchable text in existing PDFs is kept. No OCR is added to photos or scans. Check forms and e-signatures separately.
+378|Ready within your size limit
+379|Size checked
+380|Pages combined into one file
+381|Pages ready
+382|The previous PDF is still here
+383|Check page order and small print before saving.
+384|Pages or settings changed. Make the PDF again to apply.
+385|Save PDF
+386|Share PDF
+387|Save previous PDF
+388|Share previous PDF
+389|Making PDF…
+390|Preparing file…
+391|Move page up
+392|Move page down
+393|Rotate page 90°
+394|Fix document page
+395|Delete page
+396|Edit photo
+397|Rotate ↻
+398|File type
+399|One PDF
+400|Total size
+401|Size limit
+402|Not set
+403|Pages
+404|Existing PDF pages kept
+405|Made from image pages
+406|Location & camera info
+407|Removed
+408|Not removed
+409|Make again to apply new settings
+410|Keeps existing PDF pages
+411|Fits the whole PDF size
+412|How small?
+413|All done
+414|Shrink again
+415|Shrinking…
+416|Stopped.
+417|Couldn't shrink.
+418|Close crop
+419|Center
+420|Crop like this
+421|Fit to face
+422|Zoom
+423|Drag to move the photo; pinch or use the slider to zoom.
+424|Drag sideways to move. Zoom in to move up and down too.
+425|Drag up or down to move. Zoom in to move sideways too.
+426|Zoom in to drag the photo.
+427|Looking for faces…
+428|Fitted to the face
+429|No face found, so we cropped from the center.
+430|No face found. Please adjust by hand.
+431|The chin is cut off
+432|The top of the head is cut off. A photo taken from further away works better
+433|The face is too big. Use a photo taken from further away
+434|The face is too small. Zoom in
+435|Face detection isn't available on this device.
+436|Face detection isn't available.
+437|Background change is off at the 3.5×4.5 cm size.
+438|Background changed to white. Check the hair edges in Compare.
+439|Couldn't change the background.
+440|Close text
+441|Drag the text to move it.
+442|Band
+443|Shadow
+444|Box
+445|Text color
+446|White
+447|Black
+448|Lime
+449|Yellow
+450|Size
+451|Text size
+452|Apply only
+453|Add text & save
+454|Please type some text.
+455|Text added. You can shrink or save it now.
+456|Added text and saved.
+457|Couldn't add the text. Please try again.
+458|Close style
+459|Filters
+460|Strength
+461|Filter strength
+462|Ratio
+463|Instagram ratio
+464|Style & save
+465|Reset
+466|Save as my filter
+467|Delete this filter
+468|Drag the photo to choose what shows.
+469|Choose an Instagram ratio to fit 1080 px wide.
+470|Choose a ratio to fit 1080 px wide.
+471|Adds margins so the whole photo shows.
+472|Square 1:1
+473|Portrait 4:5
+474|Story 9:16
+475|Landscape 1.91:1
+476|Fill
+477|White margins
+478|Black margins
+479|Blurred background
+480|Brightness
+481|Contrast
+482|Saturation
+483|Temperature
+484|Tint
+485|Fade
+486|Sharpness
+487|Vignette
+488|Grain
+489|Style applied. You can add text or shrink it now.
+490|Saved the styled photo.
+491|Couldn't apply the style. Please try again.
+492|Filter deleted.
+493|You can save up to 30 filters.
+494|Filters can't be saved on this device.
+495|Sharpen
+496|Cool
+497|Soft
+498|Matte
+499|Fresh
+500|Mint shade
+501|Cream white
+502|Spring pink
+503|Pastel
+504|Lavender
+505|Peach
+506|Morning sun
+507|Rainy day
+508|Café
+509|Tasty
+510|Dessert
+511|Clean daily
+512|Pets
+513|Sunset
+514|Blue sky
+515|Forest
+516|Sea
+517|Winter snow
+518|Film
+519|Faded film
+520|'90s
+521|Instant
+522|Warm film
+523|Teal & orange
+524|Night street
+525|Cinema warm
+526|Cinema cool
+527|Faded movie
+528|B&W
+529|Strong B&W
+530|Soft B&W
+531|Sepia
+532|Blue B&W
+533|B&W film
+534|Crop set. Process again to apply.
+535|Document fix applied. Process again to apply.
+536|Back to the unedited page.
+537|Already done with these settings. You can save now.
+538|Stopped. Finished photos can still be saved.
+539|Sent to the share sheet.
+540|This browser can't share photos directly. Save first, then send.
+541|Couldn't open the share sheet. Save the photo first, then send.
+542|Saving all at once failed. Please save photos one by one.
+543|Saved.
+544|Couldn't save. Please try again.
+545|Sample landscape added. Choose settings and compare the result.
+546|Couldn't load the sample. Please pick a photo.
+547|Import stopped. Pages already added are kept.
+548|You can add up to 20 pages in total.
+549|Files over 40 MB were skipped.
+550|Empty files were skipped.
+551|Originals can total up to 200 MB.
+552|Please choose a photo or PDF.
+553|Preparing files.
+554|Reading PDF pages.
+555|Preparing photos.
+556|It's hard to get this small. Please raise the target size a little.
+557|At this width and height the file goes over the target. Raise the size or reduce the dimensions.
+558|Couldn't process the photo. Please try another one.
+559|Enter a target between 10 and 40,000 KB.
+560|Enter whole numbers between 100 and 4,000 px.
+561|Enter a long edge between 100 and 8,000 px.
+562|Enter a PDF size between 100 and 40,000 KB.
+563|PDF saved.
+564|Couldn't save the PDF. Please try again.
+565|Sent the PDF to the share sheet.
+566|Couldn't open the share sheet. Save the PDF first, then send.
+567|Save the PDF first, then send. This browser can't share files directly.
+568|Your PDF is ready. Check the pages, then save.
+569|Couldn't make the PDF. Check the files and target size.
+570|Couldn't make the PDF. Please see the notes.
+571|Stopped. Any previous PDF is kept.
+572|A PDF with these settings already exists. You can save it now.
+573|Preparing PDF
+574|Combining pages
+575|Combining pages and checking size
+576|A new version is ready.
+577|Reload
+578|Nothing was shared. Use Add files.
+579|Couldn't read the shared files. Use Add files.
+580|Couldn't read the shared files.
+581|Up to 20 at a time. Only the first 20 were added.
+582|Couldn't shrink. Choose another size in detailed settings.
+583|Share from your phone
+584|Saving files
+585|Close
+586|This browser can't confirm the save. Check your downloads, or use one of the options below.
+587|Download requested.
+588|Download requested again.
+589|Download again
+590|Open file
+591|Open file · new tab
+592|Share · save to Files
+593|Open-source software
+594|About
+595|Processed on your device only
+596|Photos aren't uploaded to a server
+597|This screen doesn't send files to a server.
+598|Adjust corners again
+599|Edit cancelled.
+600|Fixing…
+601|Apply
+602|Line the four corners up with the document's edges without overlapping.
+603|Top left
+604|Top right
+605|Bottom right
+606|Bottom left
+607|Straighten documents
+608|Crop edges · fix perspective
+609|Privacy policy
+610|Take a photo with face guide
+611|Tells you when your face fits the guide
+612|Close camera
+613|Switch camera
+614|Take photo
+615|Starting camera…
+616|Use good light and a plain wall behind you. Face the camera and avoid glasses glare and shadows.
+617|Can't use the camera. Allow camera access in Settings, or use the regular camera.
+618|Fit your face inside the dotted line
+619|No face found. Face the camera inside the dotted line
+620|Move a little closer
+621|Move back a little
+622|Move a little to the right
+623|Move a little to the left
+624|Raise the camera a little
+625|Lower the camera a little
+626|Good. Take the photo now
+627|Couldn't take the photo. Please try again.
+628|Photo added. Fitting it to your face.
+629|Make a print sheet (paper and spacing)
+630|Change background of all photos
+631|Background color
+632|Change background
+633|Close background
+634|Light gray
+635|Light blue
+636|Sky blue
+637|Keeps the person and fills the background with the chosen color. Use it for profile or resume photos where the background is up to you. Not available at the 3.5×4.5 cm size.
+638|Paper
+639|Spacing
+640|2 mm
+641|4 mm
+642|4×6 in (10×15 cm)
+643|5×7 in (13×18 cm)
+644|A4 (home printer)
+645|Green line is the center; blue dashes mark top of head and chin
+646|Top of head
+647|Chin
+648|Clear up blurry photos · reduce noise
+649|Close sharpen
+650|Before
+651|After
+652|Drag the middle line to compare before and after.
+653|Light
+654|Strong
+655|Reduce fine noise
+656|Makes soft edges crisper and reduces grainy noise, all on your phone. Badly out-of-focus photos may not improve much. Don't use it where edited photos aren't accepted.
+657|Save sharpened
+658|Sharpen is off at the 3.5×4.5 cm size.
+659|Saved the sharpened photo.
+660|Sharpened. Check it in Compare.
+661|Couldn't sharpen. Please try again.
+662|Use without ads
+663|Ad-free now
+664|Watch one ad, no ads for 24 hours
+665|No ads for the next 24 hours.
+666|The ad is still loading. Please try again in a moment.
+667|Watch the ad to the end to go ad-free.
+668|Couldn't open the ad. Please try again later.
+669|Ad privacy settings
+670|Free up space
+671|Shrink big photos · clean up similar ones
+672|Shrink big photos · clean up duplicates & similar
+673|Shrink big photos
+674|Similar
+675|Allow photo access
+676|To find big and similar photos, we need to look through your gallery. It's used only here, and photos never leave your phone.
+677|To find big, duplicate and similar photos, we need to look through your gallery. It's used only here, and photos never leave your phone.
+678|Big
+679|Duplicates
+680|Find duplicate photos
+681|No duplicate photos found.
+682|Grouping duplicates…
+683|★ is the one we keep (the largest, saved first). The rest are identical copies.
+684|Android always asks you before anything is replaced or removed.
+685|Originals go to the trash and can be restored within 30 days.
+686|Allow in Settings
+687|Close free up space
+688|Keep near-original quality
+689|Smaller (2,560 px long edge)
+690|Date taken and photo info are kept. Photos that don't get smaller are skipped.
+691|Deselect all
+692|Select all
+693|Photo size to find
+694|How much to shrink
+695|Keep cleaning
+696|Cancelled. Originals are untouched and the smaller copies were removed.
+697|Cancelled. Nothing was removed.
+698|★ is the sharpest one, which we keep. Tap photos to choose what to remove.
+699|★ Keep
+700|Find similar photos
+701|No big photos to shrink.
+702|No similar photos found.
+703|Search again
+704|Looking through photos…
+705|Android will ask whether to move the originals to the trash.
+706|No photo got smaller. Nothing changed.
+707|Couldn't shrink the photos.
+708|Couldn't load photos.
+709|Couldn't load photos. Please try again.
+710|Available in the Android app
+711|Free up space tidies your phone's gallery directly, so it works only in the Photo Butler app.
+712|Needs Android 11 or later
+713|Safely moving originals to the trash arrived in Android 11, so it can't be used on this phone.
+714|Only the photos you pick
+715|No photo permission needed: only the photos you pick are opened. Files never leave your phone.
+716|Shrinking and styling need no photo permission. We ask for gallery access only for Free up space. Files never leave your phone.
+717|Pick photos and shrink
+718|Quick target size
+719|Exactly the size you need
+720|Pick 100 KB, 200 KB, 500 KB… and we fit under it. Your original stays as it is.
+721|No photo access permission
+722|We open only the photos you pick, and files never leave your phone. Everything runs on the device.
+723|From file size to fun edits
+724|Photo sizes, filters and text, hiding private info — all in one app.
+725|Skip
+726|Get started
+727|Most used
+728|More tools
+729|Edit
+730|Back to home
+731|Outline · watermark
+732|Hide private info
+733|Numbers · names · faces
+734|Hide
+735|Hide more
+736|Outline
+737|Repeat watermark
+738|Opacity
+739|Alignment
+740|Red
+741|Pink
+742|Navy
+743|Text opacity
+744|Left
+745|Right
+746|The text repeats diagonally across the photo. Lower the opacity to make it fainter.
+747|For submission only
+748|COPY
+749|Not valid for other use
+750|For ID check only
+751|Today's date
+752|Frame
+753|Black border
+754|Polaroid
+755|Rounded
+756|Date stamp
+757|Apply to all photos
+758|Drag a box over what you want to hide. A new style applies to the next box.
+759|Mosaic
+760|For personal or account numbers, black is the safest.
+761|Small text can still be read through a mosaic. Use black for important numbers.
+762|Blur suits faces and backgrounds. Black is safer for text.
+763|Find and hide faces
+764|Finding faces…
+765|Clear all
+766|Hide and save
+767|Close hide
+768|Draw boxes over what to hide
+769|Hide style
+770|No faces found. Please draw boxes yourself.
+771|Couldn't hide it. Please try again.
+772|Saved the hidden photo.
+773|Make a print sheet (several on 4×6 in)
+774|Print sheet
+775|Close print sheet
+776|Print at 4×6 in (10×15 cm) at a photo shop or kiosk, at original size with no fit-to-page or border. Printers vary a little, so check the first print.
+777|Save print sheet
+778|Print sheet preview
+779|Making…
+780|Saved the print sheet.
+781|Couldn't make the print sheet.
+782|Choose a photo spec first.
+783|Choose a photo first.
+784|The photo is larger than the print paper.
+785|Take photos
+786|In-app camera · timer · grid
+787|Timer off
+788|Timer
+789|Grid
+790|Save to gallery
+791|Also save to gallery
+792|Full
+793|Take several shots, then tap Done to add them all. Photos stay on your phone.
+794|You can take up to 20 at a time. Tap Done to add them.
+795|Couldn't save to the gallery.
+796|Done
+797|Love
+798|Love sticker
+799|Layout
+800|Portrait 3:4
+801|Landscape 4:3
+802|Add margins
+803|Background
+804|Cream
+805|Apricot
+806|Mint
+807|Color from the photo
+808|Single
+809|Top & bottom
+810|Side by side
+811|Big top
+812|Big left
+813|3 rows
+814|3 columns
+815|Big left + 2
+816|Big top + 2
+817|4 grid
+818|6 grid
+819|Circle
+820|Put a photo on top
+821|Photo to add
+822|Drag a placed photo to move it, and change its size and shape below.
+823|Photo for a cell
+824|Zoom cell photo
+825|Flip
+826|Swap with next cell
+827|Empty cell
+828|Cell spacing
+829|Corners
+830|Round cell corners
+831|Photo shape
+832|Square
+833|Duplicate
+834|Bring to front
+835|Remove this photo
+836|Remove all photos
+837|Album
+838|Put this photo in the cell
+839|Add this photo
+840|You can add up to 6 photos.
+841|You can use up to 12 photos.
+842|Looking for a person…
+843|Couldn't find a person in the photo. Please choose another shape.
+844|Couldn't open the photo.
+845|Tap the cell you want to change first.
+846|Tap an empty cell to add a photo.
+847|Some cells are empty. Tap a cell to add a photo.
+848|Tap a cell to select it, then drag to choose what shows.
+849|Pick a layout to put several photos into one.
+850|Drag photos to move them. Tap one to change its size and shape.
+851|Photo for cell $1
+852|Put the sticker on $1 face(s).
+853|Timer $1s
+854|Done $1
+855|Put $2 on $1 face(s).
+856|You can keep up to $1 stickers. Delete ones you no longer use.
+857|$1 mm · $2 px
+858|$1 faces found. Please take it alone
+859|Expected result $1 × $2 px
+860|$1 pages → one PDF
+861|Page $1
+862|$1 / under $2
+863|$1 selected
+864|Done · $1
+865|Save all $1 to gallery
+866|Save all $1 to Photos
+867|Added $1 photo(s). Also saved to Photos.
+868|Save all $1 (ZIP)
+869|$1 done. Compare, then save.
+870|Processing $1 of $2
+871|Added $1.
+872|Saved $1; $2 failed.
+873|the '사진집사' album
+874|$1 · already under the target
+875|$1% smaller · $2
+876|$1% bigger · $2
+877|$1 · $2
+878| files · $1
+879|Head about $1 cm (rule $2–$3 cm)$4
+880|$1 faces found
+881|Adjusted by hand
+882|Output $1 × $2 px · the green line is the center
+883|★ My filter $1
+884|Saved as My filter $1. It's first in the list.
+885|$1 · page $2
+886|PDF preview $1 / $2
+887|Shrink to under $1
+888|$1 pages · $2
+889|fitted under $1
+890|Added the same text to $1 photos.
+891|Applied the same style to $1 photos.
+892|Applying… $1 / $2
+893|Over $1
+894|$1 selected · $2
+895|Shrinking $1 / $2 · $3 to free
+896|Freed $1
+897|$1 groups · $2 photos
+898|Searched the latest $1 photos
+899|$1 · $2 photos
+900|Move $1 to trash · $2
+901|Moved $1 to the trash. You can restore them within 30 days.
+902|Comparing $1 / $2…
+903|We find only photos saved more than once among your latest $1 photos. Photos that differ even slightly are not grouped.
+904|We group burst shots and duplicates among your latest $1 photos. The sharpest one is kept and you choose the rest.
+905|Only some photos are allowed, so we search just those. To clean everything, choose 
+906|'Allow all' in Settings
+907|merged with no size limit
+908|HEIC converted
+909|reduced to save memory
+910|PDF page → 
+911|working…
+912|waiting
+913|edited
+914|pages → one PDF
+915|Make a PDF from pages
+916|no size limit
+917|bytes or less
+918|bytes
+919|Page photo for the PDF
+920|Make a $1-page PDF

@@ -1,0 +1,921 @@
+0|Fotos
+1|tu dispositivo
+2|Archivos › En mi iPhone › Photo Butler
+3|la carpeta Mis archivos › Download › 사진집사
+4|No hay nada que guardar. Vuelve a procesar el archivo.
+5|No se pudo guardar. Revisa el espacio disponible e inténtalo de nuevo.
+6|Para guardar en Fotos, permite «Solo añadir fotos» en Ajustes › Photo Butler › Fotos.
+7|No se pudo guardar en Fotos. Inténtalo de nuevo.
+8|No hay nada que enviar.
+9|Guardar en Fotos
+10|Guardar también en Fotos
+11|No se pudo guardar en Fotos.
+12|Términos de uso
+13|Enviar
+14|Más ajustes
+15|Ajuste de 4 esquinas
+16|Recorte rectangular
+17|Arrastra los cuatro puntos numerados a las esquinas del documento.
+18|No es automático. También puedes usar las flechas del teclado.
+19|Restablecer esquinas
+20|Cargando fotos…
+21|Cancelar
+22|Vista previa del resultado
+23|Se procesa hasta 6 MP y 3000 px en el lado largo. Revisa el texto y los bordes en la vista previa.
+24|Cerrar editor
+25|Modo de edición
+26|Foto para editar
+27|Android: revisa «Mis archivos → Descargas» o las descargas del navegador. Puede que las fotos no aparezcan enseguida en la galería.
+28|iPhone · iPad: elige «Guardar en Archivos» en el menú de compartir. Si descargaste en Safari, revisa la carpeta Descargas en la app Archivos.
+29|Si un navegador dentro de otra app bloquea la descarga, abre esta página en Chrome o Safari desde el menú y vuelve a elegir las fotos.
+30|Vista previa del recorte
+31|Vista previa del estilo
+32|Vista previa del texto
+33|PDF listo
+34|PDF listo · texto conservado
+35|한국어로 보기
+36|Elige una tarea
+37|Empieza por el resultado que necesitas.
+38|Páginas añadidas
+39|Fotos añadidas
+40|Cumple los ajustes del archivo
+41|Vista previa de página
+42|Tamaño, formato y número de páginas comprobados.
+43|Revisa tú mismo los demás requisitos y la legibilidad.
+44|Las páginas entran en el PDF desde arriba. Usa las flechas para reordenarlas.
+45|Guardar todo (ZIP)
+46|Varias fotos se guardan como un ZIP. Descomprímelo para obtener las fotos.
+47|Detener
+48|Se guarda aparte de los originales
+49|Tus archivos originales no cambian
+50|Revisa antes de guardar
+51|Revisa páginas y fotos y luego guarda
+52|Sin subir archivos
+53|Todo se hace en este dispositivo
+54|Límites y notas sobre el guardado
+55|Añade fotos y PDF juntos y ordena las páginas. «Conservar texto · unir» mantiene el texto del PDF pero no garantiza un tamaño. «Ajustar tamaño» convierte las páginas del PDF en imágenes, así que se pierden el texto buscable, los campos de formulario y las firmas electrónicas. No se admiten PDF con contraseña.
+56|En «Corregir documento» mueves las cuatro esquinas para enderezar bordes e inclinación. Las páginas PDF corregidas pasan a ser imágenes. No hay detección automática de bordes ni OCR.
+57|Hasta 40 MB por archivo, 200 MB de originales y 20 páginas en total. Las fotos muy grandes pueden reducirse a 24 MP. Si un HEIC no se puede abrir directamente, se convierte a PNG en el dispositivo (hasta 12 MP y 4096 px en el lado largo); los HEIC de más de 32 MP pueden rechazarse para proteger el dispositivo.
+58|Se quita la información de la cámara de las fotos y de los PDF ajustados al tamaño. «Conservar texto · unir» no quita la información dentro de PDF existentes ni el texto de las fotos. Guardar pide al navegador que descargue; desde ahí también puedes usar «Abrir archivo» o «Compartir».
+59|Revisar páginas del PDF
+60|Los PDF hechos con fotos no permiten buscar texto.
+61|Elige el resultado
+62|Elige qué hacer con la foto
+63|Reducir por calidad
+64|Cerrar vista previa del PDF
+65|Photo Butler
+66|Photo Butler · Ordena tus archivos antes de enviarlos
+67|Fotos del tamaño que necesitas, documentos en un solo archivo. Reduce, ordena y revisa tus fotos y PDF en Photo Butler antes de guardar.
+68|El último paso antes de enviar.
+69|Inicio de Photo Butler
+70|Cambiar a modo oscuro
+71|Cambiar a modo claro
+72|Reduce fotos y PDF
+73|Suéltalo aquí,
+74|más ligero al instante
+75|Elige un tamaño y lo dejamos por debajo. Tus originales no se tocan.
+76|Reducir peso
+77|Ajustar a un tamaño
+78|Redimensionar
+79|Lado largo · píxeles exactos
+80|Convertir formato
+81|JPG · PNG · WebP
+82|Unir en PDF
+83|Hasta 20 páginas
+84|Estilo
+85|43 filtros · ajustes manuales
+86|Filtros · stickers · texto neón
+87|Retoque y ajustes locales
+88|Borra manchas · ilumina zonas pintadas
+89|Cerrar retoque
+90|Foto para retocar
+91|Quitar manchas
+92|Ajuste local
+93|Tamaño del pincel
+94|Pintar
+95|Borrador
+96|Pincel
+97|Brillo de la zona pintada
+98|Saturación de la zona pintada
+99|Temperatura de la zona pintada
+100|Mostrar zona pintada
+101|Deshacer
+102|Mantén pulsado para ver el original
+103|Retocar y guardar
+104|Se edita solo en tu teléfono. No lo uses donde no se aceptan fotos editadas.
+105|Frota sobre manchas y marcas pequeñas para rellenarlas con el color de alrededor. Los trazos cortos y pequeños quedan más naturales.
+106|Pinta una zona y usa los controles para cambiar solo esa zona.
+107|El quitamanchas no está disponible en el tamaño 3,5×4,5 cm.
+108|Primero frota o pinta la zona que quieres arreglar.
+109|Foto retocada guardada.
+110|Retoques aplicados.
+111|No se pudo aplicar el retoque. Inténtalo de nuevo.
+112|Crear sticker
+113|Recorta personas o caras como stickers
+114|Cerrar creador de stickers
+115|Foto original
+116|Vista previa del sticker
+117|Buscando a la persona…
+118|Tipo de recorte
+119|Recortar persona
+120|Óvalo de cara
+121|Tamaño del óvalo
+122|Borde blanco
+123|Fino
+124|Grueso
+125|Ninguno
+126|Tono
+127|Brillante
+128|Puro
+129|Cálido
+130|Otoño
+131|Se recorta solo en tu teléfono. Funciona mejor cuando la persona se distingue bien del fondo.
+132|Guardar PNG
+133|Añadir a mis stickers
+134|Arrastra el óvalo punteado de la izquierda sobre la cara y ajusta el tamaño.
+135|Fondo quitado. A la derecha ves tu sticker.
+136|No se encontró una cara. Arrastra el óvalo para ajustarlo.
+137|No se encontró a ninguna persona. Prueba con otra foto.
+138|No hay nada recortado. Ajústalo, por favor.
+139|No se pudo crear el sticker. Inténtalo de nuevo.
+140|Este dispositivo no puede guardar stickers. Guárdalo como PNG.
+141|Añadido a Mis stickers. Lo encontrarás en Estilo → Stickers → Mis stickers.
+142|Sticker transparente guardado.
+143|Paquetes de stickers
+144|Mis stickers
+145|Corazones
+146|Caras
+147|Fiesta
+148|Tierno
+149|Viajes
+150|Comida
+151|Etiquetas
+152|Color automático
+153|Texto
+154|Herramientas de estilo
+155|Ajustes
+156|Estilo de texto
+157|Animales
+158|Clima
+159|Emoji
+160|Etiquetas de texto
+161|+ Crear
+162|Poner el sticker elegido en las caras
+163|No se encontraron caras.
+164|Cinta
+165|Sello
+166|Ajustar
+167|Efectos
+168|Stickers
+169|HDR
+170|Brillo suave
+171|Drama
+172|Grunge
+173|Noir
+174|Retrolux
+175|Claridad
+176|Resplandor
+177|Curvas
+178|Arrastra los puntos arriba o abajo para cambiar el brillo
+179|Balance de blancos automático
+180|Curva S
+181|Restablecer curva
+182|Colores equilibrados automáticamente. Afina con Temperatura y Matiz.
+183|No se encontraron zonas para equilibrar.
+184|Desenfoque de fondo en retratos
+185|Desenfoque
+186|Desenfocar fondo
+187|No
+188|Encuentra a la persona y desenfoca solo el fondo. Las fotos sin personas no cambian.
+189|Doble exposición
+190|Elige una foto para mezclar
+191|Elegir otra foto
+192|Quitar foto mezclada
+193|Modo de mezcla
+194|Aclarar
+195|Oscurecer
+196|Superponer
+197|Dentro de la persona
+198|Intensidad de mezcla
+199|No se pudo abrir la foto para mezclar.
+200|No se encontró a ninguna persona, así que el desenfoque de fondo no está disponible.
+201|Stickers y texto
+202|Texto para añadir
+203|Añadir texto
+204|Efecto de texto
+205|Básico
+206|Neón
+207|Marcador
+208|Bocadillo
+209|Girar
+210|Tamaño del sticker
+211|Giro del sticker
+212|Eliminar este sticker
+213|Quitar todos los stickers
+214|Puedes añadir hasta 20 stickers.
+215|Escribe primero el texto.
+216|Arrastra los stickers para moverlos. Toca uno para cambiar su tamaño o giro.
+217|Toca un emoji o escribe un texto para añadirlo.
+218|No se pudo volver a leer la foto. Quítala y añádela de nuevo.
+219|No se pudo leer la foto. Asegúrate de que esté descargada en tu teléfono y vuelve a elegirla.
+220|No se pudo terminar. Inténtalo de nuevo.
+221|Franja · sombra · caja
+222|Tamaños de foto predefinidos
+223|3×4 · 3,5×4,5 cm · impresión
+224|Añade fotos o PDF
+225|También puedes arrastrar archivos aquí.
+226|Añadir archivos
+227|Tomar una foto
+228|Elegir de Archivos (incl. PDF)
+229|JPG · PNG · WebP · HEIC · páginas de PDF como fotos
+230|JPG · PNG · WebP · hasta 20 a la vez
+231|Probar con documentos de ejemplo
+232|Añade lo que quieras en un solo archivo
+233|Fotos y PDF juntos · hasta 20 páginas
+234|Añade archivos para empezar
+235|Leyendo tus archivos
+236|Preparando tus fotos
+237|Reuniendo páginas
+238|Crear PDF
+239|Añadir archivos → elegir ajustes → revisar resultado
+240|Guardar como fotos
+241|Peso · dimensiones · formato
+242|Páginas · peso
+243|Peso máximo por foto
+244|Lado largo de la foto
+245|Formato para guardar
+246|Guarda un JPG · original intacto
+247|Guarda en el formato elegido · original intacto
+248|Crea un JPG nuevo sin ubicación ni datos de cámara. Las zonas transparentes se vuelven blancas.
+249|Las fotos que ya son pequeñas pueden conservar su formato y datos de cámara. Al pasar a JPG, las zonas transparentes se vuelven blancas.
+250|Crea un JPG nuevo con las mismas proporciones y sin datos de cámara. Las zonas transparentes se vuelven blancas.
+251|El archivo nuevo no lleva datos de cámara. PNG y WebP conservan la transparencia.
+252|Guarda un JPG nuevo sin ubicación ni datos de cámara.
+253|Los fondos transparentes se vuelven blancos.
+254|Elige un tamaño
+255|Tamaño objetivo
+256|Mínimo
+257|Adjunto pequeño
+258|Formularios · solicitudes
+259|Para compartir
+260|Escribir otro tamaño
+261|10–40.000 KB · 1 KB = 1000 bytes
+262|100–40.000 KB · 1 MB = 1.000.000 bytes
+263|KB o menos
+264|O por calidad
+265|Alta
+266|Media
+267|Baja
+268|Lo dejamos
+269|por debajo del tamaño
+270|que elijas.
+271|Si hace falta, la foto también puede hacerse más pequeña.
+272|Vuelve a guardar con la calidad elegida,
+273|mismas dimensiones
+274|.
+275|El peso del archivo varía según la foto.
+276|Tamaños de foto predefinidos (cm)
+277|Tamaños de foto para trámites
+278|Medio cuerpo
+279|Pequeño
+280|3×4 cm · JPG de menos de 200 KB
+281|2,5×3,5 cm · JPG de menos de 200 KB
+282|3,5×4,5 cm · fondo blanco
+283|3×4 cm, JPG, menos de 200 KB, sin márgenes. 354×472 px equivale a 300 dpi. Esto solo ajusta el tamaño de la foto; revisa siempre las normas del lugar donde la envías.
+284|2,5×3,5 cm, JPG, menos de 200 KB, sin márgenes. 295×413 px equivale a 300 dpi. Esto solo ajusta el tamaño de la foto; revisa siempre las normas del lugar donde la envías.
+285|3,5×4,5 cm, fondo blanco, sin borde. 413×531 px equivale a 300 dpi. La posición de la cara se ajusta automáticamente, pero la parte superior de la cabeza es una estimación. Muchos lugares no aceptan fotos editadas en este tamaño, así que el cambio de fondo, la nitidez y el quitamanchas se desactivan. Revisa siempre las normas del lugar donde la envías.
+286|Poner todos los fondos en blanco
+287|Indicar ancho y alto
+288|Ancho (px)
+289|Alto (px)
+290|Recortar desde el centro para llenar
+291|Mantener toda la foto con márgenes blancos
+292|Si las proporciones no coinciden
+293|Sin recortar ni estirar; los márgenes blancos rellenan el hueco. Comprueba tú mismo el tamaño exigido.
+294|Si las proporciones no coinciden, recortamos desde el centro. Toca «Ajustar recorte» en cada foto para elegir posición y zoom.
+295|Lado largo
+296|800 px · pequeño
+297|1280 px · ligero
+298|1600 px · predeterminado
+299|2048 px · nítido
+300|Personalizado
+301|Lado largo (100–8000 px)
+302|Mantiene las proporciones.
+303|Las fotos pequeñas nunca se agrandan.
+304|Formato
+305|JPG · ideal para compartir
+306|PNG · conserva la transparencia
+307|WebP · ligero para la web
+308|Algunos formatos pueden hacer el archivo más grande.
+309|JPG convierte los fondos transparentes en blanco.
+310|Quitar ubicación y datos de cámara
+311|El texto y las caras de la foto se mantienen igual
+312|Resultado
+313|En espera
+314|Procesando…
+315|Procesando…
+316|Los originales se conservan
+317|Procesar de nuevo con los ajustes nuevos
+318|Resultado con los ajustes anteriores · procesa de nuevo para actualizar
+319|Los resultados anteriores se conservan. Procesa de nuevo para aplicar los ajustes nuevos.
+320|Ubicación y datos de cámara quitados
+321|Comparar
+322|Guardar
+323|Compartir
+324|Añadir
+325|Borrar
+326|Aceptar
+327|Atrás
+328|Siguiente
+329|Ajustar recorte
+330|Reajustar recorte
+331|Fondo blanco
+332|Editar estilo
+333|Editar texto
+334|Corregir documento
+335|Deshacer cambios
+336|Guardar foto
+337|Comparar fotos
+338|Cerrar comparación
+339|Mueve el control para comparar antes y después
+340|Guardar esta foto
+341|Original
+342|Resultado
+343|Foto procesada
+344|Fotos y resultados
+345|Archivos añadidos
+346|Último resultado
+347|Resultado con los ajustes anteriores
+348|Ahorrado hasta ahora
+349|Espacio total reducido en las fotos que guardaste.
+350|Elige los ajustes abajo y reduce al momento.
+351|Elige abajo un tamaño de PDF y créalo.
+352|Ajustar tamaño
+353|Conservar texto · unir
+354|Modo PDF
+355|Las páginas del PDF pasan a ser imágenes y pierden el texto buscable. Se guarda para ajustarse al tamaño total.
+356|Este es el
+357|tamaño de todo el PDF
+358|, no de cada foto
+359|Archivo completo
+360|Límite total del PDF (KB)
+361|Nombre del archivo
+362|p. ej. documentos_nombre
+363|documentos
+364|Forma de página
+365|Forma de página del PDF
+366|A4 · ajustar al documento
+367|Mantener proporciones de la foto
+368|A4 añade márgenes sin recortar.
+369|Si hiciera falta reducir demasiado, te pediremos subir el tamaño. Revisa el texto en la vista previa antes de guardar.
+370|Límite de tamaño del PDF
+371|Juntar páginas en un archivo
+372|Para ajustarse al tamaño, las páginas del PDF pasan a ser imágenes. Se pierde el texto buscable y seleccionable.
+373|Conserva las páginas de PDF existentes. No se añade búsqueda de texto a las fotos. No hay límite de tamaño, y puede que los formularios o firmas electrónicas no se conserven.
+374|Las páginas se guardan como imágenes sin ubicación ni datos de cámara. El texto visible y los datos personales permanecen.
+375|Las páginas PDF conservan su tamaño; las fotos usan la forma de página elegida. No se quitan los metadatos existentes.
+376|Este PDF está hecho de páginas de imagen. No se puede buscar ni seleccionar texto, así que amplía para revisar la letra pequeña.
+377|Se conserva el texto buscable de los PDF existentes. No se añade OCR a fotos ni escaneos. Revisa aparte los formularios y firmas electrónicas.
+378|Listo dentro de tu límite de tamaño
+379|Tamaño comprobado
+380|Páginas unidas en un archivo
+381|Páginas listas
+382|El PDF anterior sigue aquí
+383|Revisa el orden de las páginas y la letra pequeña antes de guardar.
+384|Cambiaron las páginas o los ajustes. Vuelve a crear el PDF para aplicarlos.
+385|Guardar PDF
+386|Compartir PDF
+387|Guardar PDF anterior
+388|Compartir PDF anterior
+389|Creando PDF…
+390|Preparando archivo…
+391|Subir página
+392|Bajar página
+393|Girar página 90°
+394|Corregir página del documento
+395|Eliminar página
+396|Editar foto
+397|Girar ↻
+398|Tipo de archivo
+399|Un PDF
+400|Tamaño total
+401|Límite de tamaño
+402|Sin definir
+403|Páginas
+404|Páginas PDF existentes conservadas
+405|Hecho con páginas de imagen
+406|Ubicación y datos de cámara
+407|Quitados
+408|No quitados
+409|Vuelve a crearlo para aplicar los ajustes nuevos
+410|Conserva las páginas PDF existentes
+411|Se ajusta al tamaño de todo el PDF
+412|¿Qué tan pequeño?
+413|Listo
+414|Reducir otra vez
+415|Reduciendo…
+416|Detenido.
+417|No se pudo reducir.
+418|Cerrar recorte
+419|Centro
+420|Recortar así
+421|Ajustar a la cara
+422|Zoom
+423|Arrastra para mover la foto; pellizca o usa el control para hacer zoom.
+424|Arrastra hacia los lados para mover. Haz zoom para moverla también arriba y abajo.
+425|Arrastra arriba o abajo para mover. Haz zoom para moverla también a los lados.
+426|Haz zoom para arrastrar la foto.
+427|Buscando caras…
+428|Ajustada a la cara
+429|No se encontró una cara, así que recortamos desde el centro.
+430|No se encontró una cara. Ajústala a mano.
+431|La barbilla queda cortada
+432|La parte superior de la cabeza queda cortada. Funciona mejor una foto tomada más lejos
+433|La cara es demasiado grande. Usa una foto tomada más lejos
+434|La cara es demasiado pequeña. Haz zoom
+435|La detección de caras no está disponible en este dispositivo.
+436|La detección de caras no está disponible.
+437|El cambio de fondo no está disponible en el tamaño 3,5×4,5 cm.
+438|Fondo cambiado a blanco. Revisa los bordes del pelo en Comparar.
+439|No se pudo cambiar el fondo.
+440|Cerrar texto
+441|Arrastra el texto para moverlo.
+442|Franja
+443|Sombra
+444|Caja
+445|Color del texto
+446|Blanco
+447|Negro
+448|Lima
+449|Amarillo
+450|Tamaño
+451|Tamaño del texto
+452|Solo aplicar
+453|Añadir texto y guardar
+454|Escribe algún texto.
+455|Texto añadido. Ya puedes reducirlo o guardarlo.
+456|Texto añadido y guardado.
+457|No se pudo añadir el texto. Inténtalo de nuevo.
+458|Cerrar estilo
+459|Filtros
+460|Intensidad
+461|Intensidad del filtro
+462|Proporción
+463|Proporción de Instagram
+464|Aplicar estilo y guardar
+465|Restablecer
+466|Guardar como mi filtro
+467|Eliminar este filtro
+468|Arrastra la foto para elegir qué se ve.
+469|Elige una proporción de Instagram para ajustar a 1080 px de ancho.
+470|Elige una proporción para ajustar a 1080 px de ancho.
+471|Añade márgenes para que se vea toda la foto.
+472|Cuadrado 1:1
+473|Vertical 4:5
+474|Historia 9:16
+475|Horizontal 1,91:1
+476|Llenar
+477|Márgenes blancos
+478|Márgenes negros
+479|Fondo desenfocado
+480|Brillo
+481|Contraste
+482|Saturación
+483|Temperatura
+484|Matiz
+485|Desvanecer
+486|Nitidez
+487|Viñeta
+488|Grano
+489|Estilo aplicado. Ya puedes añadir texto o reducirla.
+490|Foto con estilo guardada.
+491|No se pudo aplicar el estilo. Inténtalo de nuevo.
+492|Filtro eliminado.
+493|Puedes guardar hasta 30 filtros.
+494|Este dispositivo no puede guardar filtros.
+495|Enfocar
+496|Frío
+497|Suave
+498|Mate
+499|Fresco
+500|Sombra menta
+501|Blanco crema
+502|Rosa primavera
+503|Pastel
+504|Lavanda
+505|Melocotón
+506|Sol de mañana
+507|Día lluvioso
+508|Café
+509|Apetitoso
+510|Postre
+511|Día a día limpio
+512|Mascotas
+513|Atardecer
+514|Cielo azul
+515|Bosque
+516|Mar
+517|Nieve de invierno
+518|Película
+519|Película desvaída
+520|Años 90
+521|Instantánea
+522|Película cálida
+523|Turquesa y naranja
+524|Calle nocturna
+525|Cine cálido
+526|Cine frío
+527|Película antigua
+528|B/N
+529|B/N intenso
+530|B/N suave
+531|Sepia
+532|B/N azul
+533|Película B/N
+534|Recorte listo. Procesa de nuevo para aplicarlo.
+535|Corrección del documento lista. Procesa de nuevo para aplicarla.
+536|Se volvió a la página sin editar.
+537|Ya está hecho con estos ajustes. Puedes guardar ahora.
+538|Detenido. Las fotos terminadas se pueden guardar.
+539|Enviado al menú de compartir.
+540|Este navegador no puede compartir fotos directamente. Guárdala primero y luego envíala.
+541|No se pudo abrir el menú de compartir. Guarda la foto primero y luego envíala.
+542|No se pudo guardar todo a la vez. Guarda las fotos una por una.
+543|Guardado.
+544|No se pudo guardar. Inténtalo de nuevo.
+545|Paisaje de ejemplo añadido. Elige ajustes y compara el resultado.
+546|No se pudo cargar el ejemplo. Elige una foto.
+547|Importación detenida. Las páginas ya añadidas se conservan.
+548|Puedes añadir hasta 20 páginas en total.
+549|Se omitieron los archivos de más de 40 MB.
+550|Se omitieron los archivos vacíos.
+551|Los originales pueden sumar hasta 200 MB.
+552|Elige una foto o un PDF.
+553|Preparando archivos.
+554|Leyendo las páginas del PDF.
+555|Preparando fotos.
+556|Es difícil dejarlo tan pequeño. Sube un poco el tamaño objetivo.
+557|Con este ancho y alto el archivo supera el objetivo. Sube el tamaño o reduce las dimensiones.
+558|No se pudo procesar la foto. Prueba con otra.
+559|Escribe un objetivo entre 10 y 40.000 KB.
+560|Escribe números enteros entre 100 y 4000 px.
+561|Escribe un lado largo entre 100 y 8000 px.
+562|Escribe un tamaño de PDF entre 100 y 40.000 KB.
+563|PDF guardado.
+564|No se pudo guardar el PDF. Inténtalo de nuevo.
+565|PDF enviado al menú de compartir.
+566|No se pudo abrir el menú de compartir. Guarda el PDF primero y luego envíalo.
+567|Guarda el PDF primero y luego envíalo. Este navegador no puede compartir archivos directamente.
+568|Tu PDF está listo. Revisa las páginas y luego guarda.
+569|No se pudo crear el PDF. Revisa los archivos y el tamaño objetivo.
+570|No se pudo crear el PDF. Consulta las notas.
+571|Detenido. El PDF anterior se conserva.
+572|Ya existe un PDF con estos ajustes. Puedes guardarlo ahora.
+573|Preparando PDF
+574|Uniendo páginas
+575|Uniendo páginas y comprobando el tamaño
+576|Hay una versión nueva.
+577|Recargar
+578|No se compartió nada. Usa Añadir archivos.
+579|No se pudieron leer los archivos compartidos. Usa Añadir archivos.
+580|No se pudieron leer los archivos compartidos.
+581|Hasta 20 a la vez. Solo se añadieron los primeros 20.
+582|No se pudo reducir. Elige otro tamaño en los ajustes detallados.
+583|Compartir desde tu teléfono
+584|Guardando archivos
+585|Cerrar
+586|Este navegador no puede confirmar el guardado. Revisa tus descargas o usa una de las opciones de abajo.
+587|Descarga solicitada.
+588|Descarga solicitada de nuevo.
+589|Descargar de nuevo
+590|Abrir archivo
+591|Abrir archivo · pestaña nueva
+592|Compartir · guardar en Archivos
+593|Software de código abierto
+594|Información
+595|Se procesa solo en tu dispositivo
+596|Las fotos no se suben a ningún servidor
+597|Esta pantalla no envía archivos a ningún servidor.
+598|Ajustar esquinas de nuevo
+599|Edición cancelada.
+600|Corrigiendo…
+601|Aplicar
+602|Alinea las cuatro esquinas con los bordes del documento sin que se crucen.
+603|Arriba a la izquierda
+604|Arriba a la derecha
+605|Abajo a la derecha
+606|Abajo a la izquierda
+607|Enderezar documentos
+608|Recortar bordes · corregir perspectiva
+609|Política de privacidad
+610|Foto con guía de cara
+611|Te avisa cuando tu cara encaja en la guía
+612|Cerrar cámara
+613|Cambiar cámara
+614|Tomar foto
+615|Iniciando cámara…
+616|Busca buena luz y una pared lisa detrás. Mira a la cámara y evita reflejos en las gafas y sombras.
+617|No se puede usar la cámara. Permite el acceso a la cámara en Ajustes o usa la cámara normal.
+618|Encaja tu cara dentro de la línea punteada
+619|No se encontró una cara. Mira a la cámara dentro de la línea punteada
+620|Acércate un poco
+621|Aléjate un poco
+622|Muévete un poco a la derecha
+623|Muévete un poco a la izquierda
+624|Sube un poco la cámara
+625|Baja un poco la cámara
+626|Bien. Toma la foto ahora
+627|No se pudo tomar la foto. Inténtalo de nuevo.
+628|Foto añadida. Ajustándola a tu cara.
+629|Crear hoja de impresión (papel y separación)
+630|Cambiar el fondo de todas las fotos
+631|Color de fondo
+632|Cambiar fondo
+633|Cerrar fondo
+634|Gris claro
+635|Azul claro
+636|Celeste
+637|Mantiene a la persona y rellena el fondo con el color elegido. Úsalo en fotos de perfil o de CV donde el fondo es libre. No disponible en el tamaño 3,5×4,5 cm.
+638|Papel
+639|Separación
+640|2 mm
+641|4 mm
+642|4×6 in (10×15 cm)
+643|5×7 in (13×18 cm)
+644|A4 (impresora de casa)
+645|La línea verde es el centro; las líneas azules marcan la parte superior de la cabeza y la barbilla
+646|Parte superior de la cabeza
+647|Barbilla
+648|Aclara fotos borrosas · reduce el ruido
+649|Cerrar enfoque
+650|Antes
+651|Después
+652|Arrastra la línea central para comparar antes y después.
+653|Ligero
+654|Fuerte
+655|Reducir ruido fino
+656|Hace más nítidos los bordes suaves y reduce el ruido granulado, todo en tu teléfono. Las fotos muy desenfocadas pueden no mejorar mucho. No lo uses donde no se aceptan fotos editadas.
+657|Guardar enfocada
+658|El enfoque no está disponible en el tamaño 3,5×4,5 cm.
+659|Foto enfocada guardada.
+660|Enfocada. Revísala en Comparar.
+661|No se pudo enfocar. Inténtalo de nuevo.
+662|Usar sin anuncios
+663|Sin anuncios ahora
+664|Mira un anuncio y olvídate de ellos 24 horas
+665|Sin anuncios durante las próximas 24 horas.
+666|El anuncio todavía se está cargando. Inténtalo de nuevo en un momento.
+667|Mira el anuncio hasta el final para quitar los anuncios.
+668|No se pudo abrir el anuncio. Inténtalo más tarde.
+669|Privacidad de anuncios
+670|Liberar espacio
+671|Reduce fotos grandes · limpia fotos parecidas
+672|Reduce fotos grandes · limpia duplicadas y parecidas
+673|Reducir fotos grandes
+674|Parecidas
+675|Permitir acceso a fotos
+676|Para encontrar fotos grandes y parecidas, necesitamos revisar tu galería. Solo se usa aquí y las fotos nunca salen de tu teléfono.
+677|Para encontrar fotos grandes, duplicadas y parecidas, necesitamos revisar tu galería. Solo se usa aquí y las fotos nunca salen de tu teléfono.
+678|Grandes
+679|Duplicadas
+680|Buscar fotos duplicadas
+681|No se encontraron fotos duplicadas.
+682|Agrupando duplicadas…
+683|★ es la que conservamos (la más grande, guardada primero). Las demás son copias idénticas.
+684|Android siempre te pregunta antes de reemplazar o quitar algo.
+685|Los originales van a la papelera y se pueden recuperar durante 30 días.
+686|Permitir en Ajustes
+687|Cerrar liberar espacio
+688|Mantener calidad casi original
+689|Más pequeña (2560 px en el lado largo)
+690|Se conservan la fecha y la información de la foto. Las fotos que no se hacen más pequeñas se omiten.
+691|Desmarcar todo
+692|Seleccionar todo
+693|Tamaño de foto a buscar
+694|Cuánto reducir
+695|Seguir limpiando
+696|Cancelado. Los originales están intactos y se quitaron las copias pequeñas.
+697|Cancelado. No se quitó nada.
+698|★ es la más nítida, que conservamos. Toca fotos para elegir cuáles quitar.
+699|★ Conservar
+700|Buscar fotos parecidas
+701|No hay fotos grandes que reducir.
+702|No se encontraron fotos parecidas.
+703|Buscar de nuevo
+704|Revisando fotos…
+705|Android te preguntará si quieres mover los originales a la papelera.
+706|Ninguna foto se hizo más pequeña. No cambió nada.
+707|No se pudieron reducir las fotos.
+708|No se pudieron cargar las fotos.
+709|No se pudieron cargar las fotos. Inténtalo de nuevo.
+710|Disponible en la app de Android
+711|Liberar espacio ordena directamente la galería de tu teléfono, así que solo funciona en la app Photo Butler.
+712|Requiere Android 11 o posterior
+713|Mover originales a la papelera de forma segura llegó con Android 11, así que no se puede usar en este teléfono.
+714|Solo las fotos que elijas
+715|Sin permiso de fotos: solo se abren las fotos que eliges. Los archivos nunca salen de tu teléfono.
+716|Reducir y aplicar estilos no necesitan permiso de fotos. Solo pedimos acceso a la galería para Liberar espacio. Los archivos nunca salen de tu teléfono.
+717|Elegir fotos y reducir
+718|Tamaño objetivo rápido
+719|Justo el tamaño que necesitas
+720|Elige 100 KB, 200 KB, 500 KB… y la dejamos por debajo. Tu original queda igual.
+721|Sin permiso de acceso a fotos
+722|Solo abrimos las fotos que eliges y los archivos nunca salen de tu teléfono. Todo se hace en el dispositivo.
+723|Del peso del archivo a ediciones divertidas
+724|Tamaños de foto, filtros y texto, ocultar datos privados: todo en una app.
+725|Omitir
+726|Empezar
+727|Lo más usado
+728|Más herramientas
+729|Editar
+730|Volver al inicio
+731|Contorno · marca de agua
+732|Ocultar datos privados
+733|Números · nombres · caras
+734|Ocultar
+735|Ocultar más
+736|Contorno
+737|Marca de agua repetida
+738|Opacidad
+739|Alineación
+740|Rojo
+741|Rosa
+742|Azul marino
+743|Opacidad del texto
+744|Izquierda
+745|Derecha
+746|El texto se repite en diagonal sobre la foto. Baja la opacidad para que se vea más tenue.
+747|Solo para presentar
+748|COPIA
+749|No válido para otros usos
+750|Solo para verificar identidad
+751|Fecha de hoy
+752|Marco
+753|Borde negro
+754|Polaroid
+755|Redondeado
+756|Sello de fecha
+757|Aplicar a todas las fotos
+758|Dibuja un recuadro sobre lo que quieras ocultar. Un estilo nuevo se aplica al siguiente recuadro.
+759|Mosaico
+760|Para números personales o de cuenta, el negro es lo más seguro.
+761|El texto pequeño aún puede leerse a través del mosaico. Usa negro para números importantes.
+762|El desenfoque va bien para caras y fondos. El negro es más seguro para texto.
+763|Buscar y ocultar caras
+764|Buscando caras…
+765|Borrar todo
+766|Ocultar y guardar
+767|Cerrar ocultar
+768|Dibuja recuadros sobre lo que quieres ocultar
+769|Estilo de ocultación
+770|No se encontraron caras. Dibuja los recuadros tú mismo.
+771|No se pudo ocultar. Inténtalo de nuevo.
+772|Foto con datos ocultos guardada.
+773|Crear hoja de impresión (varias en 4×6 in)
+774|Hoja de impresión
+775|Cerrar hoja de impresión
+776|Imprime a 4×6 in (10×15 cm) en una tienda de fotos o quiosco, a tamaño original, sin ajustar a la página ni bordes. Las impresoras varían un poco, así que revisa la primera copia.
+777|Guardar hoja de impresión
+778|Vista previa de la hoja
+779|Creando…
+780|Hoja de impresión guardada.
+781|No se pudo crear la hoja de impresión.
+782|Primero elige una medida de foto.
+783|Primero elige una foto.
+784|La foto es más grande que el papel.
+785|Tomar fotos
+786|Cámara en la app · temporizador · cuadrícula
+787|Sin temporizador
+788|Temporizador
+789|Cuadrícula
+790|Guardar en la galería
+791|Guardar también en la galería
+792|Completa
+793|Toma varias fotos y toca Listo para añadirlas todas. Las fotos se quedan en tu teléfono.
+794|Puedes tomar hasta 20 a la vez. Toca Listo para añadirlas.
+795|No se pudo guardar en la galería.
+796|Listo
+797|Amor
+798|Sticker de amor
+799|Diseño
+800|Vertical 3:4
+801|Horizontal 4:3
+802|Añadir márgenes
+803|Fondo
+804|Crema
+805|Albaricoque
+806|Menta
+807|Color de la foto
+808|Una
+809|Arriba y abajo
+810|Lado a lado
+811|Grande arriba
+812|Grande a la izquierda
+813|3 filas
+814|3 columnas
+815|Grande izq. + 2
+816|Grande arriba + 2
+817|Cuadrícula 4
+818|Cuadrícula 6
+819|Círculo
+820|Poner una foto encima
+821|Foto para añadir
+822|Arrastra una foto colocada para moverla y cambia su tamaño y forma abajo.
+823|Foto de la celda
+824|Zoom de la foto de la celda
+825|Voltear
+826|Cambiar con la siguiente celda
+827|Celda vacía
+828|Separación de celdas
+829|Esquinas
+830|Redondear esquinas de celdas
+831|Forma de la foto
+832|Cuadrado
+833|Duplicar
+834|Traer al frente
+835|Quitar esta foto
+836|Quitar todas las fotos
+837|Álbum
+838|Poner esta foto en la celda
+839|Añadir esta foto
+840|Puedes añadir hasta 6 fotos.
+841|Puedes usar hasta 12 fotos.
+842|Buscando a una persona…
+843|No se encontró a ninguna persona en la foto. Elige otra forma.
+844|No se pudo abrir la foto.
+845|Primero toca la celda que quieres cambiar.
+846|Toca una celda vacía para añadir una foto.
+847|Hay celdas vacías. Toca una celda para añadir una foto.
+848|Toca una celda para elegirla y arrastra para decidir qué se ve.
+849|Elige un diseño para juntar varias fotos en una.
+850|Arrastra las fotos para moverlas. Toca una para cambiar su tamaño y forma.
+851|Foto de la celda $1
+852|Sticker puesto en $1 cara(s).
+853|Temporizador $1 s
+854|Listo $1
+855|$2 puesto en $1 cara(s).
+856|Puedes guardar hasta $1 stickers. Elimina los que ya no uses.
+857|$1 mm · $2 px
+858|Se encontraron $1 caras. Hazla tú solo
+859|Resultado esperado $1 × $2 px
+860|$1 páginas → un PDF
+861|Página $1
+862|$1 / menos de $2
+863|$1 seleccionadas
+864|Listo · $1
+865|Guardar las $1 en la galería
+866|Guardar las $1 en Fotos
+867|$1 foto(s) añadida(s). También guardadas en Fotos.
+868|Guardar las $1 (ZIP)
+869|$1 listas. Compara y luego guarda.
+870|Procesando $1 de $2
+871|$1 añadidas.
+872|$1 guardadas; $2 fallaron.
+873|el álbum «사진집사»
+874|$1 · ya por debajo del objetivo
+875|$1 % más pequeña · $2
+876|$1 % más grande · $2
+877|$1 · $2
+878| archivos · $1
+879|Cabeza de unos $1 cm (norma $2–$3 cm)$4
+880|$1 caras encontradas
+881|Ajustado a mano
+882|Salida $1 × $2 px · la línea verde es el centro
+883|★ Mi filtro $1
+884|Guardado como Mi filtro $1. Está primero en la lista.
+885|$1 · página $2
+886|Vista previa del PDF $1 / $2
+887|Reducir a menos de $1
+888|$1 páginas · $2
+889|ajustado por debajo de $1
+890|Se añadió el mismo texto a $1 fotos.
+891|Se aplicó el mismo estilo a $1 fotos.
+892|Aplicando… $1 / $2
+893|Más de $1
+894|$1 seleccionadas · $2
+895|Reduciendo $1 / $2 · se liberarán $3
+896|Liberado: $1
+897|$1 grupos · $2 fotos
+898|Se revisaron las últimas $1 fotos
+899|$1 · $2 fotos
+900|Mover $1 a la papelera · $2
+901|$1 movidas a la papelera. Puedes recuperarlas durante 30 días.
+902|Comparando $1 / $2…
+903|Solo buscamos fotos guardadas más de una vez entre tus últimas $1 fotos. Las que se diferencian aunque sea un poco no se agrupan.
+904|Agrupamos ráfagas y duplicadas entre tus últimas $1 fotos. Se conserva la más nítida y tú eliges el resto.
+905|Solo se permiten algunas fotos, así que buscamos solo entre ellas. Para limpiar todo, elige
+906|«Permitir todo» en Ajustes
+907|unido sin límite de tamaño
+908|HEIC convertido
+909|reducida para ahorrar memoria
+910|Página de PDF →
+911|procesando…
+912|en espera
+913|editada
+914|páginas → un PDF
+915|Crear un PDF con páginas
+916|sin límite de tamaño
+917|bytes o menos
+918|bytes
+919|Foto de página para el PDF
+920|Crear PDF de $1 páginas

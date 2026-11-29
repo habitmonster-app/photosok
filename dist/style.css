@@ -534,6 +534,10 @@ footer { border-top: 0; }
 .deco-adj-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .deco-adj-actions .small-button { flex: 1 1 auto; }
 .lang-toggle { font-size: 13px; font-weight: 800; letter-spacing: 0; }
+.lang-menu { position: fixed; z-index: 1000; min-width: 180px; max-height: min(70vh, 440px); overflow: auto; padding: 6px; border-radius: 16px; background: var(--panel); color: var(--text); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0,0,0,.18); display: grid; gap: 2px; }
+.lang-menu button { text-align: left; padding: 11px 14px; border-radius: 10px; font-size: 15px; font-weight: 600; background: none; color: inherit; border: 0; }
+.lang-menu button[aria-checked="true"] { background: var(--soft, rgba(127,127,127,.12)); font-weight: 800; }
+.lang-menu button[aria-checked="true"]::after { content: " ✓"; }
 .top-actions { gap: 8px; }
 .apply-all { width: 100%; margin-top: 12px; }
 /* v1.17 글씨 강화 */
@@ -930,3 +934,4 @@ body[data-screen="work"] .ad-free { display: none; }
 
 /* 결과 카드가 길어져도 사진은 왼쪽 위(파일 이름 옆)에 둔다 */
 .photo-card > .photo-thumb { align-self: start; }
+:root[dir="rtl"] .brand { direction: ltr; }

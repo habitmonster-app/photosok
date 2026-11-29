@@ -1,0 +1,921 @@
+0|Ảnh
+1|thiết bị của bạn
+2|Tệp › Trên iPhone › Photo Butler
+3|thư mục Tệp của tôi › Download › 사진집사
+4|Không có gì để lưu. Hãy xử lý lại tệp.
+5|Không lưu được. Hãy kiểm tra dung lượng trống rồi thử lại.
+6|Để lưu vào Ảnh, hãy cho phép "Chỉ thêm ảnh" trong Cài đặt › Photo Butler › Ảnh.
+7|Không lưu được vào Ảnh. Hãy thử lại.
+8|Không có gì để gửi.
+9|Lưu vào Ảnh
+10|Lưu cả vào Ảnh
+11|Không lưu được vào Ảnh.
+12|Điều khoản sử dụng
+13|Gửi
+14|Cài đặt khác
+15|Chỉnh 4 góc
+16|Cắt hình chữ nhật
+17|Kéo bốn chấm có số vào bốn góc của giấy tờ.
+18|Việc này không tự động. Bạn cũng có thể dùng phím mũi tên.
+19|Đặt lại góc
+20|Đang tải ảnh…
+21|Hủy
+22|Xem trước kết quả
+23|Xử lý tối đa 6 MP và 3.000 px cạnh dài. Hãy kiểm tra chữ và viền trong bản xem trước.
+24|Đóng trình chỉnh sửa
+25|Chế độ chỉnh sửa
+26|Ảnh cần chỉnh
+27|Android: xem trong "Tệp của tôi → Download" hoặc mục tải xuống của trình duyệt. Ảnh có thể chưa hiện ngay trong thư viện.
+28|iPhone · iPad: chọn "Lưu vào Tệp" trong menu chia sẻ. Nếu tải bằng Safari, hãy xem thư mục Tải về trong ứng dụng Tệp.
+29|Nếu trình duyệt trong ứng dụng chặn việc lưu, hãy mở trang này bằng Chrome hoặc Safari từ menu rồi chọn lại ảnh.
+30|Xem trước khi cắt
+31|Xem trước phong cách
+32|Xem trước chữ
+33|PDF đã xong
+34|PDF đã xong · giữ chữ
+35|한국어로 보기
+36|Chọn việc cần làm
+37|Bắt đầu từ kết quả bạn cần.
+38|Trang đã thêm
+39|Ảnh đã thêm
+40|Đạt cài đặt tệp
+41|Xem trước trang
+42|Đã kiểm tra dung lượng, định dạng và số trang.
+43|Hãy tự kiểm tra các yêu cầu khác và độ dễ đọc.
+44|Trang được đưa vào PDF từ trên xuống. Dùng mũi tên để đổi thứ tự.
+45|Lưu tất cả (ZIP)
+46|Nhiều ảnh được lưu thành một tệp ZIP. Giải nén để lấy ảnh.
+47|Dừng
+48|Lưu riêng, không đè ảnh gốc
+49|Tệp gốc của bạn không bị thay đổi
+50|Kiểm tra trước khi lưu
+51|Xem lại trang và ảnh rồi lưu
+52|Không tải tệp lên
+53|Mọi thứ chạy trên thiết bị này
+54|Giới hạn và lưu ý khi lưu
+55|Thêm ảnh và PDF cùng lúc rồi sắp xếp trang. "Giữ chữ · gộp" giữ chữ trong PDF nhưng không đảm bảo dung lượng. "Vừa dung lượng" biến trang PDF thành hình, nên chữ tìm kiếm được, ô biểu mẫu và chữ ký điện tử sẽ mất. Không hỗ trợ PDF có mật khẩu.
+56|Trong "Chỉnh giấy tờ", bạn di chuyển bốn góc để làm thẳng viền và độ nghiêng. Trang PDF đã chỉnh sẽ thành hình. Không hỗ trợ tự nhận viền và OCR.
+57|Tối đa 40 MB mỗi tệp, tổng 200 MB tệp gốc và 20 trang. Ảnh quá lớn có thể bị giảm còn 24 MP. Nếu không mở trực tiếp được HEIC, ứng dụng sẽ đổi sang PNG trên máy (tối đa 12 MP và 4.096 px cạnh dài); HEIC trên 32 MP có thể bị từ chối để bảo vệ thiết bị.
+58|Thông tin máy ảnh bị xóa khỏi ảnh và PDF đã chỉnh dung lượng. "Giữ chữ · gộp" không xóa thông tin trong PDF có sẵn hay chữ trong ảnh. Khi lưu, trình duyệt sẽ tải xuống; từ đó bạn cũng có thể dùng "Mở tệp" hoặc "Chia sẻ".
+59|Kiểm tra trang PDF
+60|PDF tạo từ ảnh không tìm kiếm chữ được.
+61|Chọn kết quả
+62|Chọn việc với ảnh
+63|Giảm theo chất lượng
+64|Đóng xem trước PDF
+65|Photo Butler
+66|Photo Butler · Dọn tệp gọn gàng trước khi gửi
+67|Ảnh đúng dung lượng cần, giấy tờ gộp một tệp. Giảm, sắp xếp và kiểm tra ảnh, PDF trong Photo Butler trước khi lưu.
+68|Bước cuối cùng trước khi gửi.
+69|Trang chủ Photo Butler
+70|Chuyển sang chế độ tối
+71|Chuyển sang chế độ sáng
+72|Giảm dung lượng ảnh & PDF
+73|Thả vào là
+74|nhẹ ngay
+75|Chọn dung lượng, chúng tôi giữ dưới mức đó. Ảnh gốc vẫn nguyên vẹn.
+76|Giảm dung lượng
+77|Vừa dung lượng mục tiêu
+78|Đổi kích thước
+79|Cạnh dài · đúng pixel
+80|Đổi định dạng
+81|JPG · PNG · WebP
+82|Gộp thành PDF
+83|Tối đa 20 trang
+84|Phong cách
+85|43 bộ lọc · chỉnh tay
+86|Bộ lọc · nhãn dán · chữ neon
+87|Sửa vết & chỉnh từng vùng
+88|Xóa vết · làm sáng vùng đã tô
+89|Đóng sửa vết
+90|Ảnh cần sửa
+91|Xóa vết
+92|Chỉnh từng vùng
+93|Cỡ cọ
+94|Tô
+95|Tẩy
+96|Cọ
+97|Độ sáng vùng tô
+98|Độ bão hòa vùng tô
+99|Nhiệt độ màu vùng tô
+100|Hiện vùng đã tô
+101|Hoàn tác
+102|Giữ để xem ảnh gốc
+103|Sửa & lưu
+104|Chỉ chỉnh trên điện thoại của bạn. Đừng dùng ở nơi không nhận ảnh đã chỉnh.
+105|Chà lên vết và dấu nhỏ để lấp bằng màu xung quanh. Nét ngắn, nhỏ trông tự nhiên nhất.
+106|Tô một vùng rồi dùng thanh trượt để chỉ đổi vùng đó.
+107|Không thể xóa vết ở cỡ 3,5×4,5 cm.
+108|Hãy chà hoặc tô vùng cần sửa trước.
+109|Đã lưu ảnh đã sửa.
+110|Đã áp dụng chỉnh sửa.
+111|Không áp dụng được. Hãy thử lại.
+112|Tạo nhãn dán
+113|Cắt người hoặc khuôn mặt làm nhãn dán
+114|Đóng tạo nhãn dán
+115|Ảnh gốc
+116|Xem trước nhãn dán
+117|Đang tìm người…
+118|Kiểu cắt
+119|Cắt người
+120|Hình bầu dục mặt
+121|Cỡ hình bầu dục
+122|Viền trắng
+123|Mỏng
+124|Dày
+125|Không
+126|Tông màu
+127|Sáng
+128|Nguyên bản
+129|Ấm
+130|Mùa thu
+131|Chỉ cắt trên điện thoại của bạn. Hiệu quả nhất khi người nổi rõ khỏi nền.
+132|Lưu PNG
+133|Thêm vào nhãn dán của tôi
+134|Kéo hình bầu dục nét đứt bên trái lên khuôn mặt rồi chỉnh cỡ.
+135|Đã xóa nền. Bên phải là nhãn dán của bạn.
+136|Không tìm thấy khuôn mặt. Kéo hình bầu dục cho khớp.
+137|Không tìm thấy người. Hãy thử ảnh khác.
+138|Chưa cắt được gì. Hãy chỉnh lại.
+139|Không tạo được nhãn dán. Hãy thử lại.
+140|Thiết bị này không lưu được nhãn dán. Hãy lưu dạng PNG.
+141|Đã thêm vào Nhãn dán của tôi. Xem ở Phong cách → Nhãn dán → Nhãn dán của tôi.
+142|Đã lưu nhãn dán trong suốt.
+143|Bộ nhãn dán
+144|Nhãn dán của tôi
+145|Trái tim
+146|Khuôn mặt
+147|Tiệc
+148|Dễ thương
+149|Du lịch
+150|Đồ ăn
+151|Nhãn
+152|Màu tự động
+153|Chữ
+154|Công cụ phong cách
+155|Điều chỉnh
+156|Kiểu chữ
+157|Động vật
+158|Thời tiết
+159|Emoji
+160|Nhãn chữ
+161|+ Tạo
+162|Dán nhãn đã chọn lên khuôn mặt
+163|Không tìm thấy khuôn mặt.
+164|Băng dính
+165|Con dấu
+166|Chỉnh
+167|Hiệu ứng
+168|Nhãn dán
+169|HDR
+170|Phát sáng nhẹ
+171|Kịch tính
+172|Grunge
+173|Noir
+174|Retrolux
+175|Độ rõ
+176|Phát sáng
+177|Đường cong
+178|Kéo điểm lên hoặc xuống để đổi độ sáng
+179|Cân bằng trắng tự động
+180|Đường cong S
+181|Đặt lại đường cong
+182|Đã tự cân bằng màu. Tinh chỉnh bằng Nhiệt độ màu và Sắc độ.
+183|Không tìm thấy vùng để cân bằng.
+184|Làm mờ nền chân dung
+185|Làm mờ
+186|Làm mờ nền
+187|Tắt
+188|Tìm người và chỉ làm mờ nền. Ảnh không có người sẽ không đổi.
+189|Phơi sáng kép
+190|Chọn ảnh để chồng
+191|Chọn ảnh khác
+192|Bỏ ảnh chồng
+193|Kiểu hòa trộn
+194|Làm sáng
+195|Làm tối
+196|Phủ
+197|Bên trong người
+198|Độ hòa trộn
+199|Không mở được ảnh để chồng.
+200|Không tìm thấy người nên không làm mờ nền được.
+201|Nhãn dán & chữ
+202|Chữ cần thêm
+203|Thêm chữ
+204|Hiệu ứng chữ
+205|Cơ bản
+206|Neon
+207|Bút dạ quang
+208|Bong bóng thoại
+209|Xoay
+210|Cỡ nhãn dán
+211|Xoay nhãn dán
+212|Xóa nhãn dán này
+213|Xóa hết nhãn dán
+214|Bạn có thể thêm tối đa 20 nhãn dán.
+215|Hãy nhập chữ trước.
+216|Kéo nhãn dán để di chuyển. Chạm vào một nhãn để đổi cỡ hoặc góc xoay.
+217|Chạm vào emoji hoặc nhập chữ để thêm.
+218|Không đọc lại được ảnh. Hãy xóa rồi thêm lại.
+219|Không đọc được ảnh. Hãy chắc ảnh đã tải về điện thoại rồi chọn lại.
+220|Không hoàn tất được. Hãy thử lại.
+221|Dải · bóng · khung
+222|Cỡ ảnh có sẵn
+223|3×4 · 3,5×4,5 cm · in ảnh
+224|Thêm ảnh hoặc PDF
+225|Bạn cũng có thể kéo tệp vào đây.
+226|Thêm tệp
+227|Chụp ảnh
+228|Chọn từ Tệp (gồm PDF)
+229|JPG · PNG · WebP · HEIC · trang PDF thành ảnh
+230|JPG · PNG · WebP · tối đa 20 ảnh mỗi lần
+231|Thử với giấy tờ mẫu
+232|Thêm những gì bạn muốn gộp vào một tệp
+233|Ảnh và PDF cùng lúc · tối đa 20 trang
+234|Thêm tệp để bắt đầu
+235|Đang đọc tệp
+236|Đang chuẩn bị ảnh
+237|Đang gom trang
+238|Tạo PDF
+239|Thêm tệp → chọn cài đặt → kiểm tra kết quả
+240|Lưu thành ảnh
+241|Dung lượng · kích thước · định dạng
+242|Trang · dung lượng
+243|Giới hạn dung lượng mỗi ảnh
+244|Cạnh dài của ảnh
+245|Định dạng lưu
+246|Lưu JPG · giữ ảnh gốc
+247|Lưu theo định dạng đã chọn · giữ ảnh gốc
+248|Tạo JPG mới không có vị trí và thông tin máy ảnh. Vùng trong suốt sẽ thành màu trắng.
+249|Ảnh đã đủ nhỏ có thể giữ nguyên định dạng và thông tin máy ảnh. Khi đổi sang JPG, vùng trong suốt sẽ thành màu trắng.
+250|Tạo JPG mới cùng tỉ lệ, không có thông tin máy ảnh. Vùng trong suốt sẽ thành màu trắng.
+251|Tệp mới không có thông tin máy ảnh. PNG và WebP giữ độ trong suốt.
+252|Lưu JPG mới không có vị trí và thông tin máy ảnh.
+253|Nền trong suốt sẽ thành màu trắng.
+254|Chọn dung lượng
+255|Dung lượng mục tiêu
+256|Siêu nhỏ
+257|Tệp đính kèm nhỏ
+258|Hồ sơ · đơn đăng ký
+259|Để chia sẻ
+260|Nhập dung lượng khác
+261|10–40.000 KB · 1 KB = 1.000 byte
+262|100–40.000 KB · 1 MB = 1.000.000 byte
+263|KB trở xuống
+264|Hoặc theo chất lượng
+265|Cao
+266|Vừa
+267|Thấp
+268|Chúng tôi giữ
+269|dưới dung lượng
+270|bạn chọn.
+271|Nếu cần, kích thước ảnh cũng có thể nhỏ lại.
+272|Lưu lại theo chất lượng đã chọn,
+273|giữ nguyên kích thước
+274|.
+275|Dung lượng tệp khác nhau tùy ảnh.
+276|Cỡ ảnh có sẵn (cm)
+277|Cỡ ảnh để nộp hồ sơ
+278|Nửa người
+279|Nhỏ
+280|3×4 cm · JPG dưới 200 KB
+281|2,5×3,5 cm · JPG dưới 200 KB
+282|3,5×4,5 cm · nền trắng
+283|3×4 cm, JPG, dưới 200 KB, không lề. 354×472 px tương đương 300 dpi. Việc này chỉ chỉnh cỡ ảnh; hãy luôn kiểm tra quy định của nơi bạn nộp.
+284|2,5×3,5 cm, JPG, dưới 200 KB, không lề. 295×413 px tương đương 300 dpi. Việc này chỉ chỉnh cỡ ảnh; hãy luôn kiểm tra quy định của nơi bạn nộp.
+285|3,5×4,5 cm, nền trắng, không viền. 413×531 px tương đương 300 dpi. Vị trí khuôn mặt được căn tự động nhưng đỉnh đầu chỉ là ước tính. Nhiều nơi không nhận ảnh đã chỉnh ở cỡ này, nên đổi nền, làm nét và xóa vết bị tắt. Hãy luôn kiểm tra quy định của nơi bạn nộp.
+286|Đổi tất cả nền thành trắng
+287|Đặt chiều rộng và chiều cao
+288|Chiều rộng (px)
+289|Chiều cao (px)
+290|Cắt từ giữa cho đầy khung
+291|Giữ cả ảnh, thêm lề trắng
+292|Khi tỉ lệ khác nhau
+293|Không cắt, không kéo giãn; lề trắng lấp khoảng trống. Hãy tự kiểm tra cỡ yêu cầu.
+294|Nếu tỉ lệ khác, chúng tôi cắt từ giữa. Chạm "Chỉnh khung cắt" ở từng ảnh để đặt vị trí và độ phóng.
+295|Cạnh dài
+296|800px · nhỏ
+297|1.280px · nhẹ
+298|1.600px · mặc định
+299|2.048px · nét
+300|Tùy chỉnh
+301|Cạnh dài (100–8.000 px)
+302|Giữ nguyên tỉ lệ.
+303|Ảnh nhỏ không bao giờ bị phóng to.
+304|Định dạng
+305|JPG · tốt nhất để chia sẻ
+306|PNG · giữ độ trong suốt
+307|WebP · nhẹ cho web
+308|Một số định dạng có thể làm tệp lớn hơn.
+309|JPG biến nền trong suốt thành trắng.
+310|Xóa vị trí & thông tin máy ảnh
+311|Chữ và khuôn mặt trong ảnh vẫn giữ nguyên
+312|Kết quả
+313|Đang chờ
+314|Đang xử lý…
+315|Đang xử lý…
+316|Ảnh gốc được giữ lại
+317|Xử lý lại với cài đặt mới
+318|Kết quả theo cài đặt cũ · xử lý lại để cập nhật
+319|Kết quả cũ vẫn còn. Xử lý lại để áp dụng cài đặt mới.
+320|Đã xóa vị trí & thông tin máy ảnh
+321|So sánh
+322|Lưu
+323|Chia sẻ
+324|Thêm
+325|Xóa
+326|OK
+327|Quay lại
+328|Tiếp
+329|Chỉnh khung cắt
+330|Chỉnh lại khung cắt
+331|Nền trắng
+332|Sửa phong cách
+333|Sửa chữ
+334|Chỉnh giấy tờ
+335|Hoàn tác chỉnh sửa
+336|Lưu ảnh
+337|So sánh ảnh
+338|Đóng so sánh
+339|Kéo thanh trượt để so sánh trước và sau
+340|Lưu ảnh này
+341|Ảnh gốc
+342|Kết quả
+343|Ảnh đã xử lý
+344|Ảnh và kết quả
+345|Tệp đã thêm
+346|Kết quả mới nhất
+347|Kết quả theo cài đặt cũ
+348|Đã tiết kiệm
+349|Tổng dung lượng giảm được từ các ảnh bạn đã lưu.
+350|Chọn cài đặt bên dưới và giảm ngay.
+351|Chọn dung lượng PDF bên dưới rồi tạo.
+352|Vừa dung lượng
+353|Giữ chữ · gộp
+354|Chế độ PDF
+355|Trang PDF thành hình và mất chữ tìm kiếm được. Lưu cho vừa tổng dung lượng.
+356|Đây là
+357|dung lượng của cả PDF
+358|, không phải mỗi ảnh
+359|Cả tệp
+360|Giới hạn tổng PDF (KB)
+361|Tên tệp
+362|vd: hoso_ten
+363|hoso
+364|Hình dạng trang
+365|Hình dạng trang PDF
+366|A4 · vừa giấy tờ
+367|Giữ tỉ lệ ảnh
+368|A4 thêm lề mà không cắt.
+369|Nếu phải giảm quá nhiều, chúng tôi sẽ nhờ bạn tăng dung lượng. Hãy kiểm tra chữ trong bản xem trước trước khi lưu.
+370|Giới hạn dung lượng PDF
+371|Gộp trang thành một tệp
+372|Để vừa dung lượng, trang PDF sẽ thành hình. Chữ tìm kiếm và chọn được sẽ mất.
+373|Giữ các trang PDF có sẵn. Ảnh không được thêm tìm kiếm chữ. Không giới hạn dung lượng, biểu mẫu hoặc chữ ký điện tử có thể không được giữ.
+374|Trang được lưu thành hình không có vị trí và thông tin máy ảnh. Chữ nhìn thấy và thông tin cá nhân vẫn còn.
+375|Trang PDF giữ nguyên cỡ; ảnh theo hình dạng trang đã chọn. Siêu dữ liệu có sẵn không bị xóa.
+376|PDF này gồm các trang hình. Không tìm hoặc chọn chữ được, nên hãy phóng to để kiểm tra chữ nhỏ.
+377|Chữ tìm kiếm được trong PDF có sẵn được giữ. Ảnh hoặc bản quét không được thêm OCR. Hãy kiểm tra biểu mẫu và chữ ký điện tử riêng.
+378|Đã xong trong giới hạn dung lượng
+379|Đã kiểm tra dung lượng
+380|Đã gộp trang thành một tệp
+381|Trang đã sẵn sàng
+382|PDF trước vẫn còn đây
+383|Hãy kiểm tra thứ tự trang và chữ nhỏ trước khi lưu.
+384|Trang hoặc cài đặt đã đổi. Hãy tạo lại PDF để áp dụng.
+385|Lưu PDF
+386|Chia sẻ PDF
+387|Lưu PDF trước
+388|Chia sẻ PDF trước
+389|Đang tạo PDF…
+390|Đang chuẩn bị tệp…
+391|Đưa trang lên
+392|Đưa trang xuống
+393|Xoay trang 90°
+394|Chỉnh trang giấy tờ
+395|Xóa trang
+396|Sửa ảnh
+397|Xoay ↻
+398|Loại tệp
+399|Một PDF
+400|Tổng dung lượng
+401|Giới hạn dung lượng
+402|Chưa đặt
+403|Số trang
+404|Giữ các trang PDF có sẵn
+405|Tạo từ trang hình
+406|Vị trí & thông tin máy ảnh
+407|Đã xóa
+408|Chưa xóa
+409|Tạo lại để áp dụng cài đặt mới
+410|Giữ các trang PDF có sẵn
+411|Vừa dung lượng cả PDF
+412|Nhỏ đến mức nào?
+413|Xong hết
+414|Giảm lại
+415|Đang giảm…
+416|Đã dừng.
+417|Không giảm được.
+418|Đóng cắt ảnh
+419|Giữa
+420|Cắt như thế này
+421|Căn theo khuôn mặt
+422|Thu phóng
+423|Kéo để di chuyển ảnh; chụm ngón tay hoặc dùng thanh trượt để phóng.
+424|Kéo sang hai bên để di chuyển. Phóng to để di chuyển cả lên xuống.
+425|Kéo lên hoặc xuống để di chuyển. Phóng to để di chuyển cả sang hai bên.
+426|Phóng to để kéo ảnh.
+427|Đang tìm khuôn mặt…
+428|Đã căn theo khuôn mặt
+429|Không tìm thấy khuôn mặt nên đã cắt từ giữa.
+430|Không tìm thấy khuôn mặt. Hãy chỉnh tay.
+431|Cằm bị cắt mất
+432|Đỉnh đầu bị cắt mất. Ảnh chụp xa hơn một chút sẽ tốt hơn
+433|Khuôn mặt quá to. Hãy dùng ảnh chụp xa hơn
+434|Khuôn mặt quá nhỏ. Hãy phóng to
+435|Thiết bị này không hỗ trợ nhận diện khuôn mặt.
+436|Không dùng được nhận diện khuôn mặt.
+437|Không đổi nền được ở cỡ 3,5×4,5 cm.
+438|Đã đổi nền thành trắng. Kiểm tra viền tóc trong So sánh.
+439|Không đổi được nền.
+440|Đóng chữ
+441|Kéo chữ để di chuyển.
+442|Dải
+443|Bóng
+444|Khung
+445|Màu chữ
+446|Trắng
+447|Đen
+448|Xanh chanh
+449|Vàng
+450|Cỡ
+451|Cỡ chữ
+452|Chỉ áp dụng
+453|Thêm chữ & lưu
+454|Hãy nhập chữ.
+455|Đã thêm chữ. Giờ bạn có thể giảm dung lượng hoặc lưu.
+456|Đã thêm chữ và lưu.
+457|Không thêm được chữ. Hãy thử lại.
+458|Đóng phong cách
+459|Bộ lọc
+460|Độ mạnh
+461|Độ mạnh bộ lọc
+462|Tỉ lệ
+463|Tỉ lệ Instagram
+464|Áp phong cách & lưu
+465|Đặt lại
+466|Lưu làm bộ lọc của tôi
+467|Xóa bộ lọc này
+468|Kéo ảnh để chọn phần hiển thị.
+469|Chọn tỉ lệ Instagram với chiều rộng 1080 px.
+470|Chọn tỉ lệ với chiều rộng 1080 px.
+471|Thêm lề để thấy toàn bộ ảnh.
+472|Vuông 1:1
+473|Dọc 4:5
+474|Story 9:16
+475|Ngang 1,91:1
+476|Lấp đầy
+477|Lề trắng
+478|Lề đen
+479|Nền mờ
+480|Độ sáng
+481|Tương phản
+482|Độ bão hòa
+483|Nhiệt độ màu
+484|Sắc độ
+485|Phai màu
+486|Độ nét
+487|Viền tối
+488|Hạt
+489|Đã áp phong cách. Giờ bạn có thể thêm chữ hoặc giảm dung lượng.
+490|Đã lưu ảnh có phong cách.
+491|Không áp phong cách được. Hãy thử lại.
+492|Đã xóa bộ lọc.
+493|Bạn có thể lưu tối đa 30 bộ lọc.
+494|Thiết bị này không lưu được bộ lọc.
+495|Làm nét
+496|Lạnh
+497|Dịu
+498|Mờ lì
+499|Tươi
+500|Bóng bạc hà
+501|Trắng kem
+502|Hồng mùa xuân
+503|Pastel
+504|Oải hương
+505|Đào
+506|Nắng sớm
+507|Ngày mưa
+508|Cà phê
+509|Ngon miệng
+510|Tráng miệng
+511|Thường ngày trong trẻo
+512|Thú cưng
+513|Hoàng hôn
+514|Trời xanh
+515|Rừng
+516|Biển
+517|Tuyết mùa đông
+518|Phim
+519|Phim phai
+520|Thập niên 90
+521|Ảnh lấy liền
+522|Phim ấm
+523|Xanh mòng két & cam
+524|Phố đêm
+525|Điện ảnh ấm
+526|Điện ảnh lạnh
+527|Phim cũ
+528|Trắng đen
+529|Trắng đen đậm
+530|Trắng đen dịu
+531|Nâu đỏ
+532|Trắng đen xanh
+533|Phim trắng đen
+534|Đã đặt khung cắt. Xử lý lại để áp dụng.
+535|Đã đặt chỉnh giấy tờ. Xử lý lại để áp dụng.
+536|Đã quay về trang chưa chỉnh.
+537|Đã xong với cài đặt này. Bạn có thể lưu ngay.
+538|Đã dừng. Ảnh đã xong vẫn lưu được.
+539|Đã gửi tới menu chia sẻ.
+540|Trình duyệt này không chia sẻ ảnh trực tiếp được. Hãy lưu trước rồi gửi.
+541|Không mở được menu chia sẻ. Hãy lưu ảnh trước rồi gửi.
+542|Không lưu tất cả cùng lúc được. Hãy lưu từng ảnh.
+543|Đã lưu.
+544|Không lưu được. Hãy thử lại.
+545|Đã thêm ảnh phong cảnh mẫu. Chọn cài đặt và so sánh kết quả.
+546|Không tải được ảnh mẫu. Hãy chọn ảnh.
+547|Đã dừng nhập. Các trang đã thêm vẫn được giữ.
+548|Bạn có thể thêm tổng cộng tối đa 20 trang.
+549|Đã bỏ qua tệp trên 40 MB.
+550|Đã bỏ qua tệp trống.
+551|Tổng tệp gốc tối đa 200 MB.
+552|Hãy chọn ảnh hoặc PDF.
+553|Đang chuẩn bị tệp.
+554|Đang đọc trang PDF.
+555|Đang chuẩn bị ảnh.
+556|Khó giảm nhỏ đến vậy. Hãy tăng dung lượng mục tiêu một chút.
+557|Với chiều rộng và chiều cao này, tệp vượt mục tiêu. Hãy tăng dung lượng hoặc giảm kích thước.
+558|Không xử lý được ảnh. Hãy thử ảnh khác.
+559|Nhập mục tiêu từ 10 đến 40.000 KB.
+560|Nhập số nguyên từ 100 đến 4.000 px.
+561|Nhập cạnh dài từ 100 đến 8.000 px.
+562|Nhập dung lượng PDF từ 100 đến 40.000 KB.
+563|Đã lưu PDF.
+564|Không lưu được PDF. Hãy thử lại.
+565|Đã gửi PDF tới menu chia sẻ.
+566|Không mở được menu chia sẻ. Hãy lưu PDF trước rồi gửi.
+567|Hãy lưu PDF trước rồi gửi. Trình duyệt này không chia sẻ tệp trực tiếp được.
+568|PDF đã sẵn sàng. Kiểm tra các trang rồi lưu.
+569|Không tạo được PDF. Hãy kiểm tra tệp và dung lượng mục tiêu.
+570|Không tạo được PDF. Hãy xem phần lưu ý.
+571|Đã dừng. PDF trước vẫn được giữ.
+572|Đã có PDF với cài đặt này. Bạn có thể lưu ngay.
+573|Đang chuẩn bị PDF
+574|Đang gộp trang
+575|Đang gộp trang và kiểm tra dung lượng
+576|Đã có phiên bản mới.
+577|Tải lại
+578|Không có gì được chia sẻ. Hãy dùng Thêm tệp.
+579|Không đọc được tệp được chia sẻ. Hãy dùng Thêm tệp.
+580|Không đọc được tệp được chia sẻ.
+581|Tối đa 20 mỗi lần. Chỉ 20 tệp đầu được thêm.
+582|Không giảm được. Hãy chọn dung lượng khác trong cài đặt chi tiết.
+583|Chia sẻ từ điện thoại
+584|Đang lưu tệp
+585|Đóng
+586|Trình duyệt này không xác nhận được việc lưu. Hãy xem mục tải xuống hoặc dùng một cách bên dưới.
+587|Đã yêu cầu tải xuống.
+588|Đã yêu cầu tải xuống lại.
+589|Tải xuống lại
+590|Mở tệp
+591|Mở tệp · thẻ mới
+592|Chia sẻ · lưu vào Tệp
+593|Phần mềm nguồn mở
+594|Giới thiệu
+595|Chỉ xử lý trên thiết bị của bạn
+596|Ảnh không được tải lên máy chủ
+597|Màn hình này không gửi tệp lên máy chủ.
+598|Chỉnh lại góc
+599|Đã hủy chỉnh sửa.
+600|Đang chỉnh…
+601|Áp dụng
+602|Căn bốn góc khớp với viền giấy tờ, không để chồng lên nhau.
+603|Trên trái
+604|Trên phải
+605|Dưới phải
+606|Dưới trái
+607|Làm thẳng giấy tờ
+608|Cắt viền · chỉnh phối cảnh
+609|Chính sách quyền riêng tư
+610|Chụp với khung khuôn mặt
+611|Báo khi khuôn mặt vừa khung
+612|Đóng máy ảnh
+613|Đổi máy ảnh
+614|Chụp
+615|Đang mở máy ảnh…
+616|Chọn nơi đủ sáng và tường trơn phía sau. Nhìn thẳng máy ảnh, tránh kính lóa và bóng đổ.
+617|Không dùng được máy ảnh. Hãy cho phép truy cập máy ảnh trong Cài đặt hoặc dùng máy ảnh thường.
+618|Đặt khuôn mặt vào trong đường nét đứt
+619|Không tìm thấy khuôn mặt. Nhìn vào máy ảnh trong đường nét đứt
+620|Lại gần thêm chút
+621|Lùi ra chút
+622|Sang phải chút
+623|Sang trái chút
+624|Nâng máy ảnh lên chút
+625|Hạ máy ảnh xuống chút
+626|Tốt rồi. Chụp ngay đi
+627|Không chụp được. Hãy thử lại.
+628|Đã thêm ảnh. Đang căn theo khuôn mặt.
+629|Tạo tờ in (giấy và khoảng cách)
+630|Đổi nền cho tất cả ảnh
+631|Màu nền
+632|Đổi nền
+633|Đóng đổi nền
+634|Xám nhạt
+635|Xanh nhạt
+636|Xanh da trời
+637|Giữ người và tô nền bằng màu đã chọn. Dùng cho ảnh hồ sơ hoặc CV không quy định nền. Không dùng được ở cỡ 3,5×4,5 cm.
+638|Giấy
+639|Khoảng cách
+640|2 mm
+641|4 mm
+642|10×15 cm (4×6 in)
+643|13×18 cm (5×7 in)
+644|A4 (máy in ở nhà)
+645|Đường xanh lá là tâm; nét đứt xanh dương đánh dấu đỉnh đầu và cằm
+646|Đỉnh đầu
+647|Cằm
+648|Làm rõ ảnh mờ · giảm nhiễu
+649|Đóng làm nét
+650|Trước
+651|Sau
+652|Kéo đường ở giữa để so sánh trước và sau.
+653|Nhẹ
+654|Mạnh
+655|Giảm nhiễu mịn
+656|Làm viền mềm sắc nét hơn và giảm nhiễu hạt, tất cả trên điện thoại. Ảnh mất nét nặng có thể không cải thiện nhiều. Đừng dùng ở nơi không nhận ảnh đã chỉnh.
+657|Lưu ảnh đã làm nét
+658|Không làm nét được ở cỡ 3,5×4,5 cm.
+659|Đã lưu ảnh đã làm nét.
+660|Đã làm nét. Kiểm tra trong So sánh.
+661|Không làm nét được. Hãy thử lại.
+662|Dùng không quảng cáo
+663|Đang không quảng cáo
+664|Xem một quảng cáo, 24 giờ không quảng cáo
+665|Không có quảng cáo trong 24 giờ tới.
+666|Quảng cáo vẫn đang tải. Hãy thử lại sau giây lát.
+667|Xem hết quảng cáo để tắt quảng cáo.
+668|Không mở được quảng cáo. Hãy thử lại sau.
+669|Quyền riêng tư quảng cáo
+670|Giải phóng dung lượng
+671|Giảm ảnh lớn · dọn ảnh giống nhau
+672|Giảm ảnh lớn · dọn ảnh trùng & giống nhau
+673|Giảm ảnh lớn
+674|Giống nhau
+675|Cho phép truy cập ảnh
+676|Để tìm ảnh lớn và ảnh giống nhau, chúng tôi cần xem thư viện của bạn. Chỉ dùng ở đây, ảnh không bao giờ rời khỏi điện thoại.
+677|Để tìm ảnh lớn, ảnh trùng và ảnh giống nhau, chúng tôi cần xem thư viện của bạn. Chỉ dùng ở đây, ảnh không bao giờ rời khỏi điện thoại.
+678|Ảnh lớn
+679|Ảnh trùng
+680|Tìm ảnh trùng
+681|Không tìm thấy ảnh trùng.
+682|Đang nhóm ảnh trùng…
+683|★ là ảnh được giữ (lớn nhất, lưu sớm nhất). Các ảnh còn lại là bản sao y hệt.
+684|Android luôn hỏi bạn trước khi thay thế hay xóa gì.
+685|Ảnh gốc vào thùng rác và có thể khôi phục trong 30 ngày.
+686|Cho phép trong Cài đặt
+687|Đóng giải phóng dung lượng
+688|Giữ chất lượng gần như gốc
+689|Nhỏ hơn (cạnh dài 2.560 px)
+690|Ngày chụp và thông tin ảnh được giữ. Ảnh không nhỏ đi sẽ được bỏ qua.
+691|Bỏ chọn tất cả
+692|Chọn tất cả
+693|Cỡ ảnh cần tìm
+694|Giảm bao nhiêu
+695|Dọn tiếp
+696|Đã hủy. Ảnh gốc vẫn nguyên và bản sao nhỏ đã bị xóa.
+697|Đã hủy. Không có gì bị xóa.
+698|★ là ảnh nét nhất, được giữ lại. Chạm ảnh để chọn ảnh cần xóa.
+699|★ Giữ
+700|Tìm ảnh giống nhau
+701|Không có ảnh lớn để giảm.
+702|Không tìm thấy ảnh giống nhau.
+703|Tìm lại
+704|Đang xem ảnh…
+705|Android sẽ hỏi có chuyển ảnh gốc vào thùng rác không.
+706|Không ảnh nào nhỏ đi. Không có gì thay đổi.
+707|Không giảm được ảnh.
+708|Không tải được ảnh.
+709|Không tải được ảnh. Hãy thử lại.
+710|Có trong ứng dụng Android
+711|Giải phóng dung lượng dọn trực tiếp thư viện ảnh trên điện thoại, nên chỉ hoạt động trong ứng dụng Photo Butler.
+712|Cần Android 11 trở lên
+713|Chuyển ảnh gốc vào thùng rác an toàn chỉ có từ Android 11, nên không dùng được trên điện thoại này.
+714|Chỉ những ảnh bạn chọn
+715|Không cần quyền ảnh: chỉ mở những ảnh bạn chọn. Tệp không bao giờ rời khỏi điện thoại.
+716|Giảm dung lượng và áp phong cách không cần quyền ảnh. Chỉ khi Giải phóng dung lượng mới xin quyền thư viện. Tệp không bao giờ rời khỏi điện thoại.
+717|Chọn ảnh & giảm
+718|Dung lượng mục tiêu nhanh
+719|Đúng dung lượng bạn cần
+720|Chọn 100 KB, 200 KB, 500 KB… và chúng tôi giữ dưới mức đó. Ảnh gốc vẫn như cũ.
+721|Không cần quyền truy cập ảnh
+722|Chúng tôi chỉ mở ảnh bạn chọn và tệp không bao giờ rời khỏi điện thoại. Mọi thứ chạy trên thiết bị.
+723|Từ dung lượng tệp đến chỉnh ảnh vui nhộn
+724|Cỡ ảnh, bộ lọc và chữ, che thông tin cá nhân — tất cả trong một ứng dụng.
+725|Bỏ qua
+726|Bắt đầu
+727|Dùng nhiều nhất
+728|Công cụ khác
+729|Chỉnh sửa
+730|Về trang chủ
+731|Viền chữ · hình mờ
+732|Che thông tin cá nhân
+733|Số · tên · khuôn mặt
+734|Che
+735|Che thêm
+736|Viền chữ
+737|Hình mờ lặp lại
+738|Độ mờ đục
+739|Căn lề
+740|Đỏ
+741|Hồng
+742|Xanh hải quân
+743|Độ mờ đục của chữ
+744|Trái
+745|Phải
+746|Chữ lặp lại chéo khắp ảnh. Giảm độ mờ đục để chữ nhạt hơn.
+747|Chỉ dùng để nộp
+748|BẢN SAO
+749|Không có giá trị cho mục đích khác
+750|Chỉ để xác minh danh tính
+751|Ngày hôm nay
+752|Khung
+753|Viền đen
+754|Polaroid
+755|Bo góc
+756|Dấu ngày
+757|Áp dụng cho tất cả ảnh
+758|Kéo một khung lên phần cần che. Kiểu mới sẽ áp dụng cho khung tiếp theo.
+759|Khảm
+760|Với số định danh hay số tài khoản, màu đen là an toàn nhất.
+761|Chữ nhỏ vẫn có thể đọc được qua lớp khảm. Hãy dùng màu đen cho số quan trọng.
+762|Làm mờ hợp với khuôn mặt và nền. Màu đen an toàn hơn cho chữ.
+763|Tìm và che khuôn mặt
+764|Đang tìm khuôn mặt…
+765|Xóa tất cả
+766|Che và lưu
+767|Đóng che
+768|Kéo khung lên phần cần che
+769|Kiểu che
+770|Không tìm thấy khuôn mặt. Hãy tự kéo khung.
+771|Không che được. Hãy thử lại.
+772|Đã lưu ảnh đã che.
+773|Tạo tờ in (nhiều ảnh trên 10×15 cm)
+774|Tờ in
+775|Đóng tờ in
+776|In cỡ 10×15 cm (4×6 in) ở tiệm ảnh hoặc máy in tự động, đúng cỡ gốc, không co giãn, không viền. Máy in mỗi nơi hơi khác nên hãy kiểm tra tấm đầu tiên.
+777|Lưu tờ in
+778|Xem trước tờ in
+779|Đang tạo…
+780|Đã lưu tờ in.
+781|Không tạo được tờ in.
+782|Hãy chọn cỡ ảnh trước.
+783|Hãy chọn ảnh trước.
+784|Ảnh lớn hơn giấy in.
+785|Chụp ảnh
+786|Máy ảnh trong ứng dụng · hẹn giờ · lưới
+787|Tắt hẹn giờ
+788|Hẹn giờ
+789|Lưới
+790|Lưu vào thư viện
+791|Lưu cả vào thư viện
+792|Toàn màn hình
+793|Chụp vài tấm rồi chạm Xong để thêm tất cả. Ảnh vẫn ở trên điện thoại.
+794|Bạn có thể chụp tối đa 20 tấm mỗi lần. Chạm Xong để thêm.
+795|Không lưu được vào thư viện.
+796|Xong
+797|Yêu thương
+798|Nhãn dán tình yêu
+799|Bố cục
+800|Dọc 3:4
+801|Ngang 4:3
+802|Thêm lề
+803|Nền
+804|Kem
+805|Mơ
+806|Bạc hà
+807|Màu từ ảnh
+808|Một ảnh
+809|Trên & dưới
+810|Cạnh nhau
+811|Lớn ở trên
+812|Lớn bên trái
+813|3 hàng
+814|3 cột
+815|Lớn trái + 2
+816|Lớn trên + 2
+817|Lưới 4
+818|Lưới 6
+819|Tròn
+820|Đặt ảnh lên trên
+821|Ảnh cần thêm
+822|Kéo ảnh đã đặt để di chuyển, đổi cỡ và hình dạng bên dưới.
+823|Ảnh cho ô
+824|Phóng ảnh trong ô
+825|Lật
+826|Đổi với ô kế tiếp
+827|Ô trống
+828|Khoảng cách ô
+829|Góc
+830|Bo góc ô
+831|Hình dạng ảnh
+832|Vuông
+833|Nhân bản
+834|Đưa lên trên cùng
+835|Bỏ ảnh này
+836|Bỏ tất cả ảnh
+837|Album
+838|Đặt ảnh này vào ô
+839|Thêm ảnh này
+840|Bạn có thể thêm tối đa 6 ảnh.
+841|Bạn có thể dùng tối đa 12 ảnh.
+842|Đang tìm người…
+843|Không tìm thấy người trong ảnh. Hãy chọn hình dạng khác.
+844|Không mở được ảnh.
+845|Hãy chạm vào ô cần đổi trước.
+846|Chạm vào ô trống để thêm ảnh.
+847|Còn ô trống. Chạm vào ô để thêm ảnh.
+848|Chạm vào ô để chọn, rồi kéo để chọn phần hiển thị.
+849|Chọn bố cục để ghép nhiều ảnh thành một.
+850|Kéo ảnh để di chuyển. Chạm vào một ảnh để đổi cỡ và hình dạng.
+851|Ảnh cho ô $1
+852|Đã dán nhãn lên $1 khuôn mặt.
+853|Hẹn giờ $1 giây
+854|Xong $1
+855|Đã dán $2 lên $1 khuôn mặt.
+856|Bạn có thể giữ tối đa $1 nhãn dán. Hãy xóa những nhãn không dùng nữa.
+857|$1 mm · $2 px
+858|Tìm thấy $1 khuôn mặt. Hãy chụp một mình
+859|Kết quả dự kiến $1 × $2 px
+860|$1 trang → một PDF
+861|Trang $1
+862|$1 / dưới $2
+863|Đã chọn $1
+864|Xong · $1
+865|Lưu cả $1 ảnh vào thư viện
+866|Lưu cả $1 ảnh vào Ảnh
+867|Đã thêm $1 ảnh. Cũng đã lưu vào Ảnh.
+868|Lưu cả $1 (ZIP)
+869|Đã xong $1. So sánh rồi lưu.
+870|Đang xử lý $1/$2
+871|Đã thêm $1.
+872|Đã lưu $1; $2 lỗi.
+873|album "사진집사"
+874|$1 · đã dưới mục tiêu
+875|Nhỏ hơn $1% · $2
+876|Lớn hơn $1% · $2
+877|$1 · $2
+878| tệp · $1
+879|Đầu khoảng $1 cm (quy định $2–$3 cm)$4
+880|Tìm thấy $1 khuôn mặt
+881|Chỉnh tay
+882|Kết quả $1 × $2 px · đường xanh lá là tâm
+883|★ Bộ lọc của tôi $1
+884|Đã lưu thành Bộ lọc của tôi $1. Nằm đầu danh sách.
+885|$1 · trang $2
+886|Xem trước PDF $1 / $2
+887|Giảm xuống dưới $1
+888|$1 trang · $2
+889|đã giữ dưới $1
+890|Đã thêm cùng một chữ vào $1 ảnh.
+891|Đã áp cùng phong cách cho $1 ảnh.
+892|Đang áp dụng… $1 / $2
+893|Trên $1
+894|Đã chọn $1 · $2
+895|Đang giảm $1 / $2 · sẽ trống $3
+896|Đã giải phóng $1
+897|$1 nhóm · $2 ảnh
+898|Đã tìm trong $1 ảnh mới nhất
+899|$1 · $2 ảnh
+900|Chuyển $1 ảnh vào thùng rác · $2
+901|Đã chuyển $1 ảnh vào thùng rác. Có thể khôi phục trong 30 ngày.
+902|Đang so sánh $1 / $2…
+903|Chúng tôi chỉ tìm ảnh được lưu nhiều lần trong $1 ảnh mới nhất. Ảnh khác nhau dù chỉ một chút sẽ không bị gom nhóm.
+904|Chúng tôi gom ảnh chụp liên tiếp và ảnh trùng trong $1 ảnh mới nhất. Ảnh nét nhất được giữ, phần còn lại do bạn chọn.
+905|Bạn mới cho phép một số ảnh nên chúng tôi chỉ tìm trong đó. Để dọn tất cả, hãy chọn
+906|"Cho phép tất cả" trong Cài đặt
+907|đã gộp, không giới hạn dung lượng
+908|đã đổi HEIC
+909|đã thu nhỏ để tiết kiệm bộ nhớ
+910|Trang PDF →
+911|đang xử lý…
+912|đang chờ
+913|đã chỉnh
+914|trang → một PDF
+915|Tạo PDF từ các trang
+916|không giới hạn dung lượng
+917|byte trở xuống
+918|byte
+919|Ảnh trang cho PDF
+920|Tạo PDF $1 trang

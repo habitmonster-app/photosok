@@ -94,7 +94,7 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
         case "append": reply(Files.json(Files.append(id: str(0), base64: str(1))))
         case "save": Files.save(id: str(0), mime: str(1)) { result in reply(Files.json(result)) }
         case "share": reply(Files.json(share(idsJson: str(0))))
-        case "setLang": Lang.current = str(0) == "en" ? "en" : "ko"; reply(nil)
+        case "setLang": Lang.current = Lang.normalize(str(0)); reply(nil)
         case "setTheme": applyTheme(str(0) == "light" ? .light : .dark); reply(nil)
         case "takeShared": reply(Files.json("[]"))
         case "setBanner": ads.bannerWanted = (args.first as? Bool) ?? true; ads.applyBannerVisibility(); reply(nil)
