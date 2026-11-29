@@ -918,3 +918,4 @@
 917|byte atau kurang
 918|byte
 919|Foto halaman untuk PDF
+920|Buat PDF $1 halaman

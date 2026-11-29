@@ -918,3 +918,4 @@
 917|octets ou moins
 918|octets
 919|Photo de page pour le PDF
+920|Créer un PDF de $1 pages

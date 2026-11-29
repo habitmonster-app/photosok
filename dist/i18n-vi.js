@@ -891,6 +891,7 @@
     "여러 장을 한 장에 모으려면 칸 모양을 골라요.": "Chọn bố cục để ghép nhiều ảnh thành một.",
     "사진을 끌어서 옮기고, 눌러서 고른 뒤 크기·모양을 바꿔요.": "Kéo ảnh để di chuyển. Chạm vào một ảnh để đổi cỡ và hình dạng.",
   }, RULES: [
+    [/^(\d+)페이지로 PDF 만들기$/, "Tạo PDF $1 trang"],
     [/^(\d+)번 칸에 넣을 사진$/, "Ảnh cho ô $1"],
     [/^얼굴 (\d+)곳에 고른 스티커를 붙였어요\.$/, "Đã dán nhãn lên $1 khuôn mặt."],
     [/^타이머 (\d+)초$/, "Hẹn giờ $1 giây"],

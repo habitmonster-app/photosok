@@ -918,3 +918,4 @@
 917|Byte oder weniger
 918|Byte
 919|Seitenfoto für das PDF
+920|PDF mit $1 Seiten erstellen

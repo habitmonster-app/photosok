@@ -891,6 +891,7 @@
     "여러 장을 한 장에 모으려면 칸 모양을 골라요.": "Choisissez une disposition pour réunir plusieurs photos en une.",
     "사진을 끌어서 옮기고, 눌러서 고른 뒤 크기·모양을 바꿔요.": "Faites glisser les photos pour les déplacer. Touchez-en une pour changer sa taille et sa forme.",
   }, RULES: [
+    [/^(\d+)페이지로 PDF 만들기$/, "Créer un PDF de $1 pages"],
     [/^(\d+)번 칸에 넣을 사진$/, "Photo de la case $1"],
     [/^얼굴 (\d+)곳에 고른 스티커를 붙였어요\.$/, "Sticker posé sur $1 visage(s)."],
     [/^타이머 (\d+)초$/, "Retardateur $1 s"],

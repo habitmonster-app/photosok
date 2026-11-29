@@ -918,3 +918,4 @@
 917|bytes or less
 918|bytes
 919|Page photo for the PDF
+920|Make a $1-page PDF

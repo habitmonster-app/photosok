@@ -592,6 +592,7 @@ window.PhotoSokEN = {
     '사진을 끌어서 옮기고, 눌러서 고른 뒤 크기·모양을 바꿔요.': 'Drag photos to move them. Tap one to change its size and shape.',
   },
   RULES: [
+    [/^(\d+)페이지로 PDF 만들기$/, 'Make a $1-page PDF'],
     [/^(\d+)번 칸에 넣을 사진$/, 'Photo for cell $1'],
     [/^얼굴 (\d+)곳에 고른 스티커를 붙였어요\.$/, 'Put the sticker on $1 face(s).'],
     [/^타이머 (\d+)초$/, 'Timer $1s'],

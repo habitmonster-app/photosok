@@ -918,3 +918,4 @@
 917|byte trở xuống
 918|byte
 919|Ảnh trang cho PDF
+920|Tạo PDF $1 trang
