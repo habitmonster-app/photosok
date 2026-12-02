@@ -919,3 +919,55 @@
 918|bytes
 919|Page photo for the PDF
 920|Make a $1-page PDF
+921|Shrink a video
+922|Fit chat, email and upload limits
+923|Close Shrink a video
+924|Chats & communities
+925|Email attachment
+926|Applications & assignments
+927|Roomy · best quality
+928|Loading video…
+929|Shrink it to fit where it's going
+930|Pick the size limit of the chat app, email or upload site, and the video is remade to fit inside it.
+931|Everything happens on your phone. The video is never uploaded anywhere.
+932|With a roomy limit, the resolution stays and the quality is as high as it can be.
+933|If the result goes over the limit, it tries again automatically (up to 3 times).
+934|Saved as MP4, so it opens anywhere. The original stays as it is.
+935|Choose a video
+936|Change
+937|Where are you sending it?
+938|Enter another limit
+939|MB or less
+940|1 – 4,000 MB · 1 MB = 1,000,000 bytes
+941|Remove sound
+942|Without sound, the picture gets that much better
+943|You can send it as it is. For a smaller file, pick a lower limit.
+944|Sharp
+945|Standard quality
+946|For small screens
+947|The resolution stays the same; only the quality is adjusted.
+948|Made without sound.
+949|Keep the app open while it works. A 1-minute video takes about tens of seconds, depending on the phone.
+950|Keep the app open until it's done. The screen will stay on.
+951|no sound
+952|Try again with a slightly lower limit, or remove the sound.
+953|Make again with another limit
+954|Send now
+955|Still working. Tap ‘Stop’ to quit.
+956|Couldn't open the video picker.
+957|This video can't be opened. Please choose another one.
+958|Couldn't read the video. Please choose another one.
+959|This file has no video. Please choose another one.
+960|Stopped. The original is unchanged.
+961|Couldn't make the video. Keep the app open and try again.
+962|Couldn't open the share sheet.
+963|Already under $1
+964|A $1 video is hard to fit in $2
+965|It would be too blurry to make out. Choose $1 or more, or remove the sound.
+966|To fit the limit, the frame is reduced to $1.
+967|Making it $1 or less
+968|$1% · working
+969|$1% · one more pass to fit the limit
+970|$1% smaller · fits in $2
+971|A little over the limit · limit $1
+972|fit after $1 tries

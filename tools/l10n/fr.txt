@@ -919,3 +919,55 @@
 918|octets
 919|Photo de page pour le PDF
 920|Créer un PDF de $1 pages
+921|Réduire une vidéo
+922|Adapté aux limites de chat, e-mail et envoi
+923|Fermer Réduire une vidéo
+924|Chats et communautés
+925|Pièce jointe e-mail
+926|Candidatures et devoirs
+927|Large · meilleure qualité
+928|Chargement de la vidéo…
+929|Réduisez-la à la limite de la destination
+930|Choisissez la limite de taille de l'appli de chat, de l'e-mail ou du site d'envoi, et la vidéo est refaite pour y tenir.
+931|Tout se fait sur votre téléphone. La vidéo n'est envoyée nulle part.
+932|Avec une limite large, la résolution reste et la qualité est la meilleure possible.
+933|Si le résultat dépasse la limite, un nouvel essai se fait tout seul (3 fois maximum).
+934|Enregistrée en MP4, elle s'ouvre partout. L'original reste intact.
+935|Choisir une vidéo
+936|Changer
+937|Où allez-vous l'envoyer ?
+938|Saisir une autre limite
+939|Mo ou moins
+940|1–4 000 Mo · 1 Mo = 1 000 000 octets
+941|Retirer le son
+942|Sans le son, l'image est d'autant meilleure
+943|Vous pouvez l'envoyer telle quelle. Pour un fichier plus petit, choisissez une limite plus basse.
+944|Net
+945|Qualité standard
+946|Pour petits écrans
+947|La résolution reste la même ; seule la qualité est ajustée.
+948|Faite sans le son.
+949|Gardez l'appli ouverte pendant le traitement. Une vidéo d'une minute prend quelques dizaines de secondes selon le téléphone.
+950|Gardez l'appli ouverte jusqu'à la fin. L'écran restera allumé.
+951|sans son
+952|Réessayez avec une limite un peu plus basse ou sans le son.
+953|Refaire avec une autre limite
+954|Envoyer
+955|Traitement en cours. Touchez « Arrêter » pour quitter.
+956|Impossible d'ouvrir le sélecteur de vidéos.
+957|Cette vidéo ne peut pas être ouverte. Choisissez-en une autre.
+958|Impossible de lire la vidéo. Choisissez-en une autre.
+959|Ce fichier ne contient pas d'image. Choisissez une autre vidéo.
+960|Arrêté. L'original est intact.
+961|Impossible de créer la vidéo. Gardez l'appli ouverte et réessayez.
+962|Impossible d'ouvrir le menu de partage.
+963|Déjà sous $1
+964|Une vidéo de $1 tient difficilement dans $2
+965|Ce serait trop flou. Choisissez $1 ou plus, ou retirez le son.
+966|Pour tenir dans la limite, l'image est réduite à $1.
+967|Réduction à $1 ou moins
+968|$1 % · en cours
+969|$1 % · encore un passage pour tenir dans la limite
+970|$1 % plus petite · tient dans $2
+971|Un peu au-dessus de la limite · limite $1
+972|ajustée en $1 essais

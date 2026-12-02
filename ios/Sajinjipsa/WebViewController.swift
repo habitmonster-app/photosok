@@ -13,6 +13,7 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
     private let stack = UIStackView()
     private(set) var theme: Theme = .dark
     private(set) lazy var ads = Ads(host: self)
+    private(set) lazy var video = VideoShrink(host: self)
 
     override var preferredStatusBarStyle: UIStatusBarStyle { theme == .dark ? .lightContent : .darkContent }
 
@@ -105,6 +106,13 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
         case "adPrivacyRequired": reply(Files.json(ads.privacyRequired))
         case "showAdPrivacy": reply(nil); DispatchQueue.main.async { self.ads.showPrivacy() }
         case "shutter": reply(nil); DispatchQueue.main.async { self.playShutter() }
+        case "videoPick": reply(Files.json("asked")); DispatchQueue.main.async { self.video.pick() }
+        case "videoEncode": reply(video.encode(str(0)))
+        case "videoCancel": video.cancel(); reply(nil)
+        case "videoSave": video.save { result in reply(result) }
+        case "videoShare": reply(video.share())
+        case "videoTakeShared": reply(Files.json(""))
+        case "videoClear": video.clear(); reply(nil)
         default: reply(nil)
         }
     }
@@ -225,6 +233,7 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
           r.adFreeCard = !!document.getElementById('adFreeCard');
           const clean = document.getElementById('cleanTile');
           r.cleanTile = clean ? getComputedStyle(clean).display : 'none';
+          const vt = document.getElementById('videoTile'); r.videoTile = vt ? (vt.hidden ? 'hidden' : 'shown') : 'none';
           r.wasm = typeof WebAssembly;
           r.indexedDB = await new Promise(res => { try { const q = indexedDB.open('selftest'); q.onsuccess = () => res('ok'); q.onerror = () => res('error'); } catch (e) { res('throw ' + e); } });
           r.worker = await new Promise(res => { try { const w = new Worker('heic-worker.js', { type: 'module' }); w.onerror = e => res('error ' + (e.message || '')); setTimeout(() => { w.terminate(); res('ok'); }, 1500); } catch (e) { res('throw ' + e); } });

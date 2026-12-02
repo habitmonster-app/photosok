@@ -52,7 +52,7 @@
   if (!has('setBanner')) return;
 
   // 배너를 그대로 두는 창: 아래에서 올라오는 목록, 인화용, 공간 확보, 저장 안내
-  const KEEP = new Set(['editSheet', 'printDialog', 'cleanDialog']);
+  const KEEP = new Set(['editSheet', 'printDialog', 'cleanDialog', 'videoDialog']);
   let shown = null;
   function sync() {
     const editing = [...document.querySelectorAll('dialog[open]')].some(d => !KEEP.has(d.id) && !d.classList.contains('fd-dialog'));

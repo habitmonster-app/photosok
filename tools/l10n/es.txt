@@ -919,3 +919,55 @@
 918|bytes
 919|Foto de página para el PDF
 920|Crear PDF de $1 páginas
+921|Reducir video
+922|Ajusta a límites de chat, correo y subida
+923|Cerrar Reducir video
+924|Chats y comunidades
+925|Adjunto de correo
+926|Solicitudes y tareas
+927|Holgado · mejor calidad
+928|Cargando video…
+929|Redúcelo al límite de donde lo envías
+930|Elige el límite de tamaño de la app de chat, el correo o el sitio de subida, y el video se rehace para que quepa.
+931|Todo ocurre en tu teléfono. El video no se sube a ningún sitio.
+932|Con un límite holgado, se mantiene la resolución y la calidad es la mejor posible.
+933|Si el resultado supera el límite, se vuelve a intentar automáticamente (hasta 3 veces).
+934|Se guarda en MP4, así que se abre en cualquier lugar. El original no cambia.
+935|Elegir un video
+936|Cambiar
+937|¿Adónde lo vas a enviar?
+938|Escribir otro límite
+939|MB o menos
+940|1–4.000 MB · 1 MB = 1.000.000 bytes
+941|Quitar el sonido
+942|Sin sonido, la imagen mejora bastante
+943|Puedes enviarlo tal cual. Para un archivo más pequeño, elige un límite menor.
+944|Nítido
+945|Calidad estándar
+946|Para pantallas pequeñas
+947|La resolución se mantiene; solo se ajusta la calidad.
+948|Se hace sin sonido.
+949|Mantén la app abierta mientras trabaja. Un video de 1 minuto tarda unas decenas de segundos, según el teléfono.
+950|Mantén la app abierta hasta que termine. La pantalla no se apagará.
+951|sin sonido
+952|Prueba con un límite un poco menor o quita el sonido.
+953|Hacer de nuevo con otro límite
+954|Enviar ahora
+955|Sigue trabajando. Toca «Detener» para salir.
+956|No se pudo abrir el selector de videos.
+957|No se puede abrir este video. Elige otro.
+958|No se pudo leer el video. Elige otro.
+959|Este archivo no tiene imagen. Elige otro video.
+960|Detenido. El original no cambió.
+961|No se pudo hacer el video. Mantén la app abierta e inténtalo de nuevo.
+962|No se pudo abrir el menú para compartir.
+963|Ya pesa menos de $1
+964|Un video de $1 difícilmente cabe en $2
+965|Quedaría demasiado borroso. Elige $1 o más, o quita el sonido.
+966|Para ajustarse al límite, la imagen se reduce a $1.
+967|Haciéndolo de $1 o menos
+968|$1% · procesando
+969|$1% · otra pasada para ajustarse al límite
+970|$1% más pequeño · cabe en $2
+971|Un poco por encima del límite · límite $1
+972|ajustado en $1 intentos

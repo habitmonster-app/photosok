@@ -2,4 +2,5 @@
 <paths>
     <cache-path name="out" path="out/" />
     <cache-path name="camera" path="camera/" />
+    <cache-path name="video" path="video/" />
 </paths>
