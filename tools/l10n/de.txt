@@ -971,3 +971,23 @@
 970|$1 % kleiner · passt in $2
 971|Etwas über dem Limit · Limit $1
 972|nach $1 Versuchen passend
+973|Videos
+974|Videozugriff erlauben
+975|Um große Videos zu finden, müssen wir die Videos in deiner Galerie durchsehen. Das wird nur hier verwendet, und Videos verlassen dein Handy nie.
+976|Android fragt vor dem Löschen immer noch einmal nach.
+977|Gelöschte Videos landen im Papierkorb und lassen sich 30 Tage lang wiederherstellen.
+978|Gesuchte Videogröße
+979|Videos werden durchgesehen…
+980|Keine großen Videos gefunden.
+981|Tippe auf die Videos, die du löschen möchtest. „Verkleinern“ erstellt eine neue, kleinere Kopie in etwas geringerer Qualität und lässt das Original unverändert.
+982|Tippe auf die Videos, die du löschen möchtest.
+983|Verkleinern
+984|Das Video konnte nicht geöffnet werden.
+985|Abgebrochen. Es wurden keine Videos gelöscht.
+986|Videos konnten nicht geladen werden.
+987|$1 Videos · $2
+988|Videos über $1 · größte zuerst
+989|$1 Videos in den Papierkorb verschoben. Du kannst sie 30 Tage lang wiederherstellen.
+990|Nur einige Videos sind freigegeben, daher suchen wir nur darin. Um alles aufzuräumen, wähle
+991|Wähle die Videos zum Löschen
+992|$1 Videos in den Papierkorb · $2

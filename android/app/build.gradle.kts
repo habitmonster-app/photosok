@@ -55,6 +55,9 @@ android {
     buildTypes {
         getByName("debug") {
             signingConfig = signingConfigs.getByName("debug")
+            // 폰에서 시험하는 APK도 출시용과 똑같이 코드 줄이기를 거친다(출시 뒤에야 드러나는 문제를 미리 잡으려고).
+            isMinifyEnabled = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             manifestPlaceholders["admobAppId"] = TEST_APP
             buildConfigField("String", "ADMOB_BANNER", "\"$TEST_BANNER\"")
             buildConfigField("String", "ADMOB_NATIVE", "\"$TEST_NATIVE\"")
@@ -62,8 +65,10 @@ android {
         }
         getByName("release") {
             if (uploadStore != null) signingConfig = signingConfigs.getByName("upload")
-            // 웹 화면과 이어진 코드(JavascriptInterface)가 지워지지 않게 코드 줄이기는 끈다.
-            isMinifyEnabled = false
+            // 코드 줄이기(R8)를 켠다. 앱 자체 코드는 이름을 그대로 두고(proguard-rules.pro) 라이브러리만 줄인다.
+            // 오류 추적용 파일(mapping.txt)이 앱 번들(.aab) 안에 같이 들어가서 플레이 콘솔이 알아서 읽는다.
+            isMinifyEnabled = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
             manifestPlaceholders["admobAppId"] = prop("admobAppId", TEST_APP)
             buildConfigField("String", "ADMOB_BANNER", "\"${prop("admobBannerId", TEST_BANNER)}\"")
             buildConfigField("String", "ADMOB_NATIVE", "\"${prop("admobNativeId", TEST_NATIVE)}\"")

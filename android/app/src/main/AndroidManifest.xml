@@ -3,8 +3,9 @@
     <!-- 인터넷은 광고(애드몹)에만 쓴다. 사진·PDF는 이 기기 안에서만 처리하고 밖으로 보내지 않는다. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <!-- 공간 확보 기능에서만 묻는다: 갤러리의 큰 사진·비슷한 사진을 찾기 위해 사진을 읽는다. -->
+    <!-- 공간 확보 기능에서만 묻는다: 갤러리의 큰 사진·비슷한 사진·큰 동영상을 찾기 위해 사진과 동영상을 읽는다. -->
     <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
     <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <!-- 증명사진 찍기(얼굴 가이드 화면)에서만 묻는다. 찍은 사진은 기기 안에서만 쓴다. -->

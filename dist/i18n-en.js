@@ -634,6 +634,23 @@ window.PhotoSokEN = {
     "멈췄어요. 원본은 그대로예요.": "Stopped. The original is unchanged.",
     "동영상을 만들지 못했어요. 앱을 켜 둔 채로 다시 시도해주세요.": "Couldn't make the video. Keep the app open and try again.",
     "공유 창을 열지 못했어요.": "Couldn't open the share sheet.",
+    // 공간 확보 → 큰 동영상
+    "큰 동영상": "Videos",
+    "동영상 접근을 허용해 주세요": "Allow video access",
+    "큰 동영상을 찾으려면 갤러리의 동영상을 살펴봐야 해요. 이 기능에서만 쓰고, 동영상은 휴대폰 밖으로 보내지 않아요.": "To find big videos, we need to look through the videos in your gallery. It's used only here, and videos never leave your phone.",
+    "지우기 전에 안드로이드가 꼭 다시 물어봐요.": "Android always asks again before anything is deleted.",
+    "지운 동영상은 휴지통으로 가서 30일 안에 되살릴 수 있어요.": "Deleted videos go to the trash and can be restored within 30 days.",
+    "동영상 접근 허용하기": "Allow video access",
+    "찾을 동영상 크기": "Video size to find",
+    "동영상을 살펴보는 중…": "Looking through your videos…",
+    "지울 큰 동영상이 없어요.": "No big videos found.",
+    "지울 동영상을 눌러 고르세요. ‘줄이기’를 누르면 화질을 조금 낮춘 작은 사본을 새로 만들고, 원본은 그대로 둬요.": "Tap the videos you want to delete. 'Shrink' makes a new, smaller copy at slightly lower quality and leaves the original as is.",
+    "지울 동영상을 눌러 고르세요.": "Tap the videos you want to delete.",
+    "줄이기": "Shrink",
+    "동영상을 열지 못했어요.": "Couldn't open the video.",
+    "취소했어요. 지운 동영상은 없어요.": "Cancelled. No videos were deleted.",
+    "동영상을 불러오지 못했어요.": "Couldn't load your videos.",
+    "지울 동영상을 골라주세요": "Choose videos to delete",
   },
   RULES: [
     // 동영상 용량 줄이기
@@ -728,6 +745,13 @@ window.PhotoSokEN = {
     [/^일부 사진만 허용돼 있어요\. 고른 사진 안에서만 찾아요\. 전체를 정리하려면 $/, 'Only some photos are allowed, so we search just those. To clean everything, choose '],
     [/^을 골라주세요\.$/, '.'],
     [/^설정에서 ‘모두 허용’$/, "'Allow all' in Settings"],
+    // 공간 확보 → 큰 동영상
+    [/^([\d.]+[KMG]B) 넘는 동영상$/, 'Over $1'],
+    [/^동영상 (\d+)개 · ([\d.]+[KMG]B)$/, '$1 videos · $2'],
+    [/^([\d.]+[KMG]B) 넘는 동영상 · 용량 큰 순서$/, 'Videos over $1 · biggest first'],
+    [/^(\d+)개 휴지통으로 · ([\d.]+[KMG]B)$/, 'Move $1 videos to trash · $2'],
+    [/^(\d+)개를 휴지통으로 보냈어요\. 30일 안에는 되살릴 수 있어요\.$/, 'Moved $1 videos to the trash. You can restore them within 30 days.'],
+    [/^일부 동영상만 허용돼 있어요\. 고른 동영상 안에서만 찾아요\. 전체를 정리하려면 $/, 'Only some videos are allowed, so we search just those. To clean everything, choose '],
     [/^(오늘|내일) (오전|오후) (\d+):(\d\d)까지$/, (m, d, ap, h, mm) => 'Until ' + h + ':' + mm + (ap === '오전' ? ' AM' : ' PM') + (d === '내일' ? ' tomorrow' : ' today')],
   ],
   PHRASES: [

@@ -971,3 +971,23 @@
 970|$1% lebih kecil · muat di $2
 971|Sedikit melebihi batas · batas $1
 972|pas setelah $1 kali coba
+973|Video
+974|Izinkan akses video
+975|Untuk menemukan video besar, kami perlu melihat video di galerimu. Hanya dipakai di sini, dan video tidak pernah keluar dari ponselmu.
+976|Android selalu bertanya lagi sebelum ada yang dihapus.
+977|Video yang dihapus masuk ke sampah dan bisa dipulihkan dalam 30 hari.
+978|Ukuran video yang dicari
+979|Memeriksa videomu…
+980|Tidak ada video besar.
+981|Ketuk video yang ingin dihapus. 'Perkecil' membuat salinan baru yang lebih kecil dengan kualitas sedikit lebih rendah, dan aslinya tetap utuh.
+982|Ketuk video yang ingin dihapus.
+983|Perkecil
+984|Tidak dapat membuka video.
+985|Dibatalkan. Tidak ada video yang dihapus.
+986|Tidak dapat memuat videomu.
+987|$1 video · $2
+988|Video di atas $1 · terbesar dulu
+989|$1 video dipindahkan ke sampah. Kamu bisa memulihkannya dalam 30 hari.
+990|Hanya sebagian video yang diizinkan, jadi kami mencari di situ saja. Untuk merapikan semua, pilih
+991|Pilih video yang ingin dihapus
+992|Pindahkan $1 video ke sampah · $2

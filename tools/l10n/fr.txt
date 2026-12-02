@@ -971,3 +971,23 @@
 970|$1 % plus petite · tient dans $2
 971|Un peu au-dessus de la limite · limite $1
 972|ajustée en $1 essais
+973|Vidéos
+974|Autoriser l'accès aux vidéos
+975|Pour trouver les grosses vidéos, nous devons parcourir les vidéos de votre galerie. Cela ne sert qu'ici, et les vidéos ne quittent jamais votre téléphone.
+976|Android redemande toujours avant toute suppression.
+977|Les vidéos supprimées vont dans la corbeille et peuvent être restaurées pendant 30 jours.
+978|Taille des vidéos à chercher
+979|Analyse de vos vidéos…
+980|Aucune grosse vidéo trouvée.
+981|Touchez les vidéos à supprimer. « Réduire » crée une nouvelle copie plus légère, de qualité un peu inférieure, et garde l'original tel quel.
+982|Touchez les vidéos à supprimer.
+983|Réduire
+984|Impossible d'ouvrir la vidéo.
+985|Annulé. Aucune vidéo n'a été supprimée.
+986|Impossible de charger vos vidéos.
+987|$1 vidéos · $2
+988|Vidéos de plus de $1 · les plus grosses d'abord
+989|$1 vidéos placées dans la corbeille. Vous pouvez les restaurer pendant 30 jours.
+990|Seules certaines vidéos sont autorisées, nous cherchons donc parmi elles. Pour tout trier, choisissez
+991|Choisissez les vidéos à supprimer
+992|Mettre $1 vidéos à la corbeille · $2

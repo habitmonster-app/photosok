@@ -971,3 +971,23 @@
 970|$1% menor · cabe em $2
 971|Um pouco acima do limite · limite $1
 972|coube em $1 tentativas
+973|Vídeos
+974|Permitir acesso aos vídeos
+975|Para encontrar vídeos grandes, precisamos olhar os vídeos da sua galeria. Isso só é usado aqui e os vídeos nunca saem do seu celular.
+976|O Android sempre pergunta de novo antes de apagar algo.
+977|Vídeos apagados vão para a lixeira e podem ser restaurados em 30 dias.
+978|Tamanho de vídeo a procurar
+979|Verificando seus vídeos…
+980|Nenhum vídeo grande encontrado.
+981|Toque nos vídeos que quer apagar. «Reduzir» cria uma nova cópia menor com qualidade um pouco mais baixa e mantém o original.
+982|Toque nos vídeos que quer apagar.
+983|Reduzir
+984|Não foi possível abrir o vídeo.
+985|Cancelado. Nenhum vídeo foi apagado.
+986|Não foi possível carregar seus vídeos.
+987|$1 vídeos · $2
+988|Vídeos acima de $1 · do maior para o menor
+989|$1 vídeos foram para a lixeira. Você pode restaurá-los em 30 dias.
+990|Só alguns vídeos estão liberados, então procuramos apenas neles. Para limpar tudo, escolha
+991|Escolha os vídeos para apagar
+992|Mover $1 vídeos para a lixeira · $2

@@ -1,5 +1,5 @@
 'use strict';
-// 공간 확보: 갤러리의 큰 사진을 줄여 바꾸고, 비슷한 사진을 묶어 정리한다. 안드로이드 앱에서만 동작한다.
+// 공간 확보: 갤러리의 큰 사진을 줄여 바꾸고, 비슷한 사진을 묶어 정리하고, 큰 동영상을 골라 지우거나 줄인다. 안드로이드 앱에서만 동작한다.
 // - 사진 접근 권한은 이 기능을 쓸 때만 묻는다.
 // - 줄인 사진은 원본과 같은 앨범에 새로 넣고(찍은 날짜·사진 정보 유지), 원본은 안드로이드 확인 창을 거쳐 휴지통으로 보낸다.
 // - 휴지통 보내기를 취소하면 방금 만든 사본을 지워 사진이 두 벌로 남지 않게 한다.
@@ -19,18 +19,30 @@
   const sim = { mode: 'sim', groups: null, running: false, stop: false, selected: new Set(), sizes: new Map() };
   const dup = { mode: 'dup', groups: null, running: false, stop: false, selected: new Set(), sizes: new Map() };
   const GROUPS = { sim, dup };
+  // vid: 큰 동영상. 지울 것은 사람이 직접 고른다(처음엔 아무것도 고르지 않음).
+  const VTHRESHOLDS = [50e6, 100e6, 300e6];
+  const vid = { list: null, min: 100e6, selected: new Set(), status: 'unknown', blocked: false };
   const busy = () => big.running || sim.running || dup.running;
   let trashResolve = null;
 
   // ---- 앱과 주고받기 ----
   const inApp = () => !!(bridge && typeof bridge.mediaStatus === 'function');
-  function refreshStatus() { status = inApp() ? bridge.mediaStatus() : 'web'; }
-  function onPermission(s, isBlocked) { status = s; blocked = !!isBlocked; render(); if (s === 'granted' || s === 'partial') load(); }
+  const videoReady = () => inApp() && typeof bridge.videoStatus === 'function';
+  function refreshStatus() {
+    status = inApp() ? bridge.mediaStatus() : 'web';
+    vid.status = videoReady() ? bridge.videoStatus() : status;
+  }
+  function onPermission(s, isBlocked, vs, vBlocked) {
+    status = s; blocked = !!isBlocked;
+    vid.status = vs || (videoReady() ? bridge.videoStatus() : s); vid.blocked = vBlocked == null ? blocked : !!vBlocked;
+    render(); load();
+  }
   function onTrash(ok) { const r = trashResolve; trashResolve = null; if (r) r(!!ok); }
-  function askTrash(ids) {
+  function askTrash(ids, videos) {
     return new Promise(resolve => {
       trashResolve = resolve;
-      if (bridge.trash(JSON.stringify(ids)) !== 'asked') { trashResolve = null; resolve(false); }
+      const r = videos ? bridge.trashVideos(JSON.stringify(ids)) : bridge.trash(JSON.stringify(ids));
+      if (r !== 'asked') { trashResolve = null; resolve(false); }
     });
   }
   async function getJSON(path) { const r = await fetch(MEDIA + path); if (!r.ok) throw new Error(r.status); return r.json(); }
@@ -41,7 +53,7 @@
     dialog.id = 'cleanDialog'; dialog.className = 'fullsheet';
     dialog.innerHTML = `
       <div class="fs-head"><button type="button" class="icon-button" id="cleanClose" aria-label="공간 확보 닫기"><svg><use href="#i-back"/></svg></button><h2>공간 확보</h2></div>
-      <div class="fs-tabs" role="tablist"><button type="button" role="tab" data-ctab="big">큰 사진</button><button type="button" role="tab" data-ctab="dup">똑같은 사진</button><button type="button" role="tab" data-ctab="sim">비슷한 사진</button></div>
+      <div class="fs-tabs" role="tablist"><button type="button" role="tab" data-ctab="big">큰 사진</button>${videoReady() ? '<button type="button" role="tab" data-ctab="video">큰 동영상</button>' : ''}<button type="button" role="tab" data-ctab="dup">똑같은 사진</button><button type="button" role="tab" data-ctab="sim">비슷한 사진</button></div>
       <div class="fs-body" id="cleanBody"></div>
       <div class="fs-bar" id="cleanBar" hidden></div>`;
     document.body.append(dialog);
@@ -55,6 +67,7 @@
   function render() {
     dialog.querySelectorAll('[data-ctab]').forEach(b => { const on = b.dataset.ctab === tab; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
     const body = $('cleanBody'); body.replaceChildren(); setBar('');
+    if (tab === 'video' && status !== 'web' && status !== 'unsupported') return renderVideo(body);
     if (status === 'web') {
       body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#i-image"/></svg></div><h3>안드로이드 앱에서 쓸 수 있어요</h3><p>공간 확보는 휴대폰 갤러리의 사진을 직접 정리하는 기능이라 사진집사 앱에서만 동작해요.</p></div>`));
       return;
@@ -159,6 +172,70 @@
     body.append(el(`<div class="fs-empty"><div class="fs-badge ok"><svg><use href="#i-check"/></svg></div><h3>${title}</h3><p>${text}</p></div>`));
     window.PhotoSokAds?.afterSave('갤러리');
     setBar(`<button type="button" class="primary fs-main" id="cleanAgain">계속 정리하기</button>`).querySelector('#cleanAgain').onclick = () => render();
+  }
+
+  // ---- 큰 동영상 ----
+  const vcandidates = () => (vid.list || []).filter(v => v.size >= vid.min);
+  const ymd = t => { const d = new Date(t); return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`; };
+  const dur = ms => { const s = Math.round(ms / 1000), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, ss = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`; };
+  const canShrink = () => !!(window.PhotoSokVideo && typeof bridge?.videoShrinkFromGallery === 'function');
+  function renderVideo(body) {
+    if (vid.status === 'denied' || vid.status === 'unknown') {
+      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#i-lock"/></svg></div><h3>동영상 접근을 허용해 주세요</h3>
+        <p>큰 동영상을 찾으려면 갤러리의 동영상을 살펴봐야 해요. 이 기능에서만 쓰고, 동영상은 휴대폰 밖으로 보내지 않아요.</p>
+        <ul class="fs-points"><li>지우기 전에 안드로이드가 꼭 다시 물어봐요.</li><li>지운 동영상은 휴지통으로 가서 30일 안에 되살릴 수 있어요.</li></ul>
+        <button type="button" class="primary fs-main" id="vidAllow">${vid.blocked ? '설정에서 허용하기' : '동영상 접근 허용하기'}</button></div>`));
+      $('vidAllow').onclick = () => vid.blocked ? bridge.openAppSettings() : bridge.requestMedia();
+      return;
+    }
+    if (vid.status === 'partial') {
+      body.append(el(`<p class="fs-note">일부 동영상만 허용돼 있어요. 고른 동영상 안에서만 찾아요. 전체를 정리하려면 <button type="button" class="link-button" id="vidMore">설정에서 ‘모두 허용’</button>을 골라주세요.</p>`));
+      $('vidMore').onclick = () => bridge.openAppSettings();
+    }
+    body.append(el(`<div class="fs-row" role="group" aria-label="찾을 동영상 크기">${VTHRESHOLDS.map(t => `<button type="button" class="chip${t === vid.min ? ' on' : ''}" data-vmin="${t}">${fmt(t)} 넘는 동영상</button>`).join('')}</div>`));
+    body.querySelectorAll('[data-vmin]').forEach(b => b.onclick = () => { vid.min = Number(b.dataset.vmin); const ok = new Set(vcandidates().map(v => v.id)); vid.selected = new Set([...vid.selected].filter(id => ok.has(id))); render(); });
+    if (!vid.list) { body.append(el(`<p class="fs-loading">동영상을 살펴보는 중…</p>`)); return; }
+    const list = vcandidates();
+    const total = list.reduce((s, v) => s + v.size, 0);
+    body.append(el(`<div class="fs-summary"><strong>동영상 ${list.length}개 · ${fmt(total)}</strong><span>${fmt(vid.min)} 넘는 동영상 · 용량 큰 순서</span></div>`));
+    if (!list.length) { body.append(el(`<p class="fs-note">지울 큰 동영상이 없어요.</p>`)); return; }
+    body.append(el(`<p class="fs-note">${canShrink() ? '지울 동영상을 눌러 고르세요. ‘줄이기’를 누르면 화질을 조금 낮춘 작은 사본을 새로 만들고, 원본은 그대로 둬요.' : '지울 동영상을 눌러 고르세요.'}</p>`));
+    const box = el(`<div class="fs-vlist"></div>`);
+    for (const v of list) {
+      const row = el(`<div class="fs-vrow" data-id="${v.id}">
+        <button type="button" class="fs-vpick"><span class="fs-vthumb"><img loading="lazy" decoding="async" alt="" src="${MEDIA}vthumb/${v.id}/200"><span class="fs-vdur">${dur(v.duration || 0)}</span><span class="fs-check" aria-hidden="true"></span></span>
+          <span class="fs-vinfo"><strong>${fmt(v.size)}</strong><span>${ymd(v.date)}${v.w && v.h ? ` · ${Math.max(v.w, v.h) >= 3800 ? '4K' : Math.min(v.w, v.h) + 'p'}` : ''}</span></span></button>
+        ${canShrink() ? '<button type="button" class="small-button fs-vshrink">줄이기</button>' : ''}</div>`);
+      const pick = row.querySelector('.fs-vpick');
+      const sync = () => { const on = vid.selected.has(v.id); row.classList.toggle('on', on); pick.setAttribute('aria-pressed', on); };
+      pick.onclick = () => { vid.selected.has(v.id) ? vid.selected.delete(v.id) : vid.selected.add(v.id); sync(); syncVideo(); };
+      row.querySelector('.fs-vshrink')?.addEventListener('click', () => shrinkVideo(v));
+      sync(); box.append(row);
+    }
+    body.append(box);
+    syncVideo();
+  }
+  function syncVideo() {
+    const list = vcandidates().filter(v => vid.selected.has(v.id));
+    const size = list.reduce((s, v) => s + v.size, 0);
+    const bar = setBar(`<button type="button" class="primary fs-main danger" id="vidTrash"${list.length ? '' : ' disabled'}>${list.length ? `${list.length}개 휴지통으로 · ${fmt(size)}` : '지울 동영상을 골라주세요'}</button>`);
+    bar.querySelector('#vidTrash').onclick = trashVideos;
+  }
+  function shrinkVideo(v) {
+    try {
+      window.PhotoSokVideo.open();
+      if (bridge.videoShrinkFromGallery(String(v.id)) !== 'ok') throw new Error('open');
+    } catch (_) { toast('동영상을 열지 못했어요.', true); }
+  }
+  async function trashVideos() {
+    const list = vcandidates().filter(v => vid.selected.has(v.id)); if (!list.length) return;
+    const ids = list.map(v => v.id), size = list.reduce((s, v) => s + v.size, 0);
+    const ok = await askTrash(ids, true);
+    if (!ok) { toast('취소했어요. 지운 동영상은 없어요.'); return; }
+    recordFreed(size);
+    const gone = new Set(ids);
+    vid.list = vid.list.filter(v => !gone.has(v.id)); vid.selected = new Set();
+    showDone(`${fmt(size)} 확보했어요`, `${ids.length}개를 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
   }
 
   // ---- 똑같은 사진 / 비슷한 사진 ----
@@ -337,6 +414,13 @@
 
   // ---- 불러오기 ----
   async function load() {
+    if (tab === 'video') {
+      if (vid.list || !(vid.status === 'granted' || vid.status === 'partial')) return;
+      try { vid.list = await getJSON('vlist/' + VTHRESHOLDS[0] + '.json'); }
+      catch (_) { vid.list = []; toast('동영상을 불러오지 못했어요.', true); }
+      if (dialog.open && tab === 'video') render();
+      return;
+    }
     if (!(status === 'granted' || status === 'partial')) return;
     if (tab === 'big' && !big.list) {
       try {
@@ -352,6 +436,8 @@
     refreshStatus();
     // 권한을 새로 받았거나 사진이 바뀌었을 수 있으니 열 때마다 다시 살펴본다.
     if (!big.running) big.list = null;
+    vid.list = null;
+    if (tab === 'video' && !videoReady()) tab = 'big';
     render();
     dialog.showModal();
     load();
@@ -359,8 +445,8 @@
   // 설정 화면에서 돌아오면 권한 상태를 다시 확인한다.
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState !== 'visible' || !dialog?.open || !inApp()) return;
-    const before = status; refreshStatus();
-    if (before !== status) { blocked = false; render(); load(); }
+    const before = status + vid.status; refreshStatus();
+    if (before !== status + vid.status) { blocked = vid.blocked = false; render(); load(); }
   });
 
   window.PhotoSokCleanup = Object.freeze({ open, onPermission, onTrash });

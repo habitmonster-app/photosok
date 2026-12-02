@@ -971,3 +971,23 @@
 970|$1% smaller · fits in $2
 971|A little over the limit · limit $1
 972|fit after $1 tries
+973|Videos
+974|Allow video access
+975|To find big videos, we need to look through the videos in your gallery. It's used only here, and videos never leave your phone.
+976|Android always asks again before anything is deleted.
+977|Deleted videos go to the trash and can be restored within 30 days.
+978|Video size to find
+979|Looking through your videos…
+980|No big videos found.
+981|Tap the videos you want to delete. 'Shrink' makes a new, smaller copy at slightly lower quality and leaves the original as is.
+982|Tap the videos you want to delete.
+983|Shrink
+984|Couldn't open the video.
+985|Cancelled. No videos were deleted.
+986|Couldn't load your videos.
+987|$1 videos · $2
+988|Videos over $1 · biggest first
+989|Moved $1 videos to the trash. You can restore them within 30 days.
+990|Only some videos are allowed, so we search just those. To clean everything, choose 
+991|Choose videos to delete
+992|Move $1 videos to trash · $2
