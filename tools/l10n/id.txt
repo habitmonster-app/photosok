@@ -919,3 +919,55 @@
 918|byte
 919|Foto halaman untuk PDF
 920|Buat PDF $1 halaman
+921|Perkecil video
+922|Pas untuk batas chat, email, dan unggahan
+923|Tutup Perkecil video
+924|Chat & komunitas
+925|Lampiran email
+926|Lamaran & tugas
+927|Longgar · kualitas terbaik
+928|Memuat video…
+929|Perkecil agar muat di tujuan
+930|Pilih batas ukuran aplikasi chat, email, atau situs unggahan, lalu video dibuat ulang agar muat.
+931|Semua diproses di ponselmu. Video tidak diunggah ke mana pun.
+932|Jika batasnya longgar, resolusi tetap dan kualitas dibuat sebaik mungkin.
+933|Jika hasilnya melebihi batas, otomatis dicoba lagi (hingga 3 kali).
+934|Disimpan sebagai MP4, bisa dibuka di mana saja. Aslinya tetap utuh.
+935|Pilih video
+936|Ganti
+937|Mau dikirim ke mana?
+938|Masukkan batas lain
+939|MB atau kurang
+940|1–4.000 MB · 1 MB = 1.000.000 byte
+941|Hapus suara
+942|Tanpa suara, gambarnya jadi lebih bagus
+943|Bisa langsung dikirim. Untuk file lebih kecil, pilih batas yang lebih rendah.
+944|Tajam
+945|Kualitas standar
+946|Untuk layar kecil
+947|Resolusi tetap; hanya kualitas yang disesuaikan.
+948|Dibuat tanpa suara.
+949|Biarkan aplikasi terbuka selama proses. Video 1 menit butuh puluhan detik, tergantung ponsel.
+950|Biarkan aplikasi terbuka sampai selesai. Layar akan tetap menyala.
+951|tanpa suara
+952|Coba lagi dengan batas sedikit lebih rendah, atau hapus suaranya.
+953|Buat lagi dengan batas lain
+954|Kirim sekarang
+955|Masih diproses. Ketuk ‘Berhenti’ untuk keluar.
+956|Tidak bisa membuka pemilih video.
+957|Video ini tidak bisa dibuka. Pilih video lain.
+958|Video tidak bisa dibaca. Pilih video lain.
+959|File ini tidak berisi gambar. Pilih video lain.
+960|Dihentikan. Aslinya tetap utuh.
+961|Video tidak bisa dibuat. Biarkan aplikasi terbuka dan coba lagi.
+962|Tidak bisa membuka menu bagikan.
+963|Sudah di bawah $1
+964|Video $1 sulit muat di $2
+965|Akan terlalu buram. Pilih $1 atau lebih, atau hapus suara.
+966|Agar muat, ukuran gambar dikecilkan menjadi $1.
+967|Membuat jadi $1 atau kurang
+968|$1% · diproses
+969|$1% · satu kali lagi agar muat
+970|$1% lebih kecil · muat di $2
+971|Sedikit melebihi batas · batas $1
+972|pas setelah $1 kali coba

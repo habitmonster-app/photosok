@@ -919,3 +919,55 @@
 918|Byte
 919|Seitenfoto für das PDF
 920|PDF mit $1 Seiten erstellen
+921|Video verkleinern
+922|Passend für Chat-, E-Mail- und Upload-Limits
+923|Video verkleinern schließen
+924|Chats & Communitys
+925|E-Mail-Anhang
+926|Bewerbungen & Abgaben
+927|Großzügig · beste Qualität
+928|Video wird geladen…
+929|Passend zum Limit des Ziels verkleinern
+930|Wähle das Größenlimit der Chat-App, der E-Mail oder der Upload-Seite, und das Video wird so neu erstellt, dass es hineinpasst.
+931|Alles passiert auf deinem Handy. Das Video wird nirgendwo hochgeladen.
+932|Bei großzügigem Limit bleibt die Auflösung, und die Qualität wird so hoch wie möglich.
+933|Ist das Ergebnis über dem Limit, wird es automatisch neu versucht (bis zu 3-mal).
+934|Als MP4 gespeichert, öffnet sich überall. Das Original bleibt unverändert.
+935|Video auswählen
+936|Ändern
+937|Wohin schickst du es?
+938|Anderes Limit eingeben
+939|MB oder weniger
+940|1–4.000 MB · 1 MB = 1.000.000 Byte
+941|Ton entfernen
+942|Ohne Ton wird das Bild entsprechend besser
+943|Du kannst es so verschicken. Für eine kleinere Datei wähle ein niedrigeres Limit.
+944|Scharf
+945|Normale Qualität
+946|Für kleine Bildschirme
+947|Die Auflösung bleibt gleich; nur die Qualität wird angepasst.
+948|Wird ohne Ton erstellt.
+949|Lass die App geöffnet, solange sie arbeitet. Ein 1-Minuten-Video dauert je nach Handy einige Dutzend Sekunden.
+950|Lass die App geöffnet, bis es fertig ist. Der Bildschirm bleibt an.
+951|ohne Ton
+952|Versuch es mit einem etwas niedrigeren Limit oder ohne Ton noch einmal.
+953|Mit anderem Limit neu erstellen
+954|Jetzt senden
+955|Wird noch erstellt. Tippe auf „Stopp“, um abzubrechen.
+956|Die Videoauswahl konnte nicht geöffnet werden.
+957|Dieses Video lässt sich nicht öffnen. Bitte wähle ein anderes.
+958|Das Video konnte nicht gelesen werden. Bitte wähle ein anderes.
+959|Diese Datei enthält kein Bild. Bitte wähle ein anderes Video.
+960|Gestoppt. Das Original ist unverändert.
+961|Das Video konnte nicht erstellt werden. Lass die App geöffnet und versuch es erneut.
+962|Das Teilen-Menü konnte nicht geöffnet werden.
+963|Schon unter $1
+964|Ein $1 langes Video passt kaum in $2
+965|Es würde zu unscharf. Wähle $1 oder mehr oder entferne den Ton.
+966|Damit es ins Limit passt, wird das Bild auf $1 verkleinert.
+967|Wird auf $1 oder weniger gebracht
+968|$1 % · in Arbeit
+969|$1 % · noch ein Durchgang fürs Limit
+970|$1 % kleiner · passt in $2
+971|Etwas über dem Limit · Limit $1
+972|nach $1 Versuchen passend

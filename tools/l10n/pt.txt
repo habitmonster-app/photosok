@@ -919,3 +919,55 @@
 918|bytes
 919|Foto da página para o PDF
 920|Criar PDF de $1 páginas
+921|Reduzir vídeo
+922|Ajusta aos limites de chat, e-mail e envio
+923|Fechar Reduzir vídeo
+924|Chats e comunidades
+925|Anexo de e-mail
+926|Candidaturas e trabalhos
+927|Folgado · melhor qualidade
+928|Carregando vídeo…
+929|Reduza para caber onde você vai enviar
+930|Escolha o limite de tamanho do app de chat, do e-mail ou do site de envio, e o vídeo é refeito para caber nele.
+931|Tudo acontece no seu celular. O vídeo não é enviado para lugar nenhum.
+932|Com limite folgado, a resolução continua e a qualidade fica a melhor possível.
+933|Se o resultado passar do limite, ele tenta de novo sozinho (até 3 vezes).
+934|Salvo em MP4, abre em qualquer lugar. O original continua igual.
+935|Escolher um vídeo
+936|Trocar
+937|Para onde você vai enviar?
+938|Digitar outro limite
+939|MB ou menos
+940|1–4.000 MB · 1 MB = 1.000.000 bytes
+941|Tirar o som
+942|Sem som, a imagem fica bem melhor
+943|Você pode enviar assim mesmo. Para um arquivo menor, escolha um limite mais baixo.
+944|Nítido
+945|Qualidade padrão
+946|Para telas pequenas
+947|A resolução continua igual; só a qualidade é ajustada.
+948|Feito sem som.
+949|Deixe o app aberto enquanto ele trabalha. Um vídeo de 1 minuto leva algumas dezenas de segundos, dependendo do celular.
+950|Deixe o app aberto até terminar. A tela vai ficar ligada.
+951|sem som
+952|Tente de novo com um limite um pouco menor ou tire o som.
+953|Fazer de novo com outro limite
+954|Enviar agora
+955|Ainda trabalhando. Toque em “Parar” para sair.
+956|Não foi possível abrir o seletor de vídeos.
+957|Este vídeo não pode ser aberto. Escolha outro.
+958|Não foi possível ler o vídeo. Escolha outro.
+959|Este arquivo não tem imagem. Escolha outro vídeo.
+960|Parado. O original continua igual.
+961|Não foi possível fazer o vídeo. Deixe o app aberto e tente de novo.
+962|Não foi possível abrir o menu de compartilhar.
+963|Já tem menos de $1
+964|Um vídeo de $1 dificilmente cabe em $2
+965|Ficaria borrado demais. Escolha $1 ou mais, ou tire o som.
+966|Para caber no limite, a imagem é reduzida para $1.
+967|Fazendo com $1 ou menos
+968|$1% · processando
+969|$1% · mais uma passada para caber no limite
+970|$1% menor · cabe em $2
+971|Um pouco acima do limite · limite $1
+972|coube em $1 tentativas

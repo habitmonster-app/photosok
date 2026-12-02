@@ -919,3 +919,55 @@
 918|byte
 919|Ảnh trang cho PDF
 920|Tạo PDF $1 trang
+921|Giảm dung lượng video
+922|Vừa giới hạn chat, email và tải lên
+923|Đóng Giảm dung lượng video
+924|Chat & cộng đồng
+925|Đính kèm email
+926|Hồ sơ & nộp bài
+927|Thoải mái · ưu tiên chất lượng
+928|Đang tải video…
+929|Thu nhỏ vừa giới hạn nơi gửi
+930|Chọn giới hạn dung lượng của ứng dụng chat, email hoặc trang tải lên, video sẽ được làm lại để vừa.
+931|Mọi thứ xử lý trên điện thoại. Video không được tải lên đâu cả.
+932|Nếu giới hạn rộng, giữ nguyên độ phân giải và chất lượng tốt nhất có thể.
+933|Nếu kết quả vượt giới hạn, sẽ tự làm lại (tối đa 3 lần).
+934|Lưu dạng MP4 nên mở ở đâu cũng được. Bản gốc giữ nguyên.
+935|Chọn video
+936|Đổi
+937|Bạn sẽ gửi đến đâu?
+938|Nhập giới hạn khác
+939|MB trở xuống
+940|1–4.000 MB · 1 MB = 1.000.000 byte
+941|Bỏ âm thanh
+942|Không cần âm thanh thì hình sẽ đẹp hơn
+943|Bạn có thể gửi luôn. Muốn nhỏ hơn, hãy chọn giới hạn thấp hơn.
+944|Sắc nét
+945|Chất lượng thường
+946|Cho màn hình nhỏ
+947|Giữ nguyên độ phân giải; chỉ điều chỉnh chất lượng.
+948|Làm không có âm thanh.
+949|Hãy để ứng dụng mở khi đang xử lý. Video 1 phút mất khoảng vài chục giây, tùy điện thoại.
+950|Hãy để ứng dụng mở đến khi xong. Màn hình sẽ luôn sáng.
+951|không âm thanh
+952|Thử lại với giới hạn thấp hơn một chút hoặc bỏ âm thanh.
+953|Làm lại với giới hạn khác
+954|Gửi ngay
+955|Đang làm. Nhấn “Dừng” để thoát.
+956|Không mở được trình chọn video.
+957|Không mở được video này. Hãy chọn video khác.
+958|Không đọc được video. Hãy chọn video khác.
+959|Tệp này không có hình. Hãy chọn video khác.
+960|Đã dừng. Bản gốc giữ nguyên.
+961|Không làm được video. Hãy để ứng dụng mở và thử lại.
+962|Không mở được menu chia sẻ.
+963|Đã dưới $1
+964|Video dài $1 khó vừa $2
+965|Sẽ mờ đến mức khó nhìn. Hãy chọn $1 trở lên hoặc bỏ âm thanh.
+966|Để vừa giới hạn, khung hình được thu nhỏ còn $1.
+967|Đang làm còn $1 trở xuống
+968|$1% · đang xử lý
+969|$1% · làm thêm một lần để vừa giới hạn
+970|Nhỏ hơn $1% · vừa $2
+971|Hơi vượt giới hạn · giới hạn $1
+972|vừa sau $1 lần

@@ -94,6 +94,7 @@ class MainActivity : Activity() {
         const val TRASH = 43
         const val PERM = 44
         const val CAM_PERM = 45
+        const val PICK_VIDEO = 46
     }
 
     private lateinit var web: WebView
@@ -130,6 +131,8 @@ class MainActivity : Activity() {
     private val io = Executors.newSingleThreadExecutor()
     private val outFiles = HashMap<String, File>()
     private val pendingShared = ArrayList<JSONObject>()
+    /** 동영상 용량 줄이기 */
+    private val video by lazy { VideoShrink(this) { script -> web.evaluateJavascript(script, null) } }
 
     private val sharedDir by lazy { File(cacheDir, "shared").apply { mkdirs() } }
     private val outDir by lazy { File(cacheDir, "out").apply { mkdirs() } }
@@ -226,6 +229,7 @@ class MainActivity : Activity() {
     }
 
     override fun onDestroy() {
+        video.clear()
         adView?.destroy()
         nativeAd?.destroy()
         web.destroy()
@@ -334,6 +338,10 @@ class MainActivity : Activity() {
     @Deprecated("Activity result")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
+        if (requestCode == PICK_VIDEO) {
+            video.onPicked(if (resultCode == RESULT_OK) data?.data else null)
+            return
+        }
         if (requestCode == TRASH) {
             val ok = if (resultCode == RESULT_OK) "true" else "false"
             web.evaluateJavascript("window.PhotoSokCleanup && PhotoSokCleanup.onTrash($ok)", null)
@@ -366,6 +374,8 @@ class MainActivity : Activity() {
         }
         if (uris.isEmpty()) return
         intent.action = Intent.ACTION_MAIN
+        // 동영상을 공유받으면 동영상 용량 줄이기로 연다(첫 번째 동영상만).
+        uris.firstOrNull { (contentResolver.getType(it) ?: "").startsWith("video/") }?.let { video.receiveShared(it); return }
         io.execute {
             val received = ArrayList<JSONObject>()
             sharedDir.listFiles()?.forEach { it.delete() }
@@ -849,6 +859,38 @@ class MainActivity : Activity() {
         fun showAdPrivacy() {
             runOnUiThread { UserMessagingPlatform.showPrivacyOptionsForm(this@MainActivity) { _ -> } }
         }
+
+        // ---- 동영상 용량 줄이기 (VideoShrink.kt) ----
+        @JavascriptInterface
+        fun videoPick(): String {
+            runOnUiThread {
+                try { startActivityForResult(video.pickIntent(photoPickerAvailable()), PICK_VIDEO) }
+                catch (e: Exception) {
+                    try { startActivityForResult(video.pickIntent(false), PICK_VIDEO) } catch (_: Exception) { video.onPicked(null) }
+                }
+            }
+            return "asked"
+        }
+
+        @JavascriptInterface
+        fun videoEncode(spec: String): String = video.encode(spec)
+
+        @JavascriptInterface
+        fun videoCancel() { runOnUiThread { video.cancel() } }
+
+        @JavascriptInterface
+        fun videoSave(): String = video.save(
+            tr("갤러리의 '사진집사' 앨범", "the '사진집사' album in Gallery"),
+            tr("저장하지 못했어요. 저장 공간을 확인하고 다시 시도해주세요.", "Couldn't save. Check your storage space and try again."))
+
+        @JavascriptInterface
+        fun videoShare(): String = video.share(tr("보낼 곳 고르기", "Send to"), tr("공유 창을 열지 못했어요.", "Couldn't open the share menu."))
+
+        @JavascriptInterface
+        fun videoTakeShared(): String = video.takeShared()
+
+        @JavascriptInterface
+        fun videoClear() { runOnUiThread { video.clear() } }
 
         // ---- 공간 확보 ----
         @JavascriptInterface

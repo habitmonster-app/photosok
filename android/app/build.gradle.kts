@@ -33,7 +33,7 @@ android {
         targetSdk = 36
         // CI 빌드 번호를 버전으로: 덮어 설치 가능
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-        versionName = "1.32." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+        versionName = "1.33." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
     }
 
     signingConfigs {
@@ -92,4 +92,8 @@ dependencies {
     implementation("com.google.android.ump:user-messaging-platform:3.1.0")
     // 앱 안에서 별점·리뷰 요청(구글 플레이 공식)
     implementation("com.google.android.play:review:2.0.2")
+    // 동영상 용량 줄이기: 휴대폰 안에서 MP4(H.264+AAC)로 다시 만들기
+    implementation("androidx.media3:media3-transformer:1.6.1")
+    implementation("androidx.media3:media3-effect:1.6.1")
+    implementation("androidx.media3:media3-common:1.6.1")
 }
