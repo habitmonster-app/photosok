@@ -971,3 +971,23 @@
 970|$1% más pequeño · cabe en $2
 971|Un poco por encima del límite · límite $1
 972|ajustado en $1 intentos
+973|Videos
+974|Permitir acceso a videos
+975|Para encontrar videos grandes, necesitamos revisar los videos de tu galería. Solo se usa aquí y los videos nunca salen de tu teléfono.
+976|Android siempre vuelve a preguntar antes de borrar algo.
+977|Los videos borrados van a la papelera y se pueden recuperar en 30 días.
+978|Tamaño de video a buscar
+979|Revisando tus videos…
+980|No hay videos grandes.
+981|Toca los videos que quieras borrar. «Reducir» crea una copia nueva más pequeña con un poco menos de calidad y deja el original como está.
+982|Toca los videos que quieras borrar.
+983|Reducir
+984|No se pudo abrir el video.
+985|Cancelado. No se borró ningún video.
+986|No se pudieron cargar tus videos.
+987|$1 videos · $2
+988|Videos de más de $1 · de mayor a menor
+989|Se movieron $1 videos a la papelera. Puedes recuperarlos en 30 días.
+990|Solo se permiten algunos videos, así que buscamos solo entre ellos. Para limpiar todo, elige
+991|Elige los videos que quieres borrar
+992|Mover $1 videos a la papelera · $2

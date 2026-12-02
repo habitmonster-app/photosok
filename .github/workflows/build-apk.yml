@@ -32,6 +32,14 @@ jobs:
           ./gradlew :app:assembleDebug --no-daemon
 
       # 플레이스토어용 앱 번들(.aab): 깃허브 비밀값 UPLOAD_KEY("비밀번호:키파일base64")가 있을 때만 만든다. 실제 광고 ID가 들어간다.
+      # 코드 줄이기(R8)가 만든 오류 추적용 파일을 빌드 결과물로 남긴다.
+      - name: 매핑 파일 남기기
+        uses: actions/upload-artifact@v4
+        with:
+          name: mapping-debug-${{ github.run_number }}
+          path: android/app/build/outputs/mapping/debug/mapping.txt
+          if-no-files-found: error
+
       - name: 플레이스토어용 앱 번들 만들기
         if: github.event_name != 'pull_request'
         id: aab
@@ -45,6 +53,8 @@ jobs:
           export UPLOAD_STORE_PASSWORD="${UPLOAD_KEY%%:*}" UPLOAD_KEY_PASSWORD="${UPLOAD_KEY%%:*}"
           ./gradlew :app:bundleRelease --no-daemon
           cp app/build/outputs/bundle/release/app-release.aab ../sajinjipsa.aab
+          # 오류 추적용 파일. 앱 번들 안에도 들어 있어 플레이 콘솔이 알아서 읽지만, 따로 올려야 할 때를 위해 같이 둔다.
+          cp app/build/outputs/mapping/release/mapping.txt ../sajinjipsa-mapping.txt
           rm -f "$RUNNER_TEMP/upload.jks"
           echo "made=1" >> "$GITHUB_OUTPUT"
 
@@ -54,8 +64,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           cp android/app/build/outputs/apk/debug/app-debug.apk photosok.apk
-          FILES="photosok.apk"; [ -f sajinjipsa.aab ] && FILES="$FILES sajinjipsa.aab"
+          FILES="photosok.apk"; [ -f sajinjipsa.aab ] && FILES="$FILES sajinjipsa.aab"; [ -f sajinjipsa-mapping.txt ] && FILES="$FILES sajinjipsa-mapping.txt"
           gh release create "build-${{ github.run_number }}" $FILES \
             --title "사진집사 빌드 ${{ github.run_number }}" \
-            --notes "photosok.apk: 휴대폰에 바로 설치하는 테스트용(테스트 광고). sajinjipsa.aab: 플레이 콘솔에 올리는 출시용(실제 광고). 커밋 ${{ github.sha }}" \
+            --notes "photosok.apk: 휴대폰에 바로 설치하는 테스트용(테스트 광고). sajinjipsa.aab: 플레이 콘솔에 올리는 출시용(실제 광고, 오류 추적용 매핑 파일 포함). sajinjipsa-mapping.txt: 같은 매핑 파일(따로 올릴 때만). 커밋 ${{ github.sha }}" \
             --latest
+
+      - name: 출시용 매핑 파일도 빌드 결과물로 남기기
+        if: steps.aab.outputs.made == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: mapping-release-${{ github.run_number }}
+          path: sajinjipsa-mapping.txt

@@ -971,3 +971,23 @@
 970|Nhỏ hơn $1% · vừa $2
 971|Hơi vượt giới hạn · giới hạn $1
 972|vừa sau $1 lần
+973|Video lớn
+974|Cho phép truy cập video
+975|Để tìm video lớn, chúng tôi cần xem các video trong thư viện. Chỉ dùng cho tính năng này, video không bao giờ rời khỏi điện thoại.
+976|Android luôn hỏi lại trước khi xóa.
+977|Video đã xóa sẽ vào thùng rác và có thể khôi phục trong 30 ngày.
+978|Kích thước video cần tìm
+979|Đang xem video của bạn…
+980|Không có video lớn.
+981|Chạm vào video muốn xóa. 'Thu nhỏ' tạo một bản sao mới nhỏ hơn với chất lượng thấp hơn một chút, bản gốc vẫn giữ nguyên.
+982|Chạm vào video muốn xóa.
+983|Thu nhỏ
+984|Không mở được video.
+985|Đã hủy. Không video nào bị xóa.
+986|Không tải được video.
+987|$1 video · $2
+988|Video trên $1 · lớn nhất trước
+989|Đã chuyển $1 video vào thùng rác. Bạn có thể khôi phục trong 30 ngày.
+990|Chỉ một số video được cho phép nên chúng tôi chỉ tìm trong đó. Để dọn dẹp tất cả, hãy chọn
+991|Hãy chọn video muốn xóa
+992|Chuyển $1 video vào thùng rác · $2

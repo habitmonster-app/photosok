@@ -445,8 +445,8 @@ class MainActivity : Activity() {
     private fun cleanupSupported() = Build.VERSION.SDK_INT >= 30
 
     private fun mediaPermissions(): Array<String> = when {
-        Build.VERSION.SDK_INT >= 34 -> arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED)
-        Build.VERSION.SDK_INT >= 33 -> arrayOf(Manifest.permission.READ_MEDIA_IMAGES)
+        Build.VERSION.SDK_INT >= 34 -> arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VIDEO, Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED)
+        Build.VERSION.SDK_INT >= 33 -> arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VIDEO)
         else -> arrayOf(Manifest.permission.READ_EXTERNAL_STORAGE)
     }
 
@@ -455,6 +455,15 @@ class MainActivity : Activity() {
     private fun mediaStatus(): String = when {
         !cleanupSupported() -> "unsupported"
         Build.VERSION.SDK_INT >= 33 && granted(Manifest.permission.READ_MEDIA_IMAGES) -> "granted"
+        Build.VERSION.SDK_INT < 33 && granted(Manifest.permission.READ_EXTERNAL_STORAGE) -> "granted"
+        Build.VERSION.SDK_INT >= 34 && granted(Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED) -> "partial"
+        else -> "denied"
+    }
+
+    /** 큰 동영상 탭용. 사진만 허용했던 사람은 동영상 권한을 따로 다시 묻는다(사진·동영상이 한 창에 같이 나온다). */
+    private fun videoStatus(): String = when {
+        !cleanupSupported() -> "unsupported"
+        Build.VERSION.SDK_INT >= 33 && granted(Manifest.permission.READ_MEDIA_VIDEO) -> "granted"
         Build.VERSION.SDK_INT < 33 && granted(Manifest.permission.READ_EXTERNAL_STORAGE) -> "granted"
         Build.VERSION.SDK_INT >= 34 && granted(Manifest.permission.READ_MEDIA_VISUAL_USER_SELECTED) -> "partial"
         else -> "denied"
@@ -473,18 +482,34 @@ class MainActivity : Activity() {
         val status = mediaStatus()
         // 거절했고 다시 물을 수도 없으면 설정 화면으로 안내한다.
         val blocked = status == "denied" && !shouldShowRequestPermissionRationale(mediaPermissions()[0])
-        web.evaluateJavascript("window.PhotoSokCleanup && PhotoSokCleanup.onPermission('$status', $blocked)", null)
+        val vstatus = videoStatus()
+        val vperm = if (Build.VERSION.SDK_INT >= 33) Manifest.permission.READ_MEDIA_VIDEO else mediaPermissions()[0]
+        val vblocked = vstatus == "denied" && !shouldShowRequestPermissionRationale(vperm)
+        web.evaluateJavascript("window.PhotoSokCleanup && PhotoSokCleanup.onPermission('$status', $blocked, '$vstatus', $vblocked)", null)
     }
 
     private val imagesUri: Uri get() = MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+    private val videosUri: Uri get() = MediaStore.Video.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
 
-    /** /media/list/big/<최소바이트>.json, /media/list/recent/<개수>.json, /media/thumb/<id>/<px>, /media/full/<id> */
+    /** /media/list/big/<최소바이트>.json, /media/list/recent/<개수>.json, /media/thumb/<id>/<px>, /media/full/<id>,
+     *  동영상: /media/vlist/<최소바이트>.json, /media/vthumb/<id>/<px> */
     private inner class MediaFiles : WebViewAssetLoader.PathHandler {
         override fun handle(path: String): WebResourceResponse? {
-            if (mediaStatus().let { it != "granted" && it != "partial" }) return WebResourceResponse("text/plain", "utf-8", 403, "Forbidden", null, null)
             val parts = path.substringBefore('?').split('/')
+            val isVideo = parts.getOrNull(0)?.startsWith("v") == true
+            if ((if (isVideo) videoStatus() else mediaStatus()).let { it != "granted" && it != "partial" }) return WebResourceResponse("text/plain", "utf-8", 403, "Forbidden", null, null)
             return try {
                 when (parts.getOrNull(0)) {
+                    "vlist" -> {
+                        val min = parts.getOrNull(1)?.substringBefore(".json")?.toLongOrNull() ?: 0L
+                        WebResourceResponse("application/json", "utf-8", ByteArrayInputStream(listVideos(min).toString().toByteArray()))
+                    }
+                    "vthumb" -> {
+                        val id = parts[1].toLong(); val px = (parts.getOrNull(2)?.toIntOrNull() ?: 160).coerceIn(32, 512)
+                        val bmp = contentResolver.loadThumbnail(android.content.ContentUris.withAppendedId(videosUri, id), Size(px, px), null)
+                        val out = ByteArrayOutputStream(); bmp.compress(Bitmap.CompressFormat.JPEG, 85, out); bmp.recycle()
+                        WebResourceResponse("image/jpeg", null, ByteArrayInputStream(out.toByteArray()))
+                    }
                     "list" -> {
                         val mode = parts.getOrNull(1) ?: "big"
                         val n = parts.getOrNull(2)?.substringBefore(".json")?.toLongOrNull() ?: 0L
@@ -525,6 +550,22 @@ class MainActivity : Activity() {
                 list.put(JSONObject().put("id", c.getLong(0)).put("size", c.getLong(1)).put("w", c.getInt(2)).put("h", c.getInt(3))
                     .put("date", taken).put("mime", c.getString(6) ?: "").put("name", c.getString(7) ?: "")
                     .put("path", c.getString(8) ?: "").put("album", c.getString(9) ?: "").put("mine", c.getString(10) == packageName))
+            }
+        }
+        return list
+    }
+
+    /** 큰 동영상: 용량 큰 순서로 최대 1,000개. */
+    private fun listVideos(min: Long): JSONArray {
+        val cols = arrayOf(MediaStore.Video.Media._ID, MediaStore.Video.Media.SIZE, MediaStore.Video.Media.WIDTH, MediaStore.Video.Media.HEIGHT,
+            MediaStore.Video.Media.DURATION, MediaStore.Video.Media.DATE_TAKEN, MediaStore.Video.Media.DATE_MODIFIED,
+            MediaStore.Video.Media.DISPLAY_NAME, MediaStore.Video.Media.OWNER_PACKAGE_NAME)
+        val list = JSONArray()
+        contentResolver.query(videosUri, cols, "${MediaStore.Video.Media.SIZE} >= ?", arrayOf(min.toString()), "${MediaStore.Video.Media.SIZE} DESC")?.use { c ->
+            while (c.moveToNext() && list.length() < 1000) {
+                val taken = c.getLong(5).takeIf { it > 0 } ?: (c.getLong(6) * 1000)
+                list.put(JSONObject().put("id", c.getLong(0)).put("size", c.getLong(1)).put("w", c.getInt(2)).put("h", c.getInt(3))
+                    .put("duration", c.getLong(4)).put("date", taken).put("name", c.getString(7) ?: "").put("mine", c.getString(8) == packageName))
             }
         }
         return list
@@ -897,6 +938,18 @@ class MainActivity : Activity() {
         fun mediaStatus(): String = this@MainActivity.mediaStatus()
 
         @JavascriptInterface
+        fun videoStatus(): String = this@MainActivity.videoStatus()
+
+        /** 공간 확보 → 큰 동영상에서 고른 동영상을 '동영상 용량 줄이기' 화면으로 보낸다. */
+        @JavascriptInterface
+        fun videoShrinkFromGallery(id: String): String = try {
+            if (videoStatus().let { it != "granted" && it != "partial" }) throw IllegalStateException("denied")
+            val uri = android.content.ContentUris.withAppendedId(videosUri, id.toLong())
+            runOnUiThread { video.onPicked(uri) }
+            "ok"
+        } catch (e: Exception) { "failed" }
+
+        @JavascriptInterface
         fun requestMedia() {
             runOnUiThread {
                 if (!cleanupSupported()) web.evaluateJavascript("window.PhotoSokCleanup && PhotoSokCleanup.onPermission('unsupported', false)", null)
@@ -924,10 +977,16 @@ class MainActivity : Activity() {
 
         /** 사진들을 휴지통으로 보낸다. 안드로이드가 확인 창을 띄우고, 결과는 PhotoSokCleanup.onTrash 로 온다. */
         @JavascriptInterface
-        fun trash(idsJson: String): String = try {
+        fun trash(idsJson: String): String = trashMedia(idsJson, imagesUri)
+
+        /** 동영상을 휴지통으로. 확인 창과 결과는 사진과 같다. */
+        @JavascriptInterface
+        fun trashVideos(idsJson: String): String = trashMedia(idsJson, videosUri)
+
+        private fun trashMedia(idsJson: String, base: Uri): String = try {
             if (!cleanupSupported()) throw IllegalStateException("old")
             val ids = JSONArray(idsJson)
-            val uris = (0 until ids.length()).map { android.content.ContentUris.withAppendedId(imagesUri, ids.getLong(it)) }
+            val uris = (0 until ids.length()).map { android.content.ContentUris.withAppendedId(base, ids.getLong(it)) }
             if (uris.isEmpty()) throw IllegalStateException("empty")
             val pi = MediaStore.createTrashRequest(contentResolver, uris, true)
             runOnUiThread { startIntentSenderForResult(pi.intentSender, TRASH, null, 0, 0, 0) }
