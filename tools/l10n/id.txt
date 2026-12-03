@@ -991,3 +991,53 @@
 990|Hanya sebagian video yang diizinkan, jadi kami mencari di situ saja. Untuk merapikan semua, pilih
 991|Pilih video yang ingin dihapus
 992|Pindahkan $1 video ke sampah · $2
+993|JPG · PNG · WebP · maks. 50 sekaligus
+994|Tangkapan layar · buram · foto & video besar
+995|Mengecilkan foto besar
+996|Tangkapan layar
+997|Buram
+998|Tangkapan layar yang dicari
+999|Semua tangkapan layar
+1000|Lebih dari sebulan
+1001|Lebih dari setahun
+1002|Mencari tangkapan layar…
+1003|Semua tangkapan layar · terlama dulu
+1004|Lebih dari sebulan · terlama dulu
+1005|Lebih dari setahun · terlama dulu
+1006|Tidak ada tangkapan layar di rentang ini.
+1007|Tidak ada tangkapan layar.
+1008|Hanya tangkapan layar yang ditampilkan. Ketuk yang ingin dihapus.
+1009|Pilih tangkapan layar untuk dihapus
+1010|Tingkat buram
+1011|Hanya yang sangat buram
+1012|Juga yang sedikit buram
+1013|Cari foto buram
+1014|Tidak ada foto yang sangat buram. Coba 'Juga yang sedikit buram'.
+1015|Tidak ada foto buram.
+1016|Foto paling buram tampil duluan. Ini tebakan otomatis dan bisa salah, jadi ketuk hanya yang ingin dihapus.
+1017|Pilih foto untuk dihapus
+1018|Lihat riwayat pembersihan
+1019|Riwayat pembersihan
+1020|Tutup riwayat
+1021|Belum ada riwayat
+1022|Saat Anda menyimpan foto yang dikecilkan atau membersihkan dengan Kosongkan ruang, ruang yang dikosongkan terkumpul di sini.
+1023|Ruang yang sudah dikosongkan
+1024|Dari mana asalnya
+1025|Terbaru
+1026|Foto dikecilkan & disimpan
+1027|Video besar dibersihkan
+1028|Tangkapan layar dibersihkan
+1029|Foto buram dibersihkan
+1030|Foto duplikat dibersihkan
+1031|Foto mirip dibersihkan
+1032|Sebelumnya
+1033|Riwayat ini hanya ada di ponsel ini. Akan terhapus jika aplikasi dihapus.
+1034|Buka Kosongkan ruang
+1035|Anda bisa menambahkan hingga 50 sekaligus.
+1036|Anda bisa menambahkan hingga 50 sekaligus. Gunakan PDF dengan halaman lebih sedikit.
+1037|Kami mencari foto yang tidak fokus atau goyang di antara $1 foto terbaru Anda, tanpa tangkapan layar dan foto yang terlalu gelap.
+1038|Memeriksa $1 / $2…
+1039|Total $1 sudah dikosongkan
+1040|Bulan ini $1 · $2 kali
+1041|$1 · $2 video
+1042|Semua ruang yang Anda kosongkan dengan mengecilkan dan membersihkan.

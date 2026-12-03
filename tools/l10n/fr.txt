@@ -991,3 +991,53 @@
 990|Seules certaines vidéos sont autorisées, nous cherchons donc parmi elles. Pour tout trier, choisissez
 991|Choisissez les vidéos à supprimer
 992|Mettre $1 vidéos à la corbeille · $2
+993|JPG · PNG · WebP · jusqu'à 50 à la fois
+994|Captures · floues · grandes photos et vidéos
+995|Réduire les grandes photos
+996|Captures
+997|Floues
+998|Captures à chercher
+999|Toutes les captures
+1000|De plus d'un mois
+1001|De plus d'un an
+1002|Recherche des captures…
+1003|Toutes les captures · plus anciennes d'abord
+1004|De plus d'un mois · plus anciennes d'abord
+1005|De plus d'un an · plus anciennes d'abord
+1006|Aucune capture sur cette période.
+1007|Aucune capture trouvée.
+1008|Seules les captures d'écran sont affichées. Touchez celles à supprimer.
+1009|Choisissez les captures à supprimer
+1010|Niveau de flou
+1011|Très floues seulement
+1012|Légèrement floues aussi
+1013|Trouver les photos floues
+1014|Aucune photo très floue. Essayez « Légèrement floues aussi ».
+1015|Aucune photo floue.
+1016|Les plus floues apparaissent en premier. La détection est automatique et peut se tromper : touchez seulement celles à supprimer.
+1017|Choisissez les photos à supprimer
+1018|Voir l'historique
+1019|Historique de nettoyage
+1020|Fermer l'historique
+1021|Pas encore d'historique
+1022|Quand vous enregistrez des photos réduites ou nettoyez avec Libérer de l'espace, l'espace libéré s'additionne ici.
+1023|Espace libéré jusqu'ici
+1024|D'où ça vient
+1025|Récent
+1026|Photos réduites et enregistrées
+1027|Grandes vidéos nettoyées
+1028|Captures nettoyées
+1029|Photos floues nettoyées
+1030|Doublons nettoyés
+1031|Photos similaires nettoyées
+1032|Avant
+1033|Cet historique reste uniquement sur ce téléphone. Il est supprimé avec l'app.
+1034|Aller à Libérer de l'espace
+1035|Vous pouvez ajouter jusqu'à 50 à la fois.
+1036|Vous pouvez ajouter jusqu'à 50 à la fois. Utilisez un PDF avec moins de pages.
+1037|Nous cherchons les photos floues ou bougées parmi vos $1 dernières photos, sans les captures ni les photos très sombres.
+1038|Vérification $1 / $2…
+1039|$1 libérés au total jusqu'ici
+1040|Ce mois-ci $1 · $2 nettoyages
+1041|$1 · $2 vidéos
+1042|Tout l'espace libéré en réduisant et en nettoyant.

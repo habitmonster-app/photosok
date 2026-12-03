@@ -130,22 +130,22 @@ final class Ads: NSObject, BannerViewDelegate, NativeAdLoaderDelegate, FullScree
             loadNative()
             return
         }
-        // 광고 카드를 띄우지 않은 저장 때만 별점 요청을 생각한다(둘이 겹치지 않게).
-        maybeAskReview(saves: saves)
     }
 
-    /// 별점 요청: 애플 공식 앱 안 별점 창. 저장을 3번 이상 해 본 뒤, 저장이 끝난 순간에만.
-    /// 한 번 물으면 90일 동안 다시 묻지 않고, 모두 합쳐 3번까지만(애플도 1년에 3번까지만 띄움).
-    private func maybeAskReview(saves: Int) {
+    /// 별점 요청(1.34부터): 애플 공식 앱 안 별점 창. 정리가 눈에 띄게 성공한 직후에만 웹 화면이 부른다
+    /// (여러 장을 줄여 5MB 이상 아꼈을 때 등). 그 순간에는 광고 카드를 띄우지 않는다.
+    /// 한 번 물으면 90일 동안 다시 묻지 않고, 모두 합쳐 3번까지만(애플도 1년에 3번까지만 띄움). 물었으면 true.
+    func askReview() -> Bool {
         let defaults = UserDefaults.standard
         let now = Date().timeIntervalSince1970
         let asks = defaults.integer(forKey: "reviewAsks")
-        if saves < 3 || asks >= 3 || now - defaults.double(forKey: "reviewAskedAt") < 90 * 86_400 { return }
-        guard let scene = host?.view.window?.windowScene, host?.presentedViewController == nil else { return }
+        if asks >= 3 || now - defaults.double(forKey: "reviewAskedAt") < 90 * 86_400 { return false }
+        guard let scene = host?.view.window?.windowScene, host?.presentedViewController == nil else { return false }
         defaults.set(asks + 1, forKey: "reviewAsks")
         defaults.set(now, forKey: "reviewAskedAt")
         // requestReview 는 메인 스레드 전용(@MainActor)이라 메인 작업으로 넘겨서 부른다.
         Task { @MainActor in AppStore.requestReview(in: scene) }
+        return true
     }
 
     // ---- 보상형: 끝까지 보면 24시간 광고 없이. 결과는 PhotoSokAds.onReward(만료 시각, 결과) ----

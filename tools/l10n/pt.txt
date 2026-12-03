@@ -991,3 +991,53 @@
 990|Só alguns vídeos estão liberados, então procuramos apenas neles. Para limpar tudo, escolha
 991|Escolha os vídeos para apagar
 992|Mover $1 vídeos para a lixeira · $2
+993|JPG · PNG · WebP · até 50 de uma vez
+994|Capturas · borradas · fotos e vídeos grandes
+995|Reduzir fotos grandes
+996|Capturas
+997|Borradas
+998|Capturas a procurar
+999|Todas as capturas
+1000|Com mais de um mês
+1001|Com mais de um ano
+1002|Procurando capturas…
+1003|Todas as capturas · mais antigas primeiro
+1004|Com mais de um mês · mais antigas primeiro
+1005|Com mais de um ano · mais antigas primeiro
+1006|Não há capturas neste período.
+1007|Nenhuma captura encontrada.
+1008|Aqui só há capturas de tela. Toque nas que quer apagar.
+1009|Escolha capturas para apagar
+1010|Nível de desfoque
+1011|Só muito borradas
+1012|Também pouco borradas
+1013|Procurar fotos borradas
+1014|Não há fotos muito borradas. Experimente “Também pouco borradas”.
+1015|Nenhuma foto borrada.
+1016|As mais borradas aparecem primeiro. É uma detecção automática e pode errar, então toque só nas que quer apagar.
+1017|Escolha fotos para apagar
+1018|Ver histórico de limpeza
+1019|Histórico de limpeza
+1020|Fechar histórico
+1021|Ainda não há histórico
+1022|Quando você salva fotos reduzidas ou limpa com Liberar espaço, o espaço liberado se soma aqui.
+1023|Espaço liberado até agora
+1024|De onde veio
+1025|Recentes
+1026|Fotos reduzidas e salvas
+1027|Vídeos grandes limpos
+1028|Capturas limpas
+1029|Fotos borradas limpas
+1030|Duplicadas limpas
+1031|Fotos parecidas limpas
+1032|Anteriores
+1033|Este histórico fica só neste celular. Ele é apagado se você excluir o app.
+1034|Ir para Liberar espaço
+1035|Você pode adicionar até 50 de uma vez.
+1036|Você pode adicionar até 50 de uma vez. Use um PDF com menos páginas.
+1037|Procuramos fotos fora de foco ou tremidas entre suas últimas $1 fotos, sem contar capturas e fotos muito escuras.
+1038|Verificando $1 / $2…
+1039|Você já liberou $1 no total
+1040|Este mês $1 · $2 limpezas
+1041|$1 · $2 vídeos
+1042|Todo o espaço que você liberou ao reduzir e limpar.

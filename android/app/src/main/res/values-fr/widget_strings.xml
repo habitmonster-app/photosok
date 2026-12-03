@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">Espace libre</string>
+    <string name="widget_name">Espace libre · Photo Butler</string>
+    <string name="widget_of_total">sur %1$s</string>
+    <string name="widget_freed">%1$s libérés avec Photo Butler</string>
+    <string name="widget_tap">Touchez pour libérer de l\'espace</string>
+    <string name="widget_desc">Voyez l\'espace de stockage restant. Touchez pour libérer de l\'espace.</string>
+</resources>

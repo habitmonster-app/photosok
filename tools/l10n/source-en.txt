@@ -991,3 +991,53 @@
 990|Only some videos are allowed, so we search just those. To clean everything, choose 
 991|Choose videos to delete
 992|Move $1 videos to trash · $2
+993|JPG · PNG · WebP · up to 50 at once
+994|Screenshots · blurry · big photos & videos
+995|Shrinking big photos
+996|Screenshots
+997|Blurry
+998|Screenshots to find
+999|All screenshots
+1000|Over a month old
+1001|Over a year old
+1002|Looking for screenshots…
+1003|All screenshots · oldest first
+1004|Over a month old · oldest first
+1005|Over a year old · oldest first
+1006|No screenshots in this range.
+1007|No screenshots found.
+1008|Only screen captures are shown here. Tap the screenshots you want to delete.
+1009|Choose screenshots to delete
+1010|How blurry
+1011|Very blurry only
+1012|Slightly blurry too
+1013|Find blurry photos
+1014|No very blurry photos. Try 'Slightly blurry too'.
+1015|No blurry photos found.
+1016|The blurriest photos come first. This is an automatic guess and can be wrong, so tap only the ones you want to delete.
+1017|Choose photos to delete
+1018|See cleanup history
+1019|Cleanup history
+1020|Close cleanup history
+1021|No history yet
+1022|When you save shrunk photos or clean up with Free up space, the space you free adds up here.
+1023|Space freed so far
+1024|Where it came from
+1025|Recent
+1026|Shrunk & saved photos
+1027|Big videos cleaned up
+1028|Screenshots cleaned up
+1029|Blurry photos cleaned up
+1030|Duplicates cleaned up
+1031|Similar photos cleaned up
+1032|Earlier
+1033|This history stays on this phone only. It's removed if you delete the app.
+1034|Go to Free up space
+1035|You can add up to 50 at once.
+1036|You can add up to 50 at once. Please use a PDF with fewer pages.
+1037|We look for out-of-focus or shaky photos among your latest $1 photos, skipping screenshots and very dark photos.
+1038|Checking $1 / $2…
+1039|$1 freed in total so far
+1040|This month $1 · $2 cleanups
+1041|$1 · $2 videos
+1042|All the space you freed by shrinking and cleaning up.

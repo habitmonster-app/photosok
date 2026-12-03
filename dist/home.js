@@ -123,7 +123,7 @@
   });
 
   // ---- 큰 숫자 결과 카드 ----
-  const fmt = bytes => bytes >= 1e6 ? (bytes / 1e6).toFixed(bytes >= 1e7 ? 0 : 1) + 'MB' : Math.max(1, Math.round(bytes / 1e3)) + 'KB';
+  const fmt = bytes => bytes >= 1e9 ? (bytes / 1e9).toFixed(1).replace(/\.0$/, '') + 'GB' : bytes >= 1e6 ? (bytes / 1e6).toFixed(bytes >= 1e7 ? 0 : 1) + 'MB' : Math.max(1, Math.round(bytes / 1e3)) + 'KB';
   let lastHero = '';
   function setHero(label, valueHtml, ratio, caption) {
     // 같은 내용이면 다시 그리지 않는다 (화면 번역과 서로 고쳐 쓰는 일을 막음)
@@ -167,7 +167,7 @@
     let saved = 0;
     try { saved = Number(localStorage.getItem('photosok-saved-total')) || 0; } catch (_) {}
     if (s.mode !== 'pdf' && saved >= 1000) {
-      setHero('지금까지 줄인 용량', `<b>${fmt(saved)}</b>`, null, '줄여서 저장한 사진들의 줄어든 용량 합계예요.');
+      setHero('지금까지 비운 용량', `<b>${fmt(saved)}</b>`, null, '사진을 줄이고 정리해서 비운 용량을 모두 더했어요.');
       return;
     }
     setHero(s.mode === 'pdf' ? 'PDF로 모으기' : '사진 · PDF 용량 줄이기', '넣으면 <b>바로 가볍게</b>', null,

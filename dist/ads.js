@@ -14,6 +14,8 @@
     clearTimeout(timer);
     timer = setTimeout(() => { try { bridge.adBreak(window.PhotoSokLang ? window.PhotoSokLang.t(lastWhere) : lastWhere); } catch (_) {} }, 1500);
   }
+  // 별점 창을 띄운 순간에는 기다리던 "저장했어요" 광고 카드를 띄우지 않는다.
+  function hold() { clearTimeout(timer); }
   // ---- 보상형: 광고 한 편 보고 24시간 광고 없이 ----
   const until = () => { try { return Number(bridge.adFreeUntil()) || 0; } catch (_) { return 0; } };
   function timeText(ms) {
@@ -37,7 +39,7 @@
     else if (result === 'failed') toast('광고를 열지 못했어요. 잠시 뒤 다시 시도해주세요.', true);
     syncReward();
   }
-  window.PhotoSokAds = Object.freeze({ afterSave, onReward });
+  window.PhotoSokAds = Object.freeze({ afterSave, onReward, hold });
   if (has('showRewarded')) {
     const card = document.createElement('button');
     card.type = 'button'; card.id = 'adFreeCard'; card.className = 'ad-free';

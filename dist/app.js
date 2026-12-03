@@ -103,13 +103,15 @@ async function editItem(item){
  finally{state.busy=false;state.controller=null;render();}
 }
 function restoreItem(item){if(state.busy||!item.editBackup)return;URL.revokeObjectURL(item.url);Object.assign(item,item.editBackup);delete item.editBackup;delete item.retouched;delete item.masked;delete item.whiteBg;delete item.bgColor;delete item.sharpened;delete item.textBase;delete item.textSpec;delete item.decoBase;delete item.decoSpec;touchItem(item);render();toast('보정 전 페이지로 돌아왔어요.');}
+// 한 번에 담을 수 있는 수: PDF로 모으기는 20페이지, 사진 작업(여러 장 한 번에 줄이기 등)은 50장(1.34부터).
+function maxItems(){return state.mode==='pdf'?20:50;}
 async function addFiles(files){
  if(state.busy)return;let skipped=0,added=0;const startLen=state.items.length;const problems=[];
  state.busy=true;state.importing=true;state.controller=new AbortController();const signal=state.controller.signal;$('progress').value=0;$('progressText').textContent='파일을 준비하고 있어요.';render();
  const list=Array.from(files);
  try{for(let at=0;at<list.length;at++){
   if(signal.aborted)break;let file=list[at];
-  if(state.items.length>=20){skipped++;continue;}
+  if(state.items.length>=maxItems()){skipped++;continue;}
   if(file.size>40000000){problems.push('40MB를 넘는 파일은 제외했어요.');continue;}
   if(!file.size){problems.push('빈 파일은 제외했어요.');continue;}
   const existing=[...new Set(state.items.map(i=>i.originalFile||i.file))].reduce((n,f)=>n+f.size,0);
@@ -122,7 +124,7 @@ async function addFiles(files){
    if(pdfInput){
     $('progressText').textContent='PDF 페이지를 읽고 있어요.';
     const source=await PDFTools.import(file,{signal});
-    if(source.pageCount+state.items.length>20)throw new Error('전체 20페이지까지 넣을 수 있어요. PDF 페이지 수를 줄여 주세요.');
+    if(source.pageCount+state.items.length>maxItems())throw new Error(state.mode==='pdf'?'전체 20페이지까지 넣을 수 있어요. PDF 페이지 수를 줄여 주세요.':'한 번에 50장까지 넣을 수 있어요. PDF 페이지 수를 줄여 주세요.');
     for(const page of source.pages){
      const preview=await PDFTools.renderPage(page,{maxEdge:360,signal});
      pending.push({...page,originalFile:file,url:URL.createObjectURL(preview.blob),result:null,outURL:null,error:null,processing:false,stale:false,signature:null});
@@ -138,7 +140,7 @@ async function addFiles(files){
    state.items.push(...pending);added+=pending.length;render();
   }catch(e){for(const p of pending)disposeItem(p);if(pdfInput)await PDFTools.release(file);if(e.name==='AbortError')break;problems.push(file.name+': '+errText(e,'파일을 열지 못했어요.'));}
   $('progress').value=(at+1)/list.length*100;
- }}finally{const cancelled=signal.aborted;state.busy=false;state.importing=false;state.controller=null;render();if(skipped)problems.push('전체 20페이지까지 선택할 수 있어요.');if(problems.length)toast([...new Set(problems)].join(' '),true);else if(cancelled)toast('불러오기를 중단했어요. 추가된 페이지는 그대로예요.');else if(added)toast(added+(state.mode==='pdf'?'페이지를 추가했어요.':'장을 추가했어요.'));window.PhotoSokText?.afterAdd(state.items.slice(startLen));window.PhotoSokDeco?.afterAdd(state.items.slice(startLen));window.PhotoSokMask?.afterAdd(state.items.slice(startLen));window.PhotoSokSharpen?.afterAdd(state.items.slice(startLen));window.PhotoSokRetouch?.afterAdd(state.items.slice(startLen));window.PhotoSokStickerMaker?.afterAdd(state.items.slice(startLen));if(state.spec&&added)window.PhotoSokID?.fitAll(state.items.slice(startLen));}
+ }}finally{const cancelled=signal.aborted;state.busy=false;state.importing=false;state.controller=null;render();if(skipped)problems.push(state.mode==='pdf'?'전체 20페이지까지 선택할 수 있어요.':'한 번에 50장까지 넣을 수 있어요.');if(problems.length)toast([...new Set(problems)].join(' '),true);else if(cancelled)toast('불러오기를 중단했어요. 추가된 페이지는 그대로예요.');else if(added)toast(added+(state.mode==='pdf'?'페이지를 추가했어요.':'장을 추가했어요.'));window.PhotoSokText?.afterAdd(state.items.slice(startLen));window.PhotoSokDeco?.afterAdd(state.items.slice(startLen));window.PhotoSokMask?.afterAdd(state.items.slice(startLen));window.PhotoSokSharpen?.afterAdd(state.items.slice(startLen));window.PhotoSokRetouch?.afterAdd(state.items.slice(startLen));window.PhotoSokStickerMaker?.afterAdd(state.items.slice(startLen));if(state.spec&&added)window.PhotoSokID?.fitAll(state.items.slice(startLen));}
 }
 // 앱에서는 사진 고르기를 갤러리(안드로이드 사진 선택 화면)로, PDF는 파일 앱으로.
 $('choose').onclick=$('addMore').onclick=()=>$(window.PhotoSokApp&&state.mode!=='pdf'?'gallery':'files').click();
@@ -166,10 +168,10 @@ $('process').onclick=async()=>{
 };
 $('cancel').onclick=()=>state.controller?.abort();
 const counted=new WeakSet();
-function recordSaving(items){let add=0;for(const i of items){const r=i?.result;if(!r||counted.has(r)||i.sourceType==='pdf')continue;counted.add(r);const d=(i.originalFile||i.file).size-r.blob.size;if(d>0)add+=d;}if(!add)return;try{const k='photosok-saved-total';localStorage.setItem(k,String((Number(localStorage.getItem(k))||0)+add));}catch{}document.dispatchEvent(new Event('photosok-saved'));}
+function recordSaving(items){let add=0;for(const i of items){const r=i?.result;if(!r||counted.has(r)||i.sourceType==='pdf')continue;counted.add(r);const d=(i.originalFile||i.file).size-r.blob.size;if(d>0)add+=d;}if(!add)return;if(window.PhotoSokHistory){PhotoSokHistory.record('shrink',items.length,add);}else{try{const k='photosok-saved-total';localStorage.setItem(k,String((Number(localStorage.getItem(k))||0)+add));}catch{}}document.dispatchEvent(new Event('photosok-saved'));return add;}
 async function saveBlob(blob,name,items=[]){const saved=await FileDelivery.save(blob,name);if(saved.status==='saved'||saved.status==='requested')recordSaving(items);if(saved.status==='saved')toast(saved.message||'저장했어요.');else if(saved.status==='failed')toast(saved.message||'저장하지 못했어요. 다시 시도해주세요.',true);return saved;}
 function download(item){if(!item?.result)return;void saveBlob(item.result.blob,outputName(item),[item]);}
-$('saveAll').onclick=async()=>{const done=state.items.filter(i=>i.result);if(done.length===1){download(done[0]);return;}$('saveAll').disabled=true;if(window.PhotoSokApp){try{let failed=0,where='';for(const i of done){const r=await FileDelivery.save(i.result.blob,outputName(i));if(r.status==='saved'){where=r.where||where;recordSaving([i]);}else failed++;}toast(failed?(done.length-failed)+'장 저장, '+failed+'장은 저장하지 못했어요.':done.length+'장을 '+(where||'기기')+'에 저장했어요.',!!failed);}finally{$('saveAll').disabled=false;}return;}try{const zip=await PhotoEngine.zip(done.map(i=>({name:outputName(i),blob:i.result.blob})));await saveBlob(zip,'사진집사_'+done.length+'장.zip',done);}catch(e){toast('묶음 저장에 실패했어요. 사진별 저장을 이용해주세요.',true);}finally{$('saveAll').disabled=false;}};
+$('saveAll').onclick=async()=>{const done=state.items.filter(i=>i.result);if(done.length===1){download(done[0]);return;}$('saveAll').disabled=true;if(window.PhotoSokApp){try{let failed=0,where='',savedBytes=0;for(const i of done){const r=await FileDelivery.save(i.result.blob,outputName(i));if(r.status==='saved'){where=r.where||where;savedBytes+=recordSaving([i])||0;}else failed++;}window.PhotoSokReview?.afterBatch(savedBytes,done.length-failed);toast(failed?(done.length-failed)+'장 저장, '+failed+'장은 저장하지 못했어요.':done.length+'장을 '+(where||'기기')+'에 저장했어요.',!!failed);}finally{$('saveAll').disabled=false;}return;}try{const zip=await PhotoEngine.zip(done.map(i=>({name:outputName(i),blob:i.result.blob})));await saveBlob(zip,'사진집사_'+done.length+'장.zip',done);}catch(e){toast('묶음 저장에 실패했어요. 사진별 저장을 이용해주세요.',true);}finally{$('saveAll').disabled=false;}};
 function compare(item){state.selected=item;$('compareName').textContent=itemTitle(item)+(item.stale?' · 이전 설정 결과':'');$('beforeImage').src=item.url;$('afterImage').src=item.outURL;const r=item.result;$('beforeMeta').textContent=item.sourceType==='pdf'?'원본 PDF 페이지 미리보기':fmt((item.originalFile||item.file).size)+' · '+r.originalWidth+'×'+r.originalHeight;$('afterMeta').textContent=fmt(r.blob.size)+' · '+r.width+'×'+r.height;$('compareRange').value=50;updateCompare();$('compareDialog').showModal();}
 function updateCompare(){const x=$('compareRange').value;$('beforeLayer').style.clipPath='inset(0 '+(100-x)+'% 0 0)';$('splitLine').style.left=x+'%';}
 $('compareRange').oninput=updateCompare;$('closeCompare').onclick=()=>$('compareDialog').close();$('compareDialog').onclick=e=>{if(e.target===$('compareDialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close();}};$('dialogSave').onclick=()=>download(state.selected);

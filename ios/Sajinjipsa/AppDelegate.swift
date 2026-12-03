@@ -1,4 +1,5 @@
 import UIKit
+import WidgetKit
 
 /// 사진집사 아이폰 앱.
 /// 웹앱(www/)을 앱 안에 넣어 인터넷 없이 연다. 사진·PDF는 기기 밖으로 보내지 않는다(인터넷은 광고에만 쓴다).
@@ -29,6 +30,11 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     func sceneDidBecomeActive(_ scene: UIScene) {
         (window?.rootViewController as? WebViewController)?.didBecomeActive()
+    }
+
+    // 앱을 나갈 때 홈 화면 위젯(남은 저장공간)을 새로 맞춘다.
+    func sceneDidEnterBackground(_ scene: UIScene) {
+        WidgetCenter.shared.reloadAllTimelines()
     }
 }
 
