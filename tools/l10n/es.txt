@@ -991,3 +991,53 @@
 990|Solo se permiten algunos videos, así que buscamos solo entre ellos. Para limpiar todo, elige
 991|Elige los videos que quieres borrar
 992|Mover $1 videos a la papelera · $2
+993|JPG · PNG · WebP · hasta 50 a la vez
+994|Capturas · borrosas · fotos y videos grandes
+995|Reducir fotos grandes
+996|Capturas
+997|Borrosas
+998|Capturas a buscar
+999|Todas las capturas
+1000|Con más de un mes
+1001|Con más de un año
+1002|Buscando capturas…
+1003|Todas las capturas · más antiguas primero
+1004|Con más de un mes · más antiguas primero
+1005|Con más de un año · más antiguas primero
+1006|No hay capturas en este periodo.
+1007|No hay capturas.
+1008|Aquí solo hay capturas de pantalla. Toca las que quieras borrar.
+1009|Elige capturas para borrar
+1010|Nivel de desenfoque
+1011|Solo muy borrosas
+1012|También poco borrosas
+1013|Buscar fotos borrosas
+1014|No hay fotos muy borrosas. Prueba «También poco borrosas».
+1015|No hay fotos borrosas.
+1016|Las más borrosas aparecen primero. Es una detección automática y puede fallar, así que toca solo las que quieras borrar.
+1017|Elige fotos para borrar
+1018|Ver historial de limpieza
+1019|Historial de limpieza
+1020|Cerrar historial
+1021|Aún no hay historial
+1022|Cuando guardas fotos reducidas o limpias con Liberar espacio, el espacio liberado se suma aquí.
+1023|Espacio liberado hasta ahora
+1024|De dónde salió
+1025|Reciente
+1026|Fotos reducidas y guardadas
+1027|Videos grandes limpiados
+1028|Capturas limpiadas
+1029|Fotos borrosas limpiadas
+1030|Duplicados limpiados
+1031|Fotos similares limpiadas
+1032|Anteriores
+1033|Este historial solo está en este teléfono. Se borra si eliminas la app.
+1034|Ir a Liberar espacio
+1035|Puedes añadir hasta 50 a la vez.
+1036|Puedes añadir hasta 50 a la vez. Usa un PDF con menos páginas.
+1037|Buscamos fotos desenfocadas o movidas entre tus últimas $1 fotos, sin contar capturas ni fotos muy oscuras.
+1038|Revisando $1 / $2…
+1039|Llevas $1 liberados en total
+1040|Este mes $1 · $2 limpiezas
+1041|$1 · $2 videos
+1042|Todo el espacio que liberaste al reducir y limpiar.

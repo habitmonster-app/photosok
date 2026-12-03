@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">खाली स्टोरेज</string>
+    <string name="widget_name">खाली स्टोरेज · Photo Butler</string>
+    <string name="widget_of_total">%1$s में से</string>
+    <string name="widget_freed">Photo Butler से %1$s खाली किया</string>
+    <string name="widget_tap">जगह खाली करने के लिए टैप करें</string>
+    <string name="widget_desc">फ़ोन में बचा स्टोरेज देखें। जगह खाली करने के लिए टैप करें।</string>
+</resources>

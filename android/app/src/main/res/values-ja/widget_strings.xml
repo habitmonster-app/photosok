@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">空き容量</string>
+    <string name="widget_name">空き容量 · Photo Butler</string>
+    <string name="widget_of_total">全体 %1$s 中</string>
+    <string name="widget_freed">Photo Butlerで%1$s空けました</string>
+    <string name="widget_tap">タップして空き容量を増やす</string>
+    <string name="widget_desc">スマホの空き容量をホーム画面で確認。タップで容量の整理を開きます。</string>
+</resources>

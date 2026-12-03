@@ -17,7 +17,7 @@ packages:
 
 settings:
   base:
-    MARKETING_VERSION: "1.33"
+    MARKETING_VERSION: "1.34"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_VERSION: "5.0"
     TARGETED_DEVICE_FAMILY: "1,2"
@@ -37,6 +37,8 @@ targets:
         type: folder
         buildPhase: resources
     dependencies:
+      # 홈 화면 위젯(남은 저장공간). 앱 안에 함께 들어간다.
+      - target: SajinjipsaWidget
       - package: GoogleMobileAds
       - package: GoogleUMP
         product: GoogleUserMessagingPlatform
@@ -59,6 +61,21 @@ targets:
           ADMOB_BANNER: ca-app-pub-6540694097552852/1014194490
           ADMOB_NATIVE: ca-app-pub-6540694097552852/9327798785
           ADMOB_REWARDED: ca-app-pub-6540694097552852/7951651284
+
+  # 홈 화면 위젯(1.34). 번들 ID는 앱 ID 뒤에 .StorageWidget. 버전·빌드 번호는 앱과 같다(위 base 설정).
+  SajinjipsaWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: StorageWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.habitmonster.photosok.StorageWidget
+        PRODUCT_NAME: SajinjipsaWidget
+        INFOPLIST_FILE: StorageWidget/Info.plist
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"]
 
 schemes:
   Sajinjipsa:

@@ -131,6 +131,8 @@ class MainActivity : Activity() {
     private val io = Executors.newSingleThreadExecutor()
     private val outFiles = HashMap<String, File>()
     private val pendingShared = ArrayList<JSONObject>()
+    /** 위젯 등에서 앱을 열 때 웹 화면이 바로 열어야 할 곳(clean = 공간 확보). 웹이 takeLaunch로 한 번 가져간다. */
+    @Volatile private var pendingLaunch: String = ""
     /** 동영상 용량 줄이기 */
     private val video by lazy { VideoShrink(this) { script -> web.evaluateJavascript(script, null) } }
 
@@ -365,6 +367,13 @@ class MainActivity : Activity() {
     // ---- 공유받기 (다른 앱 → 사진집사) ----
     private fun handleIncoming(intent: Intent?) {
         intent ?: return
+        // 홈 화면 위젯을 누르면 공간 확보를 바로 연다.
+        if (intent.action == StorageWidget.ACTION_OPEN_CLEAN) {
+            intent.action = Intent.ACTION_MAIN
+            pendingLaunch = "clean"
+            if (::web.isInitialized) web.evaluateJavascript("window.PhotoSokLaunch && PhotoSokLaunch.run()", null)
+            return
+        }
         val uris = ArrayList<Uri>()
         when (intent.action) {
             Intent.ACTION_SEND -> intentStream(intent)?.let { uris.add(it) }
@@ -492,6 +501,7 @@ class MainActivity : Activity() {
     private val videosUri: Uri get() = MediaStore.Video.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
 
     /** /media/list/big/<최소바이트>.json, /media/list/recent/<개수>.json, /media/thumb/<id>/<px>, /media/full/<id>,
+     *  스크린샷: /media/list/shots/0.json,
      *  동영상: /media/vlist/<최소바이트>.json, /media/vthumb/<id>/<px> */
     private inner class MediaFiles : WebViewAssetLoader.PathHandler {
         override fun handle(path: String): WebResourceResponse? {
@@ -539,10 +549,20 @@ class MainActivity : Activity() {
             MediaStore.Images.Media.DATE_TAKEN, MediaStore.Images.Media.DATE_MODIFIED, MediaStore.Images.Media.MIME_TYPE,
             MediaStore.Images.Media.DISPLAY_NAME, MediaStore.Images.Media.RELATIVE_PATH, MediaStore.Images.Media.BUCKET_DISPLAY_NAME, MediaStore.Images.Media.OWNER_PACKAGE_NAME)
         val big = mode == "big"
-        val selection = if (big) "${MediaStore.Images.Media.SIZE} >= ?" else null
-        val args = if (big) arrayOf(n.toString()) else null
+        val shots = mode == "shots"
+        // 스크린샷: 'Screenshots' 폴더(삼성·픽셀 등 대부분)나 이름이 Screenshot으로 시작하는 사진.
+        val selection = when {
+            big -> "${MediaStore.Images.Media.SIZE} >= ?"
+            shots -> "(${MediaStore.Images.Media.RELATIVE_PATH} LIKE ? OR ${MediaStore.Images.Media.BUCKET_DISPLAY_NAME} LIKE ? OR ${MediaStore.Images.Media.DISPLAY_NAME} LIKE ?)"
+            else -> null
+        }
+        val args = when {
+            big -> arrayOf(n.toString())
+            shots -> arrayOf("%Screenshot%", "Screenshot%", "Screenshot%")
+            else -> null
+        }
         val order = if (big) "${MediaStore.Images.Media.SIZE} DESC" else "${MediaStore.Images.Media.DATE_TAKEN} DESC"
-        val limit = if (big) 3000 else n.coerceIn(1, 5000).toInt()
+        val limit = if (big) 3000 else if (shots) 5000 else n.coerceIn(1, 5000).toInt()
         val list = JSONArray()
         contentResolver.query(imagesUri, cols, selection, args, order)?.use { c ->
             while (c.moveToNext() && list.length() < limit) {
@@ -654,6 +674,12 @@ class MainActivity : Activity() {
         if (::adBox.isInitialized) applyBannerVisibility()
     }
 
+    override fun onPause() {
+        super.onPause()
+        // 앱을 나갈 때 위젯의 남은 공간 숫자를 새로 맞춘다.
+        StorageWidget.refresh(this)
+    }
+
     private fun loadBanner() {
         val widthDp = (resources.displayMetrics.widthPixels / resources.displayMetrics.density).toInt()
         val view = AdView(this)
@@ -703,24 +729,25 @@ class MainActivity : Activity() {
             loadNative()
             return
         }
-        // 광고 카드를 띄우지 않은 저장 때만 별점 요청을 생각한다(둘이 겹치지 않게).
-        maybeAskReview(saves)
     }
 
     /**
-     * 별점 요청: 구글 플레이 공식 "앱 안 리뷰" 창. 저장을 3번 이상 해 본 뒤, 저장이 끝난 순간에만.
+     * 별점 요청(1.34부터): 구글 플레이 공식 "앱 안 리뷰" 창. 정리가 눈에 띄게 성공한 직후에만 웹 화면이 부른다
+     * (공간 확보로 10MB 이상 비웠을 때, 여러 장을 줄여 5MB 이상 아꼈을 때). 그 순간에는 광고 카드를 띄우지 않는다.
      * 한 번 물으면 90일 동안 다시 묻지 않고, 모두 합쳐 3번까지만. 실제로 창을 띄울지는 구글이 정한다(안 뜰 수도 있음).
+     * 돌려주는 값: asked(물어봄) / skip(규칙상 이번엔 안 물음).
      */
-    private fun maybeAskReview(saves: Int) {
+    private fun maybeAskReview(): String {
         val now = System.currentTimeMillis()
         val asks = prefs.getInt("reviewAsks", 0)
-        if (saves < 3 || asks >= 3 || now - prefs.getLong("reviewAskedAt", 0L) < 90L * 86_400_000L) return
-        if (isFinishing || isDestroyed) return
+        if (asks >= 3 || now - prefs.getLong("reviewAskedAt", 0L) < 90L * 86_400_000L) return "skip"
+        if (isFinishing || isDestroyed) return "skip"
         prefs.edit().putInt("reviewAsks", asks + 1).putLong("reviewAskedAt", now).apply()
         val manager = ReviewManagerFactory.create(this)
         manager.requestReviewFlow().addOnCompleteListener { task ->
             if (task.isSuccessful && !isFinishing && !isDestroyed) manager.launchReviewFlow(this, task.result)
         }
+        return "asked"
     }
 
     private fun showSavedSheet(ad: NativeAd, where: String) {
@@ -932,6 +959,26 @@ class MainActivity : Activity() {
 
         @JavascriptInterface
         fun videoClear() { runOnUiThread { video.clear() } }
+
+        /** 정리 성공 직후 별점 요청. 규칙(90일·3번)은 앱이 지킨다. asked / skip */
+        @JavascriptInterface
+        fun askReview(): String {
+            val r = java.util.concurrent.FutureTask { this@MainActivity.maybeAskReview() }
+            runOnUiThread(r)
+            return try { r.get(2, java.util.concurrent.TimeUnit.SECONDS) } catch (_: Exception) { "skip" }
+        }
+
+        /** 위젯에 보여 줄 "사진집사로 비운 용량" 합계(바이트). 웹의 기록이 바뀔 때마다 알려 준다. */
+        @JavascriptInterface
+        fun setFreedTotal(bytes: String) {
+            val v = bytes.toDoubleOrNull()?.toLong() ?: return
+            prefs.edit().putLong("freedTotal", v).apply()
+            StorageWidget.refresh(this@MainActivity)
+        }
+
+        /** 위젯에서 열렸으면 열 곳(clean)을 한 번만 돌려준다. */
+        @JavascriptInterface
+        fun takeLaunch(): String { val v = pendingLaunch; pendingLaunch = ""; return v }
 
         // ---- 공간 확보 ----
         @JavascriptInterface

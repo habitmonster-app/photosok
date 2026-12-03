@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">Dung lượng trống</string>
+    <string name="widget_name">Dung lượng trống · Photo Butler</string>
+    <string name="widget_of_total">trên %1$s</string>
+    <string name="widget_freed">Đã giải phóng %1$s với Photo Butler</string>
+    <string name="widget_tap">Chạm để giải phóng dung lượng</string>
+    <string name="widget_desc">Xem dung lượng còn trống trên điện thoại. Chạm để giải phóng dung lượng.</string>
+</resources>

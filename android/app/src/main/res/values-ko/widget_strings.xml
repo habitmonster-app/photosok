@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">남은 저장공간</string>
+    <string name="widget_name">남은 저장공간 · 사진집사</string>
+    <string name="widget_of_total">전체 %1$s 중</string>
+    <string name="widget_freed">사진집사로 %1$s 비웠어요</string>
+    <string name="widget_tap">눌러서 공간 확보하기</string>
+    <string name="widget_desc">휴대폰에 남은 저장공간을 홈 화면에서 바로 봐요. 누르면 공간 확보가 열려요.</string>
+</resources>

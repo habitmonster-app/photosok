@@ -991,3 +991,53 @@
 990|Chỉ một số video được cho phép nên chúng tôi chỉ tìm trong đó. Để dọn dẹp tất cả, hãy chọn
 991|Hãy chọn video muốn xóa
 992|Chuyển $1 video vào thùng rác · $2
+993|JPG · PNG · WebP · tối đa 50 ảnh mỗi lần
+994|Ảnh chụp màn hình · ảnh mờ · ảnh và video lớn
+995|Thu nhỏ ảnh lớn
+996|Ảnh màn hình
+997|Ảnh mờ
+998|Ảnh màn hình cần tìm
+999|Tất cả ảnh màn hình
+1000|Hơn một tháng
+1001|Hơn một năm
+1002|Đang tìm ảnh màn hình…
+1003|Tất cả ảnh màn hình · cũ nhất trước
+1004|Hơn một tháng · cũ nhất trước
+1005|Hơn một năm · cũ nhất trước
+1006|Không có ảnh màn hình trong khoảng này.
+1007|Không có ảnh màn hình.
+1008|Chỉ hiện ảnh chụp màn hình. Chạm vào ảnh muốn xóa.
+1009|Chọn ảnh màn hình để xóa
+1010|Mức độ mờ
+1011|Chỉ ảnh rất mờ
+1012|Cả ảnh hơi mờ
+1013|Tìm ảnh mờ
+1014|Không có ảnh rất mờ. Thử “Cả ảnh hơi mờ”.
+1015|Không có ảnh mờ.
+1016|Ảnh mờ nhất hiện trước. Đây là đánh giá tự động và có thể sai, nên chỉ chạm vào ảnh muốn xóa.
+1017|Chọn ảnh để xóa
+1018|Xem lịch sử dọn dẹp
+1019|Lịch sử dọn dẹp
+1020|Đóng lịch sử
+1021|Chưa có lịch sử
+1022|Khi bạn lưu ảnh đã thu nhỏ hoặc dọn dẹp bằng Giải phóng dung lượng, dung lượng giải phóng sẽ được cộng dồn ở đây.
+1023|Đã giải phóng đến nay
+1024|Từ đâu
+1025|Gần đây
+1026|Ảnh đã thu nhỏ và lưu
+1027|Đã dọn video lớn
+1028|Đã dọn ảnh màn hình
+1029|Đã dọn ảnh mờ
+1030|Đã dọn ảnh trùng
+1031|Đã dọn ảnh tương tự
+1032|Trước đó
+1033|Lịch sử này chỉ lưu trên điện thoại này và sẽ bị xóa khi gỡ ứng dụng.
+1034|Đi tới Giải phóng dung lượng
+1035|Bạn có thể thêm tối đa 50 ảnh mỗi lần.
+1036|Bạn có thể thêm tối đa 50 ảnh mỗi lần. Hãy dùng PDF ít trang hơn.
+1037|Chúng tôi tìm ảnh lệch nét hoặc bị rung trong $1 ảnh gần nhất, bỏ qua ảnh màn hình và ảnh quá tối.
+1038|Đang kiểm tra $1 / $2…
+1039|Tổng cộng đã giải phóng $1
+1040|Tháng này $1 · $2 lần dọn
+1041|$1 · $2 video
+1042|Tổng dung lượng bạn đã giải phóng bằng cách thu nhỏ và dọn dẹp.

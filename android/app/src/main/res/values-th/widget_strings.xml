@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">พื้นที่ว่าง</string>
+    <string name="widget_name">พื้นที่ว่าง · Photo Butler</string>
+    <string name="widget_of_total">จาก %1$s</string>
+    <string name="widget_freed">เคลียร์ไปแล้ว %1$s ด้วย Photo Butler</string>
+    <string name="widget_tap">แตะเพื่อเพิ่มพื้นที่</string>
+    <string name="widget_desc">ดูพื้นที่เก็บข้อมูลที่เหลือในโทรศัพท์ แตะเพื่อเพิ่มพื้นที่</string>
+</resources>

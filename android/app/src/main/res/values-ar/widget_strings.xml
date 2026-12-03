@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">المساحة المتبقية</string>
+    <string name="widget_name">المساحة المتبقية · Photo Butler</string>
+    <string name="widget_of_total">من %1$s</string>
+    <string name="widget_freed">حررت %1$s باستخدام Photo Butler</string>
+    <string name="widget_tap">انقر لتحرير مساحة</string>
+    <string name="widget_desc">اعرف المساحة المتبقية في هاتفك. انقر لتحرير مساحة.</string>
+</resources>

@@ -1,5 +1,6 @@
 'use strict';
-// 공간 확보: 갤러리의 큰 사진을 줄여 바꾸고, 비슷한 사진을 묶어 정리하고, 큰 동영상을 골라 지우거나 줄인다. 안드로이드 앱에서만 동작한다.
+// 공간 확보: 갤러리의 큰 사진을 줄여 바꾸고, 비슷한 사진을 묶어 정리하고, 큰 동영상을 골라 지우거나 줄인다.
+// 1.34: 스크린샷만 모아 지우기, 흐리거나 흔들린 사진 찾기, 정리 기록(PhotoSokHistory), 정리 성공 직후 별점 요청. 안드로이드 앱에서만 동작한다.
 // - 사진 접근 권한은 이 기능을 쓸 때만 묻는다.
 // - 줄인 사진은 원본과 같은 앨범에 새로 넣고(찍은 날짜·사진 정보 유지), 원본은 안드로이드 확인 창을 거쳐 휴지통으로 보낸다.
 // - 휴지통 보내기를 취소하면 방금 만든 사본을 지워 사진이 두 벌로 남지 않게 한다.
@@ -22,7 +23,13 @@
   // vid: 큰 동영상. 지울 것은 사람이 직접 고른다(처음엔 아무것도 고르지 않음).
   const VTHRESHOLDS = [50e6, 100e6, 300e6];
   const vid = { list: null, min: 100e6, selected: new Set(), status: 'unknown', blocked: false };
-  const busy = () => big.running || sim.running || dup.running;
+  // shots: 스크린샷. age = 며칠 지난 것만 보여 줄지(0 = 전부). 지울 것은 사람이 고른다.
+  const SHOT_AGES = [0, 30, 365];
+  const shots = { list: null, age: 30, selected: new Set() };
+  // blur: 흐리거나 흔들린 사진. level strong = 많이 흐린 것만, mild = 조금 흐린 것도.
+  const BLUR_LIMIT = { strong: 10, mild: 25 };
+  const blur = { items: null, level: 'strong', running: false, stop: false, selected: new Set(), scanned: 0 };
+  const busy = () => big.running || sim.running || dup.running || blur.running;
   let trashResolve = null;
 
   // ---- 앱과 주고받기 ----
@@ -53,13 +60,13 @@
     dialog.id = 'cleanDialog'; dialog.className = 'fullsheet';
     dialog.innerHTML = `
       <div class="fs-head"><button type="button" class="icon-button" id="cleanClose" aria-label="공간 확보 닫기"><svg><use href="#i-back"/></svg></button><h2>공간 확보</h2></div>
-      <div class="fs-tabs" role="tablist"><button type="button" role="tab" data-ctab="big">큰 사진</button>${videoReady() ? '<button type="button" role="tab" data-ctab="video">큰 동영상</button>' : ''}<button type="button" role="tab" data-ctab="dup">똑같은 사진</button><button type="button" role="tab" data-ctab="sim">비슷한 사진</button></div>
+      <div class="fs-tabs" role="tablist"><button type="button" role="tab" data-ctab="big">큰 사진</button>${videoReady() ? '<button type="button" role="tab" data-ctab="video">큰 동영상</button>' : ''}<button type="button" role="tab" data-ctab="shots">스크린샷</button><button type="button" role="tab" data-ctab="blur">흐린 사진</button><button type="button" role="tab" data-ctab="dup">똑같은 사진</button><button type="button" role="tab" data-ctab="sim">비슷한 사진</button></div>
       <div class="fs-body" id="cleanBody"></div>
       <div class="fs-bar" id="cleanBar" hidden></div>`;
     document.body.append(dialog);
     $('cleanClose').onclick = () => dialog.close();
-    dialog.addEventListener('cancel', e => { if (busy()) { e.preventDefault(); big.stop = sim.stop = dup.stop = true; } });
-    dialog.querySelectorAll('[data-ctab]').forEach(b => b.onclick = () => { if (busy()) return; tab = b.dataset.ctab; render(); load(); });
+    dialog.addEventListener('cancel', e => { if (busy()) { e.preventDefault(); big.stop = sim.stop = dup.stop = blur.stop = true; } });
+    dialog.querySelectorAll('[data-ctab]').forEach(b => b.onclick = () => { if (busy()) return; tab = b.dataset.ctab; render(); load(); b.scrollIntoView({ block: 'nearest', inline: 'center' }); });
   }
   function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; }
   function setBar(html) { const bar = $('cleanBar'); bar.hidden = !html; bar.innerHTML = html || ''; return bar; }
@@ -86,7 +93,10 @@
     }
     if (status === 'partial') body.append(el(`<p class="fs-note">일부 사진만 허용돼 있어요. 고른 사진 안에서만 찾아요. 전체를 정리하려면 <button type="button" class="link-button" id="cleanMore">설정에서 ‘모두 허용’</button>을 골라주세요.</p>`));
     $('cleanMore')?.addEventListener('click', () => bridge.openAppSettings());
-    if (tab === 'big') renderBig(body); else renderGroups(body, GROUPS[tab]);
+    if (tab === 'big') renderBig(body);
+    else if (tab === 'shots') renderShots(body);
+    else if (tab === 'blur') renderBlur(body);
+    else renderGroups(body, GROUPS[tab]);
   }
 
   // ---- 큰 사진 줄이기 ----
@@ -159,19 +169,173 @@
       render(); return;
     }
     const freed = before - after;
-    try { window.dispatchEvent(new CustomEvent('photosok-cleaned', { detail: { freed } })); recordFreed(freed); } catch (_) {}
+    try { window.dispatchEvent(new CustomEvent('photosok-cleaned', { detail: { freed } })); } catch (_) {}
+    recordFreed(freed, 'big', done.length);
     big.list = big.list.filter(p => !done.some(d => d.orig === p.id));
     done.forEach(d => big.selected.delete(d.orig));
-    showDone(`${fmt(freed)} 확보했어요`, `${done.length}장을 줄였어요 (${fmt(before)} → ${fmt(after)}).${skipped ? ` ${skipped}장은 더 작아지지 않아 그대로 뒀어요.` : ''}${failed ? ` ${failed}장은 처리하지 못했어요.` : ''} 원본은 휴지통에 30일 동안 있어요.`);
+    showDone(freed, `${fmt(freed)} 확보했어요`, `${done.length}장을 줄였어요 (${fmt(before)} → ${fmt(after)}).${skipped ? ` ${skipped}장은 더 작아지지 않아 그대로 뒀어요.` : ''}${failed ? ` ${failed}장은 처리하지 못했어요.` : ''} 원본은 휴지통에 30일 동안 있어요.`);
   }
-  function recordFreed(freed) {
+  // 비운 용량을 기록한다(첫 화면 합계 + 정리 기록 화면). kind: big·video·shots·blur·dup·sim
+  function recordFreed(freed, kind, count) {
+    if (window.PhotoSokHistory) { window.PhotoSokHistory.record(kind, count, freed); return; }
     try { const k = 'photosok-saved-total'; localStorage.setItem(k, String((Number(localStorage.getItem(k)) || 0) + freed)); window.dispatchEvent(new Event('photosok-saved')); } catch (_) {}
   }
-  function showDone(title, text) {
+  // 정리가 끝난 화면. 크게 비웠으면(10MB 이상) 이때 별점을 물어보고, 그 순간에는 광고 카드를 띄우지 않는다.
+  function showDone(freed, title, text) {
     const body = $('cleanBody'); body.replaceChildren();
-    body.append(el(`<div class="fs-empty"><div class="fs-badge ok"><svg><use href="#i-check"/></svg></div><h3>${title}</h3><p>${text}</p></div>`));
-    window.PhotoSokAds?.afterSave('갤러리');
+    const total = window.PhotoSokHistory ? window.PhotoSokHistory.total() : 0;
+    body.append(el(`<div class="fs-empty"><div class="fs-badge ok"><svg><use href="#i-check"/></svg></div><h3>${title}</h3><p>${text}</p>${total > freed ? `<p class="fs-total">지금까지 모두 ${fmt(total)} 비웠어요</p>` : ''}${window.PhotoSokHistory ? '<button type="button" class="text-button" id="cleanHistory">정리 기록 보기</button>' : ''}</div>`));
+    $('cleanHistory')?.addEventListener('click', () => window.PhotoSokHistory.open());
+    const asked = window.PhotoSokReview ? window.PhotoSokReview.afterCleanup(freed) : false;
+    if (!asked) window.PhotoSokAds?.afterSave('갤러리');
     setBar(`<button type="button" class="primary fs-main" id="cleanAgain">계속 정리하기</button>`).querySelector('#cleanAgain').onclick = () => render();
+  }
+
+  // ---- 스크린샷 ----
+  const DAY = 86400e3;
+  const shotCandidates = () => (shots.list || []).filter(p => !shots.age || Date.now() - p.date >= shots.age * DAY);
+  const AGE_LABEL = { 0: '모든 스크린샷', 30: '한 달 지난 것', 365: '1년 지난 것' };
+  function renderShots(body) {
+    body.append(el(`<div class="fs-row" role="group" aria-label="찾을 스크린샷">${SHOT_AGES.map(a => `<button type="button" class="chip${a === shots.age ? ' on' : ''}" data-age="${a}">${AGE_LABEL[a]}</button>`).join('')}</div>`));
+    body.querySelectorAll('[data-age]').forEach(b => b.onclick = () => { shots.age = Number(b.dataset.age); const ok = new Set(shotCandidates().map(p => p.id)); shots.selected = new Set([...shots.selected].filter(id => ok.has(id))); render(); });
+    if (!shots.list) { body.append(el(`<p class="fs-loading">스크린샷을 찾는 중…</p>`)); return; }
+    const list = shotCandidates();
+    const total = list.reduce((s, p) => s + p.size, 0);
+    body.append(el(`<div class="fs-summary"><strong>${list.length}장 · ${fmt(total)}</strong><span>${shots.age ? `${AGE_LABEL[shots.age]} · 오래된 순서` : '모든 스크린샷 · 오래된 순서'}</span></div>`));
+    if (!list.length) { body.append(el(`<p class="fs-note">${shots.list.length ? '이 기간에 해당하는 스크린샷이 없어요.' : '스크린샷이 없어요.'}</p>`)); return; }
+    body.append(el(`<p class="fs-note">화면을 찍어 둔 사진만 모았어요. 지울 스크린샷을 눌러 고르세요.</p>`));
+    body.append(el(`<div class="fs-selrow"><span id="shotSelCount"></span><button type="button" class="link-button" id="shotSelAll"></button></div>`));
+    const grid = el(`<div class="fs-grid"></div>`);
+    for (const p of list) {
+      const cell = el(`<button type="button" class="fs-cell del" data-id="${p.id}"><img loading="lazy" decoding="async" alt="" src="${MEDIA}thumb/${p.id}/200"><span class="fs-size">${ymd(p.date)}</span><span class="fs-check" aria-hidden="true"></span></button>`);
+      cell.classList.toggle('on', shots.selected.has(p.id));
+      cell.onclick = () => { shots.selected.has(p.id) ? shots.selected.delete(p.id) : shots.selected.add(p.id); cell.classList.toggle('on', shots.selected.has(p.id)); syncShots(); };
+      grid.append(cell);
+    }
+    body.append(grid);
+    $('shotSelAll').onclick = () => { const all = list.every(p => shots.selected.has(p.id)); shots.selected = all ? new Set() : new Set(list.map(p => p.id)); grid.querySelectorAll('.fs-cell').forEach(c => c.classList.toggle('on', shots.selected.has(Number(c.dataset.id)))); syncShots(); };
+    syncShots();
+  }
+  function syncShots() {
+    const list = shotCandidates().filter(p => shots.selected.has(p.id));
+    const size = list.reduce((s, p) => s + p.size, 0);
+    if ($('shotSelCount')) $('shotSelCount').textContent = list.length ? list.length + '장 고름 · ' + fmt(size) : '0장 선택';
+    if ($('shotSelAll')) $('shotSelAll').textContent = shotCandidates().every(p => shots.selected.has(p.id)) ? '모두 풀기' : '모두 고르기';
+    const bar = setBar(`<button type="button" class="primary fs-main danger" id="shotTrash"${list.length ? '' : ' disabled'}>${list.length ? `${list.length}장 휴지통으로 · ${fmt(size)}` : '지울 스크린샷을 골라주세요'}</button>`);
+    bar.querySelector('#shotTrash').onclick = trashShots;
+  }
+  async function trashShots() {
+    const list = shotCandidates().filter(p => shots.selected.has(p.id)); if (!list.length) return;
+    const ids = list.map(p => p.id), size = list.reduce((s, p) => s + p.size, 0);
+    const ok = await askTrash(ids);
+    if (!ok) { toast('취소했어요. 지운 사진은 없어요.'); return; }
+    recordFreed(size, 'shots', ids.length);
+    const gone = new Set(ids);
+    shots.list = shots.list.filter(p => !gone.has(p.id)); shots.selected = new Set();
+    showDone(size, `${fmt(size)} 확보했어요`, `${ids.length}장을 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
+  }
+
+  // ---- 흐리거나 흔들린 사진 ----
+  // 512px 썸네일을 3×3 칸으로 나눠, 칸마다 네 방향(가로·세로·대각선 둘)의 선명도를 잰다.
+  // 한 방향이라도 뭉개져 있으면(흔들림) 그 칸은 흐린 칸. 가장 선명한 칸조차 흐려야 흐린 사진으로 본다
+  // (배경만 흐린 인물 사진은 빼려고). 너무 어둡거나 밋밋한 사진은 판단하지 않는다.
+  const blurCanvas = document.createElement('canvas');
+  async function blurScore(id) {
+    const img = new Image(); img.decoding = 'async'; img.src = MEDIA + 'thumb/' + id + '/512';
+    await img.decode();
+    const k = 512 / Math.max(img.naturalWidth, img.naturalHeight, 1);
+    const w = Math.max(24, Math.round(img.naturalWidth * Math.min(1, k))), h = Math.max(24, Math.round(img.naturalHeight * Math.min(1, k)));
+    blurCanvas.width = w; blurCanvas.height = h;
+    const cx = blurCanvas.getContext('2d', { willReadFrequently: true }); cx.drawImage(img, 0, 0, w, h);
+    const g = gray(cx, w, h);
+    // 밝기 폭(아래 5% ~ 위 5%)
+    const hist = new Uint32Array(256); for (let i = 0; i < g.length; i++) hist[Math.min(255, g[i] | 0)]++;
+    let acc = 0, lo = 0, hi = 255; for (let v = 0; v < 256; v++) { acc += hist[v]; if (acc >= g.length * .05) { lo = v; break; } }
+    acc = 0; for (let v = 255; v >= 0; v--) { acc += hist[v]; if (acc >= g.length * .05) { hi = v; break; } }
+    if (hi - lo < 30) return null;
+    let best = 0;
+    for (let ty = 0; ty < 3; ty++) for (let tx = 0; tx < 3; tx++) {
+      const x0 = Math.max(1, Math.floor(tx * w / 3)), x1 = Math.min(w - 1, Math.floor((tx + 1) * w / 3));
+      const y0 = Math.max(1, Math.floor(ty * h / 3)), y1 = Math.min(h - 1, Math.floor((ty + 1) * h / 3));
+      const s = [0, 0, 0, 0], s2 = [0, 0, 0, 0]; let n = 0;
+      for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {
+        const i = y * w + x, c = 2 * g[i];
+        const d0 = c - g[i - 1] - g[i + 1], d1 = c - g[i - w] - g[i + w], d2 = (c - g[i - w - 1] - g[i + w + 1]) / 2, d3 = (c - g[i - w + 1] - g[i + w - 1]) / 2;
+        s[0] += d0; s2[0] += d0 * d0; s[1] += d1; s2[1] += d1 * d1; s[2] += d2; s2[2] += d2 * d2; s[3] += d3; s2[3] += d3 * d3; n++;
+      }
+      if (!n) continue;
+      let m = Infinity; for (let d = 0; d < 4; d++) m = Math.min(m, s2[d] / n - (s[d] / n) ** 2);
+      if (m > best) best = m;
+    }
+    return best;
+  }
+  const isShot = p => /screenshot/i.test(p.path || '') || /screenshot/i.test(p.album || '') || /^screenshot/i.test(p.name || '');
+  const blurList = () => (blur.items || []).filter(p => p.score < BLUR_LIMIT[blur.level]);
+  function renderBlur(body) {
+    if (!blur.items) {
+      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#i-focus"/></svg></div><h3>흐린 사진 찾기</h3><p>최근 사진 ${RECENT.toLocaleString()}장에서 초점이 안 맞거나 흔들려서 흐린 사진을 찾아요. 스크린샷과 너무 어두운 사진은 빼고 찾아요.</p></div>`));
+      setBar(`<button type="button" class="primary fs-main" id="blurGo">흐린 사진 찾기</button>`).querySelector('#blurGo').onclick = findBlur;
+      return;
+    }
+    body.append(el(`<div class="fs-row" role="group" aria-label="흐린 정도">${['strong', 'mild'].map(l => `<button type="button" class="chip${l === blur.level ? ' on' : ''}" data-blur="${l}">${l === 'strong' ? '많이 흐린 것만' : '조금 흐린 것도'}</button>`).join('')}</div>`));
+    body.querySelectorAll('[data-blur]').forEach(b => b.onclick = () => { blur.level = b.dataset.blur; const ok = new Set(blurList().map(p => p.id)); blur.selected = new Set([...blur.selected].filter(id => ok.has(id))); render(); });
+    const list = blurList();
+    const total = list.reduce((s, p) => s + p.size, 0);
+    body.append(el(`<div class="fs-summary"><strong>${list.length}장 · ${fmt(total)}</strong><span>최근 ${blur.scanned.toLocaleString()}장에서 찾았어요</span></div>`));
+    if (!list.length) {
+      body.append(el(`<p class="fs-note">${blur.level === 'strong' ? '많이 흐린 사진이 없어요. ‘조금 흐린 것도’를 눌러 보세요.' : '흐린 사진이 없어요.'}</p>`));
+      setBar(`<button type="button" class="small-button fs-main" id="blurAgain">다시 찾기</button>`).querySelector('#blurAgain').onclick = findBlur;
+      return;
+    }
+    body.append(el(`<p class="fs-note">가장 흐린 사진부터 보여 줘요. 자동 판정이라 틀릴 수 있으니, 지울 사진만 눌러 고르세요.</p>`));
+    body.append(el(`<div class="fs-selrow"><span id="blurSelCount"></span><button type="button" class="link-button" id="blurSelAll"></button></div>`));
+    const grid = el(`<div class="fs-grid"></div>`);
+    for (const p of list) {
+      const cell = el(`<button type="button" class="fs-cell del" data-id="${p.id}"><img loading="lazy" decoding="async" alt="" src="${MEDIA}thumb/${p.id}/200"><span class="fs-size">${ymd(p.date)}</span><span class="fs-check" aria-hidden="true"></span></button>`);
+      cell.classList.toggle('on', blur.selected.has(p.id));
+      cell.onclick = () => { blur.selected.has(p.id) ? blur.selected.delete(p.id) : blur.selected.add(p.id); cell.classList.toggle('on', blur.selected.has(p.id)); syncBlur(); };
+      grid.append(cell);
+    }
+    body.append(grid);
+    $('blurSelAll').onclick = () => { const all = list.every(p => blur.selected.has(p.id)); blur.selected = all ? new Set() : new Set(list.map(p => p.id)); grid.querySelectorAll('.fs-cell').forEach(c => c.classList.toggle('on', blur.selected.has(Number(c.dataset.id)))); syncBlur(); };
+    syncBlur();
+  }
+  function syncBlur() {
+    const list = blurList().filter(p => blur.selected.has(p.id));
+    const size = list.reduce((s, p) => s + p.size, 0);
+    if ($('blurSelCount')) $('blurSelCount').textContent = list.length ? list.length + '장 고름 · ' + fmt(size) : '0장 선택';
+    if ($('blurSelAll')) $('blurSelAll').textContent = blurList().every(p => blur.selected.has(p.id)) ? '모두 풀기' : '모두 고르기';
+    const bar = setBar(`<button type="button" class="primary fs-main danger" id="blurTrash"${list.length ? '' : ' disabled'}>${list.length ? `${list.length}장 휴지통으로 · ${fmt(size)}` : '지울 사진을 골라주세요'}</button>`);
+    bar.querySelector('#blurTrash').onclick = trashBlur;
+  }
+  async function findBlur() {
+    if (busy()) return;
+    blur.running = true; blur.stop = false;
+    const body = $('cleanBody'); body.replaceChildren(el(`<p class="fs-loading" id="blurProgText">사진을 불러오는 중…</p>`));
+    const bar = setBar(`<div class="fs-progress"><progress id="blurProg" max="1" value="0"></progress><button type="button" class="small-button" id="blurStop">멈추기</button></div>`);
+    bar.querySelector('#blurStop').onclick = () => { blur.stop = true; };
+    try {
+      const list = (await getJSON('list/recent/' + RECENT + '.json')).filter(p => p.w >= 400 && p.h >= 400 && !isShot(p) && !p.mine);
+      $('blurProg').max = list.length;
+      const items = []; let scanned = 0;
+      for (let i = 0; i < list.length && !blur.stop; i++) {
+        try { const score = await blurScore(list[i].id); scanned++; if (score != null && score < BLUR_LIMIT.mild) items.push({ ...list[i], score }); } catch (_) {}
+        if (i % 10 === 0) { $('blurProg').value = i; $('blurProgText').textContent = `${i} / ${list.length}장 살펴보는 중…`; await new Promise(r => setTimeout(r, 0)); }
+      }
+      blur.items = items.sort((a, b) => a.score - b.score); blur.scanned = scanned; blur.selected = new Set();
+    } catch (_) { toast('사진을 불러오지 못했어요. 다시 시도해주세요.', true); }
+    blur.running = false;
+    render();
+  }
+  async function trashBlur() {
+    const list = blurList().filter(p => blur.selected.has(p.id)); if (!list.length) return;
+    const ids = list.map(p => p.id), size = list.reduce((s, p) => s + p.size, 0);
+    const ok = await askTrash(ids);
+    if (!ok) { toast('취소했어요. 지운 사진은 없어요.'); return; }
+    recordFreed(size, 'blur', ids.length);
+    const gone = new Set(ids);
+    blur.items = blur.items.filter(p => !gone.has(p.id)); blur.selected = new Set();
+    showDone(size, `${fmt(size)} 확보했어요`, `${ids.length}장을 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
   }
 
   // ---- 큰 동영상 ----
@@ -232,10 +396,10 @@
     const ids = list.map(v => v.id), size = list.reduce((s, v) => s + v.size, 0);
     const ok = await askTrash(ids, true);
     if (!ok) { toast('취소했어요. 지운 동영상은 없어요.'); return; }
-    recordFreed(size);
+    recordFreed(size, 'video', ids.length);
     const gone = new Set(ids);
     vid.list = vid.list.filter(v => !gone.has(v.id)); vid.selected = new Set();
-    showDone(`${fmt(size)} 확보했어요`, `${ids.length}개를 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
+    showDone(size, `${fmt(size)} 확보했어요`, `${ids.length}개를 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
   }
 
   // ---- 똑같은 사진 / 비슷한 사진 ----
@@ -281,7 +445,7 @@
     const size = ids.reduce((s, id) => s + (st.sizes.get(id) || 0), 0);
     const ok = await askTrash(ids);
     if (!ok) { toast('취소했어요. 지운 사진은 없어요.'); return; }
-    recordFreed(size);
+    recordFreed(size, st.mode, ids.length);
     // 지운 사진은 두 탭 결과 모두에서 뺀다.
     const gone = new Set(ids);
     for (const t of [sim, dup]) {
@@ -295,7 +459,7 @@
       }).filter(g => g.items.length > 1);
       ids.forEach(id => t.selected.delete(id));
     }
-    showDone(`${fmt(size)} 확보했어요`, `${ids.length}장을 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
+    showDone(size, `${fmt(size)} 확보했어요`, `${ids.length}장을 휴지통으로 보냈어요. 30일 안에는 되살릴 수 있어요.`);
   }
 
   // 작은 썸네일로 사진 지문(dHash 64비트)과 선명도를 구한다.
@@ -422,6 +586,13 @@
       return;
     }
     if (!(status === 'granted' || status === 'partial')) return;
+    if (tab === 'shots' && !shots.list) {
+      // 오래된 것부터 보여 준다(지울 만한 것이 먼저 보이게).
+      try { shots.list = (await getJSON('list/shots/0.json')).sort((a, b) => a.date - b.date); }
+      catch (_) { shots.list = []; toast('사진을 불러오지 못했어요.', true); }
+      if (dialog.open && tab === 'shots') render();
+      return;
+    }
     if (tab === 'big' && !big.list) {
       try {
         big.list = await getJSON('list/big/' + THRESHOLDS[0] + '.json');
@@ -436,7 +607,7 @@
     refreshStatus();
     // 권한을 새로 받았거나 사진이 바뀌었을 수 있으니 열 때마다 다시 살펴본다.
     if (!big.running) big.list = null;
-    vid.list = null;
+    vid.list = null; shots.list = null;
     if (tab === 'video' && !videoReady()) tab = 'big';
     render();
     dialog.showModal();

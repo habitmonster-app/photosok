@@ -113,6 +113,9 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
         case "videoShare": reply(video.share())
         case "videoTakeShared": reply(Files.json(""))
         case "videoClear": video.clear(); reply(nil)
+        case "askReview": reply(Files.json(ads.askReview() ? "asked" : "skip"))
+        case "setFreedTotal": reply(nil)
+        case "takeLaunch": reply(Files.json(""))
         default: reply(nil)
         }
     }

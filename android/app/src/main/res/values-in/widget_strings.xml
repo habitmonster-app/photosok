@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">Sisa penyimpanan</string>
+    <string name="widget_name">Sisa penyimpanan · Photo Butler</string>
+    <string name="widget_of_total">dari %1$s</string>
+    <string name="widget_freed">%1$s dikosongkan dengan Photo Butler</string>
+    <string name="widget_tap">Ketuk untuk mengosongkan ruang</string>
+    <string name="widget_desc">Lihat sisa penyimpanan ponsel. Ketuk untuk mengosongkan ruang.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 홈 화면 위젯 글자 (폰 언어를 따름) -->
+<resources>
+    <string name="widget_title">剩餘空間</string>
+    <string name="widget_name">剩餘空間 · Photo Butler</string>
+    <string name="widget_of_total">共 %1$s</string>
+    <string name="widget_freed">已用 Photo Butler 釋放 %1$s</string>
+    <string name="widget_tap">點一下釋放空間</string>
+    <string name="widget_desc">在主畫面查看手機剩餘的儲存空間。點一下即可開啟釋放空間。</string>
+</resources>

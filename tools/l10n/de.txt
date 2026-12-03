@@ -991,3 +991,53 @@
 990|Nur einige Videos sind freigegeben, daher suchen wir nur darin. Um alles aufzuräumen, wähle
 991|Wähle die Videos zum Löschen
 992|$1 Videos in den Papierkorb · $2
+993|JPG · PNG · WebP · bis zu 50 auf einmal
+994|Screenshots · unscharf · große Fotos & Videos
+995|Große Fotos verkleinern
+996|Screenshots
+997|Unscharf
+998|Zu suchende Screenshots
+999|Alle Screenshots
+1000|Älter als 1 Monat
+1001|Älter als 1 Jahr
+1002|Screenshots werden gesucht…
+1003|Alle Screenshots · älteste zuerst
+1004|Älter als 1 Monat · älteste zuerst
+1005|Älter als 1 Jahr · älteste zuerst
+1006|Keine Screenshots in diesem Zeitraum.
+1007|Keine Screenshots gefunden.
+1008|Hier sind nur Bildschirmfotos. Tippe auf die, die du löschen möchtest.
+1009|Screenshots zum Löschen wählen
+1010|Wie unscharf
+1011|Nur sehr unscharfe
+1012|Auch leicht unscharfe
+1013|Unscharfe Fotos finden
+1014|Keine sehr unscharfen Fotos. Probiere „Auch leicht unscharfe“.
+1015|Keine unscharfen Fotos gefunden.
+1016|Die unschärfsten Fotos kommen zuerst. Die Erkennung ist automatisch und kann sich irren – tippe nur auf die, die du löschen willst.
+1017|Fotos zum Löschen wählen
+1018|Aufräumverlauf ansehen
+1019|Aufräumverlauf
+1020|Verlauf schließen
+1021|Noch kein Verlauf
+1022|Wenn du verkleinerte Fotos speicherst oder mit „Speicher freigeben“ aufräumst, wird der freie Platz hier zusammengezählt.
+1023|Bisher freigegeben
+1024|Woher es kam
+1025|Zuletzt
+1026|Verkleinert gespeicherte Fotos
+1027|Große Videos aufgeräumt
+1028|Screenshots aufgeräumt
+1029|Unscharfe Fotos aufgeräumt
+1030|Duplikate aufgeräumt
+1031|Ähnliche Fotos aufgeräumt
+1032|Früher
+1033|Dieser Verlauf bleibt nur auf diesem Handy. Er wird gelöscht, wenn du die App entfernst.
+1034|Zu „Speicher freigeben“
+1035|Du kannst bis zu 50 auf einmal hinzufügen.
+1036|Du kannst bis zu 50 auf einmal hinzufügen. Bitte nutze ein PDF mit weniger Seiten.
+1037|Wir suchen unter deinen letzten $1 Fotos nach unscharfen oder verwackelten – ohne Screenshots und sehr dunkle Fotos.
+1038|Prüfe $1 / $2…
+1039|Bisher insgesamt $1 freigegeben
+1040|Diesen Monat $1 · $2× aufgeräumt
+1041|$1 · $2 Videos
+1042|Der gesamte Speicher, den du durch Verkleinern und Aufräumen freigegeben hast.
