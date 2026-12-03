@@ -7,4 +7,14 @@
     <string name="widget_freed">%1$s mit Photo Butler freigegeben</string>
     <string name="widget_tap">Tippen, um Speicher freizugeben</string>
     <string name="widget_desc">Zeigt, wie viel Speicher noch frei ist. Tippen, um Speicher freizugeben.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">5-Minuten-Aufräumen ›</string>
+    <string name="widget_daily_streak">%1$d Tage in Folge ›</string>
+    <string name="widget_daily_done">%1$d Tage in Folge ✓</string>
+    <string name="weekly_channel">Wöchentliche Aufräum-Erinnerung</string>
+    <string name="weekly_shots_title">%1$d neue Screenshots diese Woche</string>
+    <string name="weekly_photos_title">%1$d neue Fotos diese Woche</string>
+    <string name="weekly_body">5 Minuten durchwischen und aufräumen?</string>
+    <string name="weekly_generic_title">5-Minuten-Aufräumen</string>
+    <string name="weekly_generic_body">Nur 10 Fotos durchwischen, fertig.</string>
 </resources>

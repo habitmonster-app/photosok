@@ -7,4 +7,14 @@
     <string name="widget_freed">Đã giải phóng %1$s với Photo Butler</string>
     <string name="widget_tap">Chạm để giải phóng dung lượng</string>
     <string name="widget_desc">Xem dung lượng còn trống trên điện thoại. Chạm để giải phóng dung lượng.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">Dọn 5 phút hôm nay ›</string>
+    <string name="widget_daily_streak">Chuỗi %1$d ngày ›</string>
+    <string name="widget_daily_done">Chuỗi %1$d ngày ✓</string>
+    <string name="weekly_channel">Nhắc dọn ảnh hằng tuần</string>
+    <string name="weekly_shots_title">Tuần này có thêm %1$d ảnh chụp màn hình</string>
+    <string name="weekly_photos_title">Tuần này có thêm %1$d ảnh</string>
+    <string name="weekly_body">Dành 5 phút vuốt và dọn dẹp nhé?</string>
+    <string name="weekly_generic_title">Dọn 5 phút hôm nay</string>
+    <string name="weekly_generic_body">Chỉ cần vuốt qua 10 ảnh là xong.</string>
 </resources>

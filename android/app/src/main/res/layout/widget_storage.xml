@@ -69,4 +69,23 @@
         android:textStyle="bold"
         android:maxLines="2"
         android:ellipsize="end" />
+
+    <!-- 1.35: 오늘의 정리 바로가기(연속 기록). 누르면 오늘의 정리가 열린다. -->
+    <TextView
+        android:id="@+id/wDaily"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:background="@drawable/widget_pill"
+        android:textColor="#2A1200"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:visibility="gone" />
 </LinearLayout>

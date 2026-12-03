@@ -1041,3 +1041,59 @@
 1040|Este mês $1 · $2 limpezas
 1041|$1 · $2 vídeos
 1042|Todo o espaço que você liberou ao reduzir e limpar.
+1043|Fechar faxina diária
+1044|Faxina diária
+1045|Faxina diária de 5 minutos
+1046|Faxina de lembranças
+1047|5 minutos por dia, só 10 fotos
+1048|Todo dia mostramos 10 fotos, uma de cada vez. É só deslizar para manter ou descartar.
+1049|Suas fotos nunca saem do seu celular.
+1050|Fotos descartadas podem ser recuperadas da lixeira em até 30 dias.
+1051|Sequência de 0 dias
+1052|Pronto por hoje! Até amanhã
+1053|Organize hoje para manter sua sequência
+1054|Organize hoje para começar o dia 1
+1055|Organize hoje para começar uma nova sequência
+1056|Escolhendo as fotos de hoje…
+1057|Você manteve todas
+1058|Nenhuma foto para ver hoje
+1059|Você já passou por toda a galeria. Mostraremos mais quando houver fotos novas.
+1060|É só deslizar para manter ou descartar. Um minuto basta.
+1061|Deslizar 10 fotos
+1062|Procurando fotos deste dia em anos anteriores…
+1063|Neste dia
+1064|Há 1 ano, neste dia
+1065|Fotos de um ano atrás estão esperando
+1066|Toque para ver uma por uma: guarde as lembranças e limpe o resto.
+1067|Lembrete semanal ativado
+1068|Lembrete semanal de faxina
+1069|As notificações do Photo Butler estão desativadas nas configurações do celular.
+1070|Todo domingo à noite, contamos quantas capturas e fotos você adicionou na semana.
+1071|Permitir notificações nas Configurações
+1072|Desativar
+1073|Ativar lembretes
+1074|Vamos avisar no domingo à noite.
+1075|Descartar
+1076|Manter
+1077|Deslize para a esquerda para descartar e para a direita para manter
+1078|Você decidiu manter todas
+1079|Concluir
+1080|Estas são as fotos que você escolheu descartar. Toque em uma para mantê-la.
+1081|Fotos movidas para a lixeira podem ser recuperadas em até 30 dias.
+1082|Manter todas e concluir
+1083|Nada foi para a lixeira. Suas fotos continuam iguais.
+1084|Pronto por hoje!
+1085|É só deslizar 10 fotos
+1086|Sequência de 1 dia
+1087|Sequência de $1 dias
+1088|Sequência de $1 dias em andamento
+1089|Recorde: $1 dias
+1090|Fotos de hoje: $1
+1091|$1 removidas · $2 liberados
+1092|Vistas $1 de $2
+1093|Continuar · faltam $1
+1094|Há $1 anos, neste dia
+1095|Todas as $1 valem a pena.
+1096|Sequência de $1 dias · Até amanhã
+1097|Fotos de $1 anos atrás estão esperando
+1098|Sequência de $1 dias · Continue hoje

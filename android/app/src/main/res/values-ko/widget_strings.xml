@@ -7,4 +7,14 @@
     <string name="widget_freed">사진집사로 %1$s 비웠어요</string>
     <string name="widget_tap">눌러서 공간 확보하기</string>
     <string name="widget_desc">휴대폰에 남은 저장공간을 홈 화면에서 바로 봐요. 누르면 공간 확보가 열려요.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">오늘의 정리 5분 ›</string>
+    <string name="widget_daily_streak">%1$d일 연속 ›</string>
+    <string name="widget_daily_done">%1$d일 연속 ✓</string>
+    <string name="weekly_channel">주간 정리 알림</string>
+    <string name="weekly_shots_title">이번 주 스크린샷이 %1$d장 늘었어요</string>
+    <string name="weekly_photos_title">이번 주 사진이 %1$d장 늘었어요</string>
+    <string name="weekly_body">5분만 넘겨 보며 정리해 볼까요?</string>
+    <string name="weekly_generic_title">오늘의 정리 5분</string>
+    <string name="weekly_generic_body">사진 10장만 넘겨 보면 끝나요.</string>
 </resources>

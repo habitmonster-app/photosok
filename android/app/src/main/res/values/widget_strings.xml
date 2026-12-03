@@ -7,4 +7,14 @@
     <string name="widget_freed">Freed %1$s with Photo Butler</string>
     <string name="widget_tap">Tap to free up space</string>
     <string name="widget_desc">See how much storage is left on your phone. Tap to free up space.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">5-min daily tidy ›</string>
+    <string name="widget_daily_streak">%1$d-day streak ›</string>
+    <string name="widget_daily_done">%1$d-day streak ✓</string>
+    <string name="weekly_channel">Weekly tidy reminder</string>
+    <string name="weekly_shots_title">%1$d new screenshots this week</string>
+    <string name="weekly_photos_title">%1$d new photos this week</string>
+    <string name="weekly_body">Take 5 minutes to swipe through and tidy up?</string>
+    <string name="weekly_generic_title">5-minute daily tidy</string>
+    <string name="weekly_generic_body">Just swipe through 10 photos and you\'re done.</string>
 </resources>

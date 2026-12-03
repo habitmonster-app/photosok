@@ -7,4 +7,14 @@
     <string name="widget_freed">%1$s dikosongkan dengan Photo Butler</string>
     <string name="widget_tap">Ketuk untuk mengosongkan ruang</string>
     <string name="widget_desc">Lihat sisa penyimpanan ponsel. Ketuk untuk mengosongkan ruang.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">Rapikan 5 menit hari ini ›</string>
+    <string name="widget_daily_streak">%1$d hari beruntun ›</string>
+    <string name="widget_daily_done">%1$d hari beruntun ✓</string>
+    <string name="weekly_channel">Pengingat rapikan mingguan</string>
+    <string name="weekly_shots_title">%1$d screenshot baru minggu ini</string>
+    <string name="weekly_photos_title">%1$d foto baru minggu ini</string>
+    <string name="weekly_body">Luangkan 5 menit untuk geser dan rapikan?</string>
+    <string name="weekly_generic_title">Rapikan 5 menit hari ini</string>
+    <string name="weekly_generic_body">Cukup geser 10 foto, selesai.</string>
 </resources>

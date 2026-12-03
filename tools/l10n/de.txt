@@ -1041,3 +1041,59 @@
 1040|Diesen Monat $1 · $2× aufgeräumt
 1041|$1 · $2 Videos
 1042|Der gesamte Speicher, den du durch Verkleinern und Aufräumen freigegeben hast.
+1043|Tägliches Aufräumen schließen
+1044|Tägliches Aufräumen
+1045|5-Minuten-Aufräumen
+1046|Erinnerungen aufräumen
+1047|5 Minuten am Tag, nur 10 Fotos
+1048|Jeden Tag zeigen wir dir 10 Fotos, eins nach dem anderen. Einfach wischen: behalten oder weg.
+1049|Deine Fotos verlassen nie dein Handy.
+1050|Aussortierte Fotos lassen sich 30 Tage lang aus dem Papierkorb wiederherstellen.
+1051|0 Tage in Folge
+1052|Für heute erledigt! Bis morgen
+1053|Räum heute auf, damit deine Serie weiterläuft
+1054|Räum heute auf und starte Tag 1
+1055|Räum heute auf und starte eine neue Serie
+1056|Fotos für heute werden ausgewählt…
+1057|Alle behalten
+1058|Heute gibt es keine Fotos
+1059|Du hast deine Galerie schon durchgesehen. Sobald neue Fotos dazukommen, zeigen wir dir mehr.
+1060|Einfach wischen: behalten oder weg. Eine Minute reicht.
+1061|10 Fotos durchwischen
+1062|Fotos von diesem Tag aus früheren Jahren werden gesucht…
+1063|An diesem Tag
+1064|Heute vor 1 Jahr
+1065|Fotos von heute vor einem Jahr warten
+1066|Tippen und eins nach dem anderen ansehen: Erinnerungen behalten, den Rest aufräumen.
+1067|Wöchentliche Erinnerung an
+1068|Wöchentliche Aufräum-Erinnerung
+1069|Benachrichtigungen von Photo Butler sind in den Handy-Einstellungen aus.
+1070|Jeden Sonntagabend sagen wir dir, wie viele Screenshots und Fotos in der Woche dazugekommen sind.
+1071|Benachrichtigungen in den Einstellungen erlauben
+1072|Ausschalten
+1073|Erinnerungen einschalten
+1074|Wir erinnern dich am Sonntagabend.
+1075|Weg
+1076|Behalten
+1077|Nach links wischen: weg, nach rechts: behalten
+1078|Du hast alle behalten
+1079|Fertig
+1080|Diese Fotos hast du zum Aussortieren gewählt. Tippe eins an, um es zu behalten.
+1081|Fotos im Papierkorb lassen sich 30 Tage lang wiederherstellen.
+1082|Alle behalten und fertig
+1083|Nichts wurde in den Papierkorb verschoben. Deine Fotos bleiben unverändert.
+1084|Für heute erledigt!
+1085|Nur 10 Fotos durchwischen
+1086|1 Tag in Folge
+1087|$1 Tage in Folge
+1088|Seit $1 Tagen in Folge
+1089|Rekord: $1 Tage
+1090|Heutige Fotos: $1
+1091|$1 aussortiert · $2 frei
+1092|$1 von $2 angesehen
+1093|Weiter · noch $1
+1094|Heute vor $1 Jahren
+1095|Alle $1 sind Behalter.
+1096|$1 Tage in Folge · Bis morgen
+1097|Fotos von heute vor $1 Jahren warten
+1098|$1 Tage in Folge · Mach heute weiter

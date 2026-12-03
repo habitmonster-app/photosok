@@ -1041,3 +1041,59 @@
 1040|Ce mois-ci $1 · $2 nettoyages
 1041|$1 · $2 vidéos
 1042|Tout l'espace libéré en réduisant et en nettoyant.
+1043|Fermer le rangement du jour
+1044|Rangement du jour
+1045|Rangement du jour en 5 minutes
+1046|Rangement des souvenirs
+1047|5 minutes par jour, juste 10 photos
+1048|Chaque jour, nous vous montrons 10 photos, une par une. Balayez pour garder ou jeter.
+1049|Vos photos ne quittent jamais votre téléphone.
+1050|Les photos jetées peuvent être restaurées depuis la corbeille pendant 30 jours.
+1051|Série de 0 jour
+1052|Fini pour aujourd'hui ! À demain
+1053|Rangez aujourd'hui pour garder votre série
+1054|Rangez aujourd'hui pour commencer le jour 1
+1055|Rangez aujourd'hui pour lancer une nouvelle série
+1056|Sélection des photos du jour…
+1057|Toutes gardées
+1058|Aucune photo à voir aujourd'hui
+1059|Vous avez déjà parcouru toute votre galerie. Nous vous en montrerons d'autres quand de nouvelles photos arriveront.
+1060|Balayez pour garder ou jeter. Une minute suffit.
+1061|Balayer 10 photos
+1062|Recherche des photos de ce jour les années passées…
+1063|Ce jour-là
+1064|Il y a 1 an, jour pour jour
+1065|Des photos d'il y a un an vous attendent
+1066|Touchez pour les voir une par une : gardez les souvenirs, rangez le reste.
+1067|Rappel hebdo activé
+1068|Rappel de rangement hebdo
+1069|Les notifications de Photo Butler sont désactivées dans les réglages du téléphone.
+1070|Chaque dimanche soir, nous vous disons combien de captures et de photos se sont ajoutées dans la semaine.
+1071|Autoriser les notifications dans les réglages
+1072|Désactiver
+1073|Activer les rappels
+1074|Nous vous préviendrons dimanche soir.
+1075|Jeter
+1076|Garder
+1077|Balayez à gauche pour jeter, à droite pour garder
+1078|Vous avez tout gardé
+1079|Terminer
+1080|Voici les photos que vous avez choisi de jeter. Touchez-en une pour la garder.
+1081|Les photos mises à la corbeille peuvent être restaurées pendant 30 jours.
+1082|Tout garder et terminer
+1083|Rien n'a été mis à la corbeille. Vos photos sont intactes.
+1084|Fini pour aujourd'hui !
+1085|Balayez seulement 10 photos
+1086|Série de 1 jour
+1087|Série de $1 jours
+1088|Série de $1 jours en cours
+1089|Record : $1 jours
+1090|Photos du jour : $1
+1091|$1 rangées · $2 libérés
+1092|$1 sur $2 vues
+1093|Continuer · encore $1
+1094|Il y a $1 ans, jour pour jour
+1095|Les $1 valent la peine d'être gardées.
+1096|Série de $1 jours · À demain
+1097|Des photos d'il y a $1 ans vous attendent
+1098|Série de $1 jours · Continuez aujourd'hui
