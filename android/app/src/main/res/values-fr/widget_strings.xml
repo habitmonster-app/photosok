@@ -7,4 +7,14 @@
     <string name="widget_freed">%1$s libérés avec Photo Butler</string>
     <string name="widget_tap">Touchez pour libérer de l\'espace</string>
     <string name="widget_desc">Voyez l\'espace de stockage restant. Touchez pour libérer de l\'espace.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">Rangement du jour 5 min ›</string>
+    <string name="widget_daily_streak">%1$d jours d\'affilée ›</string>
+    <string name="widget_daily_done">%1$d jours d\'affilée ✓</string>
+    <string name="weekly_channel">Rappel de rangement hebdo</string>
+    <string name="weekly_shots_title">%1$d nouvelles captures cette semaine</string>
+    <string name="weekly_photos_title">%1$d nouvelles photos cette semaine</string>
+    <string name="weekly_body">5 minutes pour trier en balayant ?</string>
+    <string name="weekly_generic_title">Rangement du jour en 5 minutes</string>
+    <string name="weekly_generic_body">Balayez 10 photos, c\'est tout.</string>
 </resources>

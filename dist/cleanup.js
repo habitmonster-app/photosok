@@ -42,6 +42,9 @@
   function onPermission(s, isBlocked, vs, vBlocked) {
     status = s; blocked = !!isBlocked;
     vid.status = vs || (videoReady() ? bridge.videoStatus() : s); vid.blocked = vBlocked == null ? blocked : !!vBlocked;
+    // 오늘의 정리(daily.js)에서 권한을 물었을 수도 있다.
+    try { window.dispatchEvent(new CustomEvent('photosok-media', { detail: { status: s, blocked: !!isBlocked } })); } catch (_) {}
+    if (!dialog) return;
     render(); load();
   }
   function onTrash(ok) { const r = trashResolve; trashResolve = null; if (r) r(!!ok); }
@@ -620,5 +623,6 @@
     if (before !== status + vid.status) { blocked = vid.blocked = false; render(); load(); }
   });
 
-  window.PhotoSokCleanup = Object.freeze({ open, onPermission, onTrash });
+  // askTrash: 오늘의 정리도 같은 휴지통 확인 창을 쓴다.
+  window.PhotoSokCleanup = Object.freeze({ open, onPermission, onTrash, askTrash: ids => askTrash(ids) });
 })();

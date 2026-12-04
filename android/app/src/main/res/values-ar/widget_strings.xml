@@ -7,4 +7,14 @@
     <string name="widget_freed">حررت %1$s باستخدام Photo Butler</string>
     <string name="widget_tap">انقر لتحرير مساحة</string>
     <string name="widget_desc">اعرف المساحة المتبقية في هاتفك. انقر لتحرير مساحة.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">ترتيب اليوم في 5 دقائق ›</string>
+    <string name="widget_daily_streak">%1$d أيام متتالية ›</string>
+    <string name="widget_daily_done">%1$d أيام متتالية ✓</string>
+    <string name="weekly_channel">تذكير الترتيب الأسبوعي</string>
+    <string name="weekly_shots_title">%1$d لقطة شاشة جديدة هذا الأسبوع</string>
+    <string name="weekly_photos_title">%1$d صورة جديدة هذا الأسبوع</string>
+    <string name="weekly_body">هل تخصص 5 دقائق للسحب والترتيب؟</string>
+    <string name="weekly_generic_title">ترتيب اليوم في 5 دقائق</string>
+    <string name="weekly_generic_body">اسحب 10 صور فقط وانتهيت.</string>
 </resources>

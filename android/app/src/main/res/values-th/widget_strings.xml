@@ -7,4 +7,14 @@
     <string name="widget_freed">เคลียร์ไปแล้ว %1$s ด้วย Photo Butler</string>
     <string name="widget_tap">แตะเพื่อเพิ่มพื้นที่</string>
     <string name="widget_desc">ดูพื้นที่เก็บข้อมูลที่เหลือในโทรศัพท์ แตะเพื่อเพิ่มพื้นที่</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">จัดรูป 5 นาทีวันนี้ ›</string>
+    <string name="widget_daily_streak">ต่อเนื่อง %1$d วัน ›</string>
+    <string name="widget_daily_done">ต่อเนื่อง %1$d วัน ✓</string>
+    <string name="weekly_channel">เตือนจัดรูปรายสัปดาห์</string>
+    <string name="weekly_shots_title">สัปดาห์นี้มีภาพหน้าจอเพิ่ม %1$d ภาพ</string>
+    <string name="weekly_photos_title">สัปดาห์นี้มีรูปเพิ่ม %1$d รูป</string>
+    <string name="weekly_body">ใช้เวลา 5 นาทีปัดจัดรูปกันไหม?</string>
+    <string name="weekly_generic_title">จัดรูป 5 นาทีวันนี้</string>
+    <string name="weekly_generic_body">แค่ปัดดูรูป 10 รูปก็เสร็จ</string>
 </resources>

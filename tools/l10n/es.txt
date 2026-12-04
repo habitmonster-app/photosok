@@ -1041,3 +1041,59 @@
 1040|Este mes $1 · $2 limpiezas
 1041|$1 · $2 videos
 1042|Todo el espacio que liberaste al reducir y limpiar.
+1043|Cerrar limpieza diaria
+1044|Limpieza diaria
+1045|Limpieza diaria de 5 minutos
+1046|Limpieza de recuerdos
+1047|5 minutos al día, solo 10 fotos
+1048|Cada día te mostramos 10 fotos, una por una. Solo desliza para conservar o descartar.
+1049|Tus fotos nunca salen de tu teléfono.
+1050|Las fotos descartadas se pueden recuperar de la papelera durante 30 días.
+1051|Racha de 0 días
+1052|¡Listo por hoy! Nos vemos mañana
+1053|Limpia hoy para mantener tu racha
+1054|Limpia hoy para empezar el día 1
+1055|Limpia hoy para empezar una nueva racha
+1056|Eligiendo las fotos de hoy…
+1057|Las conservaste todas
+1058|Hoy no hay fotos para ver
+1059|Ya revisaste toda tu galería. Te mostraremos más cuando haya fotos nuevas.
+1060|Solo desliza para conservar o descartar. Basta con un minuto.
+1061|Deslizar 10 fotos
+1062|Buscando fotos de este día en años anteriores…
+1063|Tal día como hoy
+1064|Hace 1 año, tal día como hoy
+1065|Te esperan fotos de hace un año
+1066|Toca para verlas una por una: conserva los recuerdos y limpia el resto.
+1067|Recordatorio semanal activado
+1068|Recordatorio semanal de limpieza
+1069|Las notificaciones de Photo Butler están desactivadas en los ajustes del teléfono.
+1070|Cada domingo por la tarde te diremos cuántas capturas y fotos sumaste esa semana.
+1071|Permitir notificaciones en Ajustes
+1072|Desactivar
+1073|Activar recordatorios
+1074|Te avisaremos el domingo por la tarde.
+1075|Descartar
+1076|Conservar
+1077|Desliza a la izquierda para descartar y a la derecha para conservar
+1078|Decidiste conservarlas todas
+1079|Terminar
+1080|Estas son las fotos que elegiste descartar. Toca una para conservarla.
+1081|Las fotos movidas a la papelera se pueden recuperar durante 30 días.
+1082|Conservar todas y terminar
+1083|No se movió nada a la papelera. Tus fotos siguen igual.
+1084|¡Listo por hoy!
+1085|Solo desliza 10 fotos
+1086|Racha de 1 día
+1087|Racha de $1 días
+1088|Racha de $1 días en marcha
+1089|Mejor: $1 días
+1090|Fotos de hoy: $1
+1091|$1 limpiadas · $2 liberados
+1092|Vistas $1 de $2
+1093|Continuar · quedan $1
+1094|Hace $1 años, tal día como hoy
+1095|Las $1 valen la pena.
+1096|Racha de $1 días · Nos vemos mañana
+1097|Te esperan fotos de hace $1 años
+1098|Racha de $1 días · Sigue hoy también

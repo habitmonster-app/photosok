@@ -95,6 +95,7 @@ class MainActivity : Activity() {
         const val PERM = 44
         const val CAM_PERM = 45
         const val PICK_VIDEO = 46
+        const val NOTIFY_PERM = 47
     }
 
     private lateinit var web: WebView
@@ -368,9 +369,9 @@ class MainActivity : Activity() {
     private fun handleIncoming(intent: Intent?) {
         intent ?: return
         // 홈 화면 위젯을 누르면 공간 확보를 바로 연다.
-        if (intent.action == StorageWidget.ACTION_OPEN_CLEAN) {
+        if (intent.action == StorageWidget.ACTION_OPEN_CLEAN || intent.action == Weekly.ACTION_OPEN_DAILY) {
+            pendingLaunch = if (intent.action == Weekly.ACTION_OPEN_DAILY) "daily" else "clean"
             intent.action = Intent.ACTION_MAIN
-            pendingLaunch = "clean"
             if (::web.isInitialized) web.evaluateJavascript("window.PhotoSokLaunch && PhotoSokLaunch.run()", null)
             return
         }
@@ -487,6 +488,12 @@ class MainActivity : Activity() {
             if (pendingIntentCam) { pendingIntentCam = false; if (ok) launchCamera() else cancelChooser() }
             return
         }
+        if (requestCode == NOTIFY_PERM) {
+            // 거절하면 주간 알림을 다시 끈다(다음에 다시 켤 수 있다).
+            if (Weekly.canPost(this)) Weekly.schedule(this) else Weekly.setEnabled(this, false)
+            web.evaluateJavascript("window.PhotoSokDaily && PhotoSokDaily.onWeekly()", null)
+            return
+        }
         if (requestCode != PERM) return
         val status = mediaStatus()
         // 거절했고 다시 물을 수도 없으면 설정 화면으로 안내한다.
@@ -501,7 +508,7 @@ class MainActivity : Activity() {
     private val videosUri: Uri get() = MediaStore.Video.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
 
     /** /media/list/big/<최소바이트>.json, /media/list/recent/<개수>.json, /media/thumb/<id>/<px>, /media/full/<id>,
-     *  스크린샷: /media/list/shots/0.json,
+     *  스크린샷: /media/list/shots/0.json, N년 전 오늘: /media/list/onthisday/0.json,
      *  동영상: /media/vlist/<최소바이트>.json, /media/vthumb/<id>/<px> */
     private inner class MediaFiles : WebViewAssetLoader.PathHandler {
         override fun handle(path: String): WebResourceResponse? {
@@ -550,19 +557,31 @@ class MainActivity : Activity() {
             MediaStore.Images.Media.DISPLAY_NAME, MediaStore.Images.Media.RELATIVE_PATH, MediaStore.Images.Media.BUCKET_DISPLAY_NAME, MediaStore.Images.Media.OWNER_PACKAGE_NAME)
         val big = mode == "big"
         val shots = mode == "shots"
+        val onThisDay = mode == "onthisday"
+        // N년 전 오늘: 1~20년 전 오늘 하루(이 휴대폰 시간대) 동안 찍은 사진.
+        val dayRanges = if (onThisDay) (1..20).map { ago ->
+            val c = java.util.Calendar.getInstance()
+            c.add(java.util.Calendar.YEAR, -ago)
+            c.set(java.util.Calendar.HOUR_OF_DAY, 0); c.set(java.util.Calendar.MINUTE, 0); c.set(java.util.Calendar.SECOND, 0); c.set(java.util.Calendar.MILLISECOND, 0)
+            val start = c.timeInMillis
+            c.add(java.util.Calendar.DAY_OF_MONTH, 1)
+            start to c.timeInMillis
+        } else emptyList()
         // 스크린샷: 'Screenshots' 폴더(삼성·픽셀 등 대부분)나 이름이 Screenshot으로 시작하는 사진.
         val selection = when {
             big -> "${MediaStore.Images.Media.SIZE} >= ?"
             shots -> "(${MediaStore.Images.Media.RELATIVE_PATH} LIKE ? OR ${MediaStore.Images.Media.BUCKET_DISPLAY_NAME} LIKE ? OR ${MediaStore.Images.Media.DISPLAY_NAME} LIKE ?)"
+            onThisDay -> dayRanges.joinToString(" OR ") { "(${MediaStore.Images.Media.DATE_TAKEN} >= ? AND ${MediaStore.Images.Media.DATE_TAKEN} < ?)" }
             else -> null
         }
         val args = when {
             big -> arrayOf(n.toString())
             shots -> arrayOf("%Screenshot%", "Screenshot%", "Screenshot%")
+            onThisDay -> dayRanges.flatMap { listOf(it.first.toString(), it.second.toString()) }.toTypedArray()
             else -> null
         }
         val order = if (big) "${MediaStore.Images.Media.SIZE} DESC" else "${MediaStore.Images.Media.DATE_TAKEN} DESC"
-        val limit = if (big) 3000 else if (shots) 5000 else n.coerceIn(1, 5000).toInt()
+        val limit = if (big) 3000 else if (shots) 5000 else if (onThisDay) 400 else n.coerceIn(1, 5000).toInt()
         val list = JSONArray()
         contentResolver.query(imagesUri, cols, selection, args, order)?.use { c ->
             while (c.moveToNext() && list.length() < limit) {
@@ -976,7 +995,47 @@ class MainActivity : Activity() {
             StorageWidget.refresh(this@MainActivity)
         }
 
-        /** 위젯에서 열렸으면 열 곳(clean)을 한 번만 돌려준다. */
+        /** 연속 정리 기록(일수, 마지막으로 정리한 날, 오늘의 정리를 끝낸 날 yyyy-MM-dd). 위젯 단추 글자에 쓴다. */
+        @JavascriptInterface
+        fun setDaily(streak: String, lastDay: String, doneDay: String) {
+            prefs.edit().putInt("dailyStreak", streak.toIntOrNull() ?: 0).putString("dailyLast", lastDay).putString("dailyDone", doneDay).apply()
+            StorageWidget.refresh(this@MainActivity)
+        }
+
+        /** 주간 알림: on(켜짐) / off(꺼짐) / blocked(켰지만 휴대폰 설정에서 알림이 막힘) */
+        @JavascriptInterface
+        fun weeklyStatus(): String = Weekly.status(this@MainActivity)
+
+        /** 주간 알림 켜기·끄기. 안드로이드 13 이상에서 알림 권한이 없으면 묻고 asked 를 돌려준다(결과는 PhotoSokDaily.onWeekly). */
+        @JavascriptInterface
+        fun setWeekly(on: String): String {
+            val ctx = this@MainActivity
+            if (on != "on") { Weekly.setEnabled(ctx, false); Weekly.cancel(ctx); return "off" }
+            Weekly.setEnabled(ctx, true)
+            if (Weekly.canPost(ctx)) { Weekly.schedule(ctx); return "on" }
+            if (Build.VERSION.SDK_INT >= 33) {
+                val askedBefore = prefs.getBoolean("notifyAsked", false)
+                if (!askedBefore || shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS)) {
+                    prefs.edit().putBoolean("notifyAsked", true).apply()
+                    runOnUiThread { requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), NOTIFY_PERM) }
+                    return "asked"
+                }
+            }
+            return "blocked"
+        }
+
+        /** 이 앱의 알림 설정 화면을 연다. */
+        @JavascriptInterface
+        fun openNotifySettings(): String {
+            runOnUiThread {
+                runCatching {
+                    startActivity(Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, packageName))
+                }.onFailure { runCatching { startActivity(Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName"))) } }
+            }
+            return "ok"
+        }
+
+        /** 위젯·알림에서 열렸으면 열 곳(clean / daily)을 한 번만 돌려준다. */
         @JavascriptInterface
         fun takeLaunch(): String { val v = pendingLaunch; pendingLaunch = ""; return v }
 

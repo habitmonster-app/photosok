@@ -1041,3 +1041,59 @@
 1040|This month $1 · $2 cleanups
 1041|$1 · $2 videos
 1042|All the space you freed by shrinking and cleaning up.
+1043|Close daily tidy
+1044|Daily tidy
+1045|5-minute daily tidy
+1046|Memories tidy-up
+1047|5 minutes a day, just 10 photos
+1048|Every day we show you 10 photos, one at a time. Just swipe to keep or toss.
+1049|Your photos never leave your phone.
+1050|Tossed photos can be restored from the trash within 30 days.
+1051|0-day streak
+1052|Done for today! See you tomorrow
+1053|Tidy today to keep your streak going
+1054|Tidy today to start day 1
+1055|Tidy today to start a new streak
+1056|Picking today's photos…
+1057|Kept them all
+1058|No photos to look at today
+1059|You've already gone through your gallery. We'll show you more when new photos arrive.
+1060|Just swipe to keep or toss. One minute is enough.
+1061|Swipe through 10 photos
+1062|Looking for photos from this day in past years…
+1063|On this day
+1064|1 year ago today
+1065|Photos from a year ago today are waiting
+1066|Tap to go through them one by one: keep the memories, clear out the rest.
+1067|Weekly reminder on
+1068|Weekly tidy reminder
+1069|Photo Butler notifications are turned off in your phone settings.
+1070|Every Sunday evening, we'll tell you how many screenshots and photos you added that week.
+1071|Allow notifications in Settings
+1072|Turn off
+1073|Turn on reminders
+1074|We'll remind you on Sunday evening.
+1075|Toss
+1076|Keep
+1077|Swipe left to toss, right to keep
+1078|You kept them all
+1079|Finish
+1080|These are the photos you chose to toss. Tap one to keep it.
+1081|Photos moved to the trash can be restored within 30 days.
+1082|Keep all and finish
+1083|Nothing was moved to the trash. Your photos are unchanged.
+1084|Done for today!
+1085|Just swipe through 10 photos
+1086|1-day streak
+1087|$1-day streak
+1088|$1-day streak going
+1089|Best: $1 days
+1090|Today's $1 photos
+1091|$1 cleared · $2 freed
+1092|Seen $1 of $2 so far
+1093|Continue · $1 left
+1094|$1 years ago today
+1095|All $1 are keepers.
+1096|$1-day streak · See you tomorrow
+1097|Photos from $1 years ago today are waiting
+1098|$1-day streak · Keep it going today

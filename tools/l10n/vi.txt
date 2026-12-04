@@ -1041,3 +1041,59 @@
 1040|Tháng này $1 · $2 lần dọn
 1041|$1 · $2 video
 1042|Tổng dung lượng bạn đã giải phóng bằng cách thu nhỏ và dọn dẹp.
+1043|Đóng dọn ảnh hôm nay
+1044|Dọn ảnh hôm nay
+1045|Dọn ảnh 5 phút hôm nay
+1046|Dọn ảnh kỷ niệm
+1047|5 phút mỗi ngày, chỉ 10 ảnh
+1048|Mỗi ngày chúng tôi cho bạn xem 10 ảnh, từng ảnh một. Chỉ cần vuốt để giữ hoặc bỏ.
+1049|Ảnh của bạn không bao giờ rời khỏi điện thoại.
+1050|Ảnh đã bỏ có thể khôi phục từ thùng rác trong 30 ngày.
+1051|Chuỗi 0 ngày
+1052|Xong hôm nay! Hẹn mai gặp lại
+1053|Dọn hôm nay để giữ chuỗi
+1054|Dọn hôm nay để bắt đầu ngày 1
+1055|Dọn hôm nay để bắt đầu chuỗi mới
+1056|Đang chọn ảnh hôm nay…
+1057|Đã giữ tất cả
+1058|Hôm nay không có ảnh để xem
+1059|Bạn đã xem hết thư viện. Khi có ảnh mới chúng tôi sẽ cho xem tiếp.
+1060|Chỉ cần vuốt để giữ hoặc bỏ. Một phút là đủ.
+1061|Vuốt qua 10 ảnh
+1062|Đang tìm ảnh ngày này các năm trước…
+1063|Ngày này năm xưa
+1064|1 năm trước vào ngày này
+1065|Ảnh từ một năm trước đang chờ bạn
+1066|Chạm để xem từng ảnh: giữ kỷ niệm, dọn phần còn lại.
+1067|Đã bật nhắc hằng tuần
+1068|Nhắc dọn ảnh hằng tuần
+1069|Thông báo của Photo Butler đang tắt trong cài đặt điện thoại.
+1070|Mỗi tối Chủ nhật, chúng tôi cho bạn biết tuần đó có thêm bao nhiêu ảnh chụp màn hình và ảnh.
+1071|Cho phép thông báo trong Cài đặt
+1072|Tắt
+1073|Bật nhắc nhở
+1074|Chúng tôi sẽ nhắc bạn vào tối Chủ nhật.
+1075|Bỏ
+1076|Giữ
+1077|Vuốt trái để bỏ, vuốt phải để giữ
+1078|Bạn đã chọn giữ tất cả
+1079|Xong
+1080|Đây là những ảnh bạn chọn bỏ. Chạm vào ảnh để giữ lại.
+1081|Ảnh đã chuyển vào thùng rác có thể khôi phục trong 30 ngày.
+1082|Giữ tất cả và kết thúc
+1083|Không có gì bị chuyển vào thùng rác. Ảnh của bạn vẫn nguyên.
+1084|Xong hôm nay!
+1085|Chỉ cần vuốt qua 10 ảnh
+1086|Chuỗi 1 ngày
+1087|Chuỗi $1 ngày
+1088|Đang có chuỗi $1 ngày
+1089|Cao nhất: $1 ngày
+1090|Ảnh hôm nay: $1
+1091|Đã dọn $1 · trống thêm $2
+1092|Đã xem $1 / $2
+1093|Tiếp tục · còn $1
+1094|$1 năm trước vào ngày này
+1095|Cả $1 ảnh đều đáng giữ.
+1096|Chuỗi $1 ngày · Hẹn mai gặp lại
+1097|Ảnh từ $1 năm trước đang chờ bạn
+1098|Chuỗi $1 ngày · Hôm nay tiếp tục nhé

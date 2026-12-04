@@ -7,4 +7,14 @@
     <string name="widget_freed">Você liberou %1$s com o Photo Butler</string>
     <string name="widget_tap">Toque para liberar espaço</string>
     <string name="widget_desc">Veja quanto armazenamento resta no celular. Toque para liberar espaço.</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">Faxina diária de 5 min ›</string>
+    <string name="widget_daily_streak">%1$d dias seguidos ›</string>
+    <string name="widget_daily_done">%1$d dias seguidos ✓</string>
+    <string name="weekly_channel">Lembrete semanal de faxina</string>
+    <string name="weekly_shots_title">%1$d capturas de tela novas nesta semana</string>
+    <string name="weekly_photos_title">%1$d fotos novas nesta semana</string>
+    <string name="weekly_body">Que tal 5 minutos deslizando para organizar?</string>
+    <string name="weekly_generic_title">Faxina diária de 5 minutos</string>
+    <string name="weekly_generic_body">Deslize só 10 fotos e pronto.</string>
 </resources>

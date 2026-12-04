@@ -7,4 +7,14 @@
     <string name="widget_freed">Photo Butlerで%1$s空けました</string>
     <string name="widget_tap">タップして空き容量を増やす</string>
     <string name="widget_desc">スマホの空き容量をホーム画面で確認。タップで容量の整理を開きます。</string>
+    <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
+    <string name="widget_daily">今日の5分整理 ›</string>
+    <string name="widget_daily_streak">%1$d日連続 ›</string>
+    <string name="widget_daily_done">%1$d日連続 ✓</string>
+    <string name="weekly_channel">週1回の整理リマインダー</string>
+    <string name="weekly_shots_title">今週スクリーンショットが%1$d枚増えました</string>
+    <string name="weekly_photos_title">今週写真が%1$d枚増えました</string>
+    <string name="weekly_body">5分だけ、めくりながら整理しませんか?</string>
+    <string name="weekly_generic_title">今日の5分整理</string>
+    <string name="weekly_generic_body">写真10枚をめくるだけで終わります。</string>
 </resources>
