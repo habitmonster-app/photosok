@@ -9,7 +9,7 @@ const INBOX = 'photosok-share-inbox';
 const SHELL_FILES = [
   './', 'index.html', 'licenses.html', 'privacy.html', 'terms.html', 'manifest.webmanifest',
   'style.css', 'document-editor.css', 'file-delivery.css',
-  'errors.js', 'compress.js', 'crop.js', 'text.js', 'decorate.js', 'face.js', 'mystickers.js', 'stickermaker.js', 'idphoto.js', 'mask.js', 'print.js', 'camera.js', 'sharpen.js', 'retouch.js', 'sheet.js', 'cleanup.js', 'history.js', 'daily.js', 'video.js', 'ads.js', 'onboard.js', 'i18n-en.js', 'i18n-ja.js', 'i18n-zh.js', 'i18n-es.js', 'i18n-pt.js', 'i18n-de.js', 'i18n-fr.js', 'i18n-id.js', 'i18n-vi.js', 'i18n-th.js', 'i18n-hi.js', 'i18n-ar.js', 'i18n.js', 'pdf.js', 'pdf-tools.js', 'heic-support.js', 'heic-worker.js',
+  'errors.js', 'compress.js', 'crop.js', 'text.js', 'decorate.js', 'face.js', 'mystickers.js', 'stickermaker.js', 'idphoto.js', 'mask.js', 'print.js', 'camera.js', 'sharpen.js', 'retouch.js', 'sheet.js', 'cleanup.js', 'history.js', 'daily.js', 'video.js', 'ads.js', 'onboard.js', 'whatsnew.js', 'i18n-en.js', 'i18n-ja.js', 'i18n-zh.js', 'i18n-es.js', 'i18n-pt.js', 'i18n-de.js', 'i18n-fr.js', 'i18n-id.js', 'i18n-vi.js', 'i18n-th.js', 'i18n-hi.js', 'i18n-ar.js', 'i18n.js', 'pdf.js', 'pdf-tools.js', 'heic-support.js', 'heic-worker.js',
   'document-editor.js', 'file-delivery.js', 'ui-copy.js', 'app.js', 'submission.js', 'pwa.js', 'native.js', 'home.js', 'quick.js', 'fonts/PretendardVariable-subset.woff2',
   'sounds/shutter.wav', 'assets/brand-mark.png', 'assets/file-desk.svg', 'assets/inbox.svg',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'

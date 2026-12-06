@@ -1097,3 +1097,14 @@
 1096|$1-day streak · See you tomorrow
 1097|Photos from $1 years ago today are waiting
 1098|$1-day streak · Keep it going today
+1099|What's new
+1100|New features
+1101|10 photos a day. Just swipe to keep or toss.
+1102|Free up space got smarter
+1103|It now finds screenshots, blurry photos and big videos too.
+1104|Shrink videos to fit messenger and email limits.
+1105|Home screen widget
+1106|Long-press your home screen and add Photo Butler from widgets.
+1107|Long-press your home screen and add Photo Butler from widgets. You'll see your free space at a glance.
+1108|Up to 50 at once
+1109|Shrink more photos in one go.

@@ -741,6 +741,18 @@ window.PhotoSokEN = {
     "오늘 정리 끝!": "Done for today!",
     "사진 10장만 넘겨 보면 끝나요": "Just swipe through 10 photos",
     "1일 연속": "1-day streak",
+    // 1.36 업데이트 소식(whatsnew.js)
+    "업데이트 소식": "What's new",
+    "새로 생긴 기능": "New features",
+    "하루 사진 10장, 밀어서 남기거나 버리면 끝나요.": "10 photos a day. Just swipe to keep or toss.",
+    "공간 확보가 더 똑똑해졌어요": "Free up space got smarter",
+    "스크린샷·흐린 사진·큰 동영상까지 찾아 줘요.": "It now finds screenshots, blurry photos and big videos too.",
+    "메신저·이메일 한도에 맞춰 동영상을 줄여요.": "Shrink videos to fit messenger and email limits.",
+    "홈 화면 위젯": "Home screen widget",
+    "홈 화면을 길게 눌러 위젯에서 사진집사를 추가해 보세요.": "Long-press your home screen and add Photo Butler from widgets.",
+    "홈 화면을 길게 눌러 위젯에서 사진집사를 추가해 보세요. 남은 공간이 바로 보여요.": "Long-press your home screen and add Photo Butler from widgets. You'll see your free space at a glance.",
+    "한 번에 50장까지": "Up to 50 at once",
+    "사진을 한꺼번에 더 많이 줄일 수 있어요.": "Shrink more photos in one go.",
   },
   RULES: [
     // 1.35

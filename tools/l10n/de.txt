@@ -1097,3 +1097,14 @@
 1096|$1 Tage in Folge · Bis morgen
 1097|Fotos von heute vor $1 Jahren warten
 1098|$1 Tage in Folge · Mach heute weiter
+1099|Neuigkeiten
+1100|Neue Funktionen
+1101|10 Fotos am Tag. Einfach wischen: behalten oder weg.
+1102|Speicher freigeben ist jetzt schlauer
+1103|Findet jetzt auch Screenshots, unscharfe Fotos und große Videos.
+1104|Verkleinert Videos passend für Messenger- und E-Mail-Limits.
+1105|Startbildschirm-Widget
+1106|Halte den Startbildschirm gedrückt und füge Photo Butler über Widgets hinzu.
+1107|Halte den Startbildschirm gedrückt und füge Photo Butler über Widgets hinzu. So siehst du den freien Speicher auf einen Blick.
+1108|Bis zu 50 auf einmal
+1109|Verkleinere mehr Fotos in einem Rutsch.

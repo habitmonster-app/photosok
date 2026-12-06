@@ -1097,3 +1097,14 @@
 1096|Série de $1 jours · À demain
 1097|Des photos d'il y a $1 ans vous attendent
 1098|Série de $1 jours · Continuez aujourd'hui
+1099|Nouveautés
+1100|Nouvelles fonctions
+1101|10 photos par jour. Il suffit de glisser pour garder ou jeter.
+1102|Libérer de l'espace est plus malin
+1103|Trouve désormais aussi les captures d'écran, photos floues et grosses vidéos.
+1104|Réduisez vos vidéos pour respecter les limites des messageries et des e-mails.
+1105|Widget d'écran d'accueil
+1106|Appuyez longuement sur l'écran d'accueil et ajoutez Photo Butler depuis les widgets.
+1107|Appuyez longuement sur l'écran d'accueil et ajoutez Photo Butler depuis les widgets. Vous verrez votre espace libre d'un coup d'œil.
+1108|Jusqu'à 50 à la fois
+1109|Réduisez plus de photos en une seule fois.
