@@ -1097,3 +1097,14 @@
 1096|Sequência de $1 dias · Até amanhã
 1097|Fotos de $1 anos atrás estão esperando
 1098|Sequência de $1 dias · Continue hoje
+1099|Novidades
+1100|Novos recursos
+1101|10 fotos por dia. É só deslizar para manter ou descartar.
+1102|Liberar espaço ficou mais inteligente
+1103|Agora também encontra capturas de tela, fotos borradas e vídeos grandes.
+1104|Reduza vídeos para caber nos limites de mensageiros e e-mail.
+1105|Widget da tela inicial
+1106|Toque e segure na tela inicial e adicione o Photo Butler pelos widgets.
+1107|Toque e segure na tela inicial e adicione o Photo Butler pelos widgets. Você vê o espaço livre na hora.
+1108|Até 50 de uma vez
+1109|Reduza mais fotos de uma só vez.

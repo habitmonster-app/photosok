@@ -1097,3 +1097,14 @@
 1096|Chuỗi $1 ngày · Hẹn mai gặp lại
 1097|Ảnh từ $1 năm trước đang chờ bạn
 1098|Chuỗi $1 ngày · Hôm nay tiếp tục nhé
+1099|Tin cập nhật
+1100|Tính năng mới
+1101|Mỗi ngày 10 ảnh. Chỉ cần vuốt để giữ hoặc bỏ.
+1102|Giải phóng dung lượng thông minh hơn
+1103|Giờ còn tìm cả ảnh chụp màn hình, ảnh mờ và video lớn.
+1104|Giảm dung lượng video vừa giới hạn của ứng dụng nhắn tin và email.
+1105|Tiện ích màn hình chính
+1106|Nhấn giữ màn hình chính và thêm Photo Butler từ tiện ích.
+1107|Nhấn giữ màn hình chính và thêm Photo Butler từ tiện ích. Bạn sẽ thấy ngay dung lượng còn trống.
+1108|Tối đa 50 ảnh một lần
+1109|Giảm dung lượng nhiều ảnh hơn trong một lần.

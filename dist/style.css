@@ -1112,3 +1112,20 @@ body[data-screen="work"] .daily-card { display: none !important; }
 .hist-streak svg { width: 18px; height: 18px; fill: #ffd27a; }
 .hist-streak small { margin-inline-start: auto; color: var(--muted); font-weight: 700; font-size: 12.5px; }
 #dailyDialog .fs-body { overflow-x: hidden; }
+
+/* 업데이트 소식(whatsnew.js): 업데이트 뒤 처음 열 때 한 번 */
+dialog.whatsnew { padding-left: 20px; padding-right: 20px; }
+.wn-kicker { margin: 4px 0 2px; font-size: 13px; font-weight: 800; color: var(--accent); }
+dialog.whatsnew h2 { margin: 0 0 14px; font-size: 23px; font-weight: 800; letter-spacing: -.03em; }
+.wn-list { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 8px; }
+.wn-item { display: flex; align-items: center; gap: 14px; width: 100%; padding: 12px; border: 0; border-radius: 16px; background: var(--bg); color: var(--text); text-align: start; font: inherit; }
+button.wn-item:active { transform: scale(.985); }
+.wn-icon { flex: 0 0 46px; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; color: #111; }
+.wn-icon svg { width: 24px; height: 24px; }
+.wn-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.wn-text strong { font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
+.wn-text small { font-size: 13.5px; line-height: 1.45; color: var(--muted); }
+.wn-chev { flex: 0 0 18px; width: 18px; height: 18px; color: var(--muted); }
+.wn-ok { width: 100%; min-height: 54px; border-radius: 16px; font-size: 16px; font-weight: 800; }
+[dir="rtl"] .wn-chev { transform: scaleX(-1); }
+dialog.whatsnew .wn-ok:focus { outline: none; }

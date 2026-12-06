@@ -1097,3 +1097,14 @@
 1096|Beruntun $1 hari · Sampai besok
 1097|Foto dari $1 tahun lalu sedang menunggu
 1098|Beruntun $1 hari · Lanjutkan hari ini
+1099|Kabar pembaruan
+1100|Fitur baru
+1101|10 foto sehari. Cukup geser untuk simpan atau buang.
+1102|Kosongkan ruang kini lebih pintar
+1103|Kini juga menemukan tangkapan layar, foto buram, dan video besar.
+1104|Perkecil video agar sesuai batas aplikasi chat dan email.
+1105|Widget layar utama
+1106|Tekan lama layar utama, lalu tambahkan Photo Butler dari widget.
+1107|Tekan lama layar utama, lalu tambahkan Photo Butler dari widget. Ruang kosong langsung terlihat.
+1108|Hingga 50 sekaligus
+1109|Perkecil lebih banyak foto sekaligus.
