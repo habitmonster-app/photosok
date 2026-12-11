@@ -328,6 +328,17 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
           r.fonts = document.fonts ? document.fonts.status : '';
           const pdf = new Blob(['%PDF-1.4 selftest'], { type: 'application/pdf' });
           r.save = await PhotoSokApp.save(pdf, 'selftest.pdf');
+          // 1.37 공간 확보(사진 보관함): 권한·목록·썸네일·원본
+          try {
+            r.media = PhotoSokNative.mediaStatus();
+            const recent = await (await fetch('media/list/recent/10.json')).json();
+            const big = await (await fetch('media/list/big/0.json')).json();
+            r.mediaRecent = recent.length; r.mediaBig = big.length; r.mediaSize = recent[0] && recent[0].size;
+            if (recent[0]) {
+              r.thumb = (await fetch('media/thumb/' + recent[0].id + '/200')).status;
+              r.full = (await fetch('media/full/' + recent[0].id)).status;
+            }
+          } catch (e) { r.mediaError = String(e); }
           r.errors = (window.__selftestErrors || []).slice(0, 5);
         } catch (e) { r.error = String(e && e.stack || e); }
         return JSON.stringify(r);
