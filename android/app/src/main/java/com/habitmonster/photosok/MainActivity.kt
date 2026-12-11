@@ -64,6 +64,9 @@ import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import android.webkit.RenderProcessGoneDetail
+import com.google.firebase.FirebaseApp
+import com.google.firebase.analytics.FirebaseAnalytics
 import androidx.core.content.FileProvider
 import androidx.webkit.WebViewAssetLoader
 import org.json.JSONArray
@@ -171,7 +174,20 @@ class MainActivity : Activity() {
                 if (url.host == HOST) return false
                 if (url.scheme == "http" || url.scheme == "https") {
                     runCatching { startActivity(Intent(Intent.ACTION_VIEW, url)) }
+                } else if (url.scheme == "mailto") {
+                    // 의견 보내기: 메일 앱을 연다. 메일 앱이 없으면 아무 일도 하지 않는다.
+                    runCatching { startActivity(Intent(Intent.ACTION_SENDTO, url)) }
                 }
+                return true
+            }
+
+            // 사진을 아주 많이·크게 다루다 웹 화면이 메모리 부족으로 꺼지면, 그냥 두면 앱 전체가 꺼진다.
+            // 꺼진 웹 화면을 버리고 화면을 새로 만들어 처음 화면부터 다시 연다(아이폰과 같은 동작).
+            override fun onRenderProcessGone(view: WebView, detail: RenderProcessGoneDetail): Boolean {
+                if (view !== web) return false
+                runCatching { root.removeView(view); view.destroy() }
+                logEvent("webview_restart", JSONObject().put("crash", if (detail.didCrash()) 1 else 0))
+                recreate()
                 return true
             }
         }
@@ -665,6 +681,30 @@ class MainActivity : Activity() {
     // ---- 광고 (애드몹) ----
     // 아래 배너 하나 + 저장이 끝나면 올라오는 "저장했어요" 카드 속 네이티브 광고(처음 한 번은 건너뛰고, 그 뒤 2번에 1번, 1분 30초 간격).
     // 보상형: 사용자가 원하면 광고 한 편을 보고 24시간 동안 광고 없이 쓴다.
+    // ---- 사용 기록(파이어베이스 애널리틱스) ----
+    // google-services.json 을 넣고 빌드했을 때만 켜진다. 없으면 아무것도 보내지 않는다.
+    // 사진·파일 이름·내용은 보내지 않고, "어떤 기능을 몇 번 썼는지" 같은 이벤트 이름과 숫자만 보낸다.
+    private val analytics: FirebaseAnalytics? by lazy {
+        runCatching { if (FirebaseApp.getApps(this).isEmpty()) null else FirebaseAnalytics.getInstance(this) }.getOrNull()
+    }
+
+    private fun logEvent(name: String, params: JSONObject?) {
+        val a = analytics ?: return
+        val clean = name.lowercase().replace(Regex("[^a-z0-9_]"), "_").take(40)
+        if (clean.isEmpty() || !clean[0].isLetter()) return
+        val b = Bundle()
+        params?.keys()?.forEach { k ->
+            val key = k.lowercase().replace(Regex("[^a-z0-9_]"), "_").take(40)
+            when (val v = params.opt(k)) {
+                is Number -> if (v is Double || v is Float) b.putDouble(key, v.toDouble()) else b.putLong(key, v.toLong())
+                is Boolean -> b.putLong(key, if (v) 1 else 0)
+                null -> {}
+                else -> b.putString(key, v.toString().take(100))
+            }
+        }
+        runCatching { a.logEvent(clean, b) }
+    }
+
     private fun adFreeUntil(): Long = prefs.getLong("adFreeUntil", 0L)
     private fun adFree(): Boolean = System.currentTimeMillis() < adFreeUntil()
 
@@ -1038,6 +1078,33 @@ class MainActivity : Activity() {
         /** 위젯·알림에서 열렸으면 열 곳(clean / daily)을 한 번만 돌려준다. */
         @JavascriptInterface
         fun takeLaunch(): String { val v = pendingLaunch; pendingLaunch = ""; return v }
+
+        /** 앱 버전(예: 1.37.70). 처음 화면 맨 아래와 의견 보내기 메일에 쓴다. */
+        @JavascriptInterface
+        fun appVersion(): String = BuildConfig.VERSION_NAME
+
+        /** 휴대폰 기종·안드로이드 버전(의견 보내기 메일에만 쓴다). */
+        @JavascriptInterface
+        fun deviceInfo(): String = "${Build.MANUFACTURER} ${Build.MODEL} · Android ${Build.VERSION.RELEASE}"
+
+        /** 글(앱 소개 + 스토어 주소)을 카카오톡·메시지 등으로 보낸다. */
+        @JavascriptInterface
+        fun shareText(text: String): String = try {
+            val send = Intent(Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(Intent.EXTRA_TEXT, text) }
+            runOnUiThread { runCatching { startActivity(Intent.createChooser(send, tr("보낼 곳 고르기", "Send to"))) } }
+            "shared"
+        } catch (e: Exception) { "failed" }
+
+        /** 사용 기록 남기기(분석 도구가 켜져 있을 때만). paramsJson 은 {"tool":"compress","count":3} 같은 모양. */
+        @JavascriptInterface
+        fun logEvent(name: String, paramsJson: String) {
+            val p = runCatching { JSONObject(paramsJson) }.getOrNull()
+            runOnUiThread { this@MainActivity.logEvent(name, p) }
+        }
+
+        /** 분석 도구가 켜져 있는지(웹 화면이 보낼 필요가 있는지). */
+        @JavascriptInterface
+        fun statsOn(): Boolean = analytics != null
 
         // ---- 공간 확보 ----
         @JavascriptInterface

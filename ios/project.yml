@@ -14,10 +14,14 @@ packages:
   GoogleUMP:
     url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform
     from: 3.0.0
+  # 사용 기록(파이어베이스 애널리틱스). Sajinjipsa/GoogleService-Info.plist 가 있을 때만 켜진다(Stats.swift).
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    from: 11.6.0
 
 settings:
   base:
-    MARKETING_VERSION: "1.36"
+    MARKETING_VERSION: "1.37"
     CURRENT_PROJECT_VERSION: "1"
     SWIFT_VERSION: "5.0"
     TARGETED_DEVICE_FAMILY: "1,2"
@@ -42,6 +46,8 @@ targets:
       - package: GoogleMobileAds
       - package: GoogleUMP
         product: GoogleUserMessagingPlatform
+      - package: Firebase
+        product: FirebaseAnalytics
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.habitmonster.photosok

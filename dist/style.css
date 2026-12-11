@@ -564,6 +564,7 @@ body[data-screen="work"] .home-hero,
 body[data-screen="work"] .list-label,
 body[data-screen="work"] .tool-list,
 body[data-screen="work"] .trust-row,
+body[data-screen="work"] .help-row,
 body[data-screen="work"] .faq,
 body[data-screen="work"] .workspace-heading,
 body[data-screen="work"] .workflow-switch,
@@ -1129,3 +1130,18 @@ button.wn-item:active { transform: scale(.985); }
 .wn-ok { width: 100%; min-height: 54px; border-radius: 16px; font-size: 16px; font-weight: 800; }
 [dir="rtl"] .wn-chev { transform: scaleX(-1); }
 dialog.whatsnew .wn-ok:focus { outline: none; }
+
+/* 1.37: 친구에게 알려주기 · 의견 보내기 (처음 화면 아래) */
+.help-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 18px 0 6px; }
+.help-row button { display: flex; align-items: center; gap: 10px; min-height: 64px; padding: 11px 12px; border: 0; border-radius: 18px; background: var(--panel); color: var(--text); text-align: left; }
+.help-row button > span:last-child { flex: 1; min-width: 0; }
+.help-row strong { display: block; font-size: 14px; font-weight: 700; }
+.help-row small { display: block; margin-top: 2px; font-size: 11.5px; line-height: 1.35; color: var(--muted); }
+.help-icon { flex: 0 0 36px; width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: #17191a; }
+.help-icon svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 360px) { .help-row { grid-template-columns: 1fr; } }
+/* 첫 실행 소개 마지막 장: 바로 해 보기 두 갈래 */
+.ob-actions.ob-final { flex-direction: column; gap: 8px; }
+.ob-actions.ob-final button { width: 100%; flex: 0 0 auto; }
+.ob-actions[hidden] { display: none !important; }
+.ob-alt { border: 1px solid var(--line); background: var(--panel); color: var(--text); font-weight: 700; }

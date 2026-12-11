@@ -1108,3 +1108,34 @@
 1107|Halte den Startbildschirm gedrückt und füge Photo Butler über Widgets hinzu. So siehst du den freien Speicher auf einen Blick.
 1108|Bis zu 50 auf einmal
 1109|Verkleinere mehr Fotos in einem Rutsch.
+1110|Einem Freund empfehlen
+1111|App-Link per Chat oder SMS senden
+1112|Feedback senden
+1113|Sag uns, was stört oder was dir fehlt
+1114|Photo Butler teilen und Feedback
+1115|Probier Photo Butler: verkleinert Fotos und schafft Platz auf dem Handy. Kostenlos, Fotos werden nie hochgeladen.
+1116|App-Link kopiert.
+1117|Feedback
+1118|Schreib uns, was nicht klappt oder was du dir wünschst. Ein Screenshot hilft uns, schneller zu helfen.
+1119|App-Version
+1120|Handy
+1121|Sprache
+1122|Speicher voll
+1123|Platz schaffen – zuerst bei den Fotos
+1124|Große Fotos verkleinern, Duplikate, Screenshots und große Videos gezielt löschen. Gelöschtes lässt sich 30 Tage lang wiederherstellen.
+1125|Fotos bleiben auf deinem Handy
+1126|Verkleinern und Gestalten brauchen keinen Fotozugriff. Nur für „Speicher freigeben“ fragen wir danach. Dateien verlassen nie dein Handy.
+1127|Mit „Speicher freigeben“ starten
+1128|Erst ein Foto verkleinern
+1129|Foto auswählen und verkleinern
+1130|Erst mal umsehen
+1131|Dein iPhone fragt immer nach, bevor etwas ersetzt oder gelöscht wird.
+1132|Dein iPhone fragt vor dem Löschen immer noch einmal nach.
+1133|Dein iPhone fragt, ob die Originale gelöscht werden sollen.
+1134|Um große, doppelte und ähnliche Fotos zu finden, müssen wir deine Mediathek durchsehen. Nur hier genutzt, Fotos verlassen nie dein Handy.
+1135|Um große Videos zu finden, müssen wir die Videos in deiner Mediathek durchsehen. Nur hier genutzt, Videos verlassen nie dein Handy.
+1136|Du hast deine Mediathek schon ganz durchgesehen. Neue Fotos zeigen wir dir später.
+1137|Speicher freigeben jetzt auch auf dem iPhone
+1138|Findet große Fotos, Duplikate, Screenshots und große Videos zum Aufräumen.
+1139|Schick uns direkt aus der App, was stört oder fehlt.
+1140|Wenn sie dir hilft, empfiehl die App weiter.

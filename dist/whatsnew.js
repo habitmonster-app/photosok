@@ -4,7 +4,7 @@
 // 새 버전을 낼 때: ID를 바꾸고 ITEMS를 그 버전의 새 기능으로 고친다(ID가 같으면 다시 뜨지 않는다).
 // 자동 검사(브라우저 자동화)에서는 띄우지 않는다. 주소에 ?whatsnew=1 을 붙이면 항상 보인다.
 (() => {
-  const ID = '1.36';
+  const ID = '1.37';
   const KEY = 'photosok-whatsnew';
   const force = /[?&]whatsnew=1/.test(location.search);
   const get = k => { try { return localStorage.getItem(k); } catch (_) { return null; } };
@@ -12,15 +12,15 @@
   const $ = id => document.getElementById(id);
   const visible = node => !!node && !node.hidden && getComputedStyle(node).display !== 'none';
 
-  // 보여 줄 새 기능. when: 이 폰에서 쓸 수 있을 때만 보인다(아이폰에는 공간 확보·오늘의 정리가 없음).
+  // 보여 줄 새 기능. when: 이 폰에서 쓸 수 있을 때만 보인다.
   // go: 누르면 그 기능을 바로 연다. 최대 4개.
   const IOS = () => document.documentElement.classList.contains('ios-app');
   const ITEMS = [
-    { icon: 'i-flame', color: '#ffa24d', title: '오늘의 정리 5분', text: '하루 사진 10장, 밀어서 남기거나 버리면 끝나요.', when: () => visible($('dailyCard0')), go: () => $('dailyCard0').click() },
-    { icon: 'i-space', color: '#ffb35c', title: '공간 확보가 더 똑똑해졌어요', text: '스크린샷·흐린 사진·큰 동영상까지 찾아 줘요.', when: () => visible($('cleanTile')), go: () => $('cleanTile').click() },
-    { icon: 'i-video', color: '#7fb2ff', title: '동영상 용량 줄이기', text: '메신저·이메일 한도에 맞춰 동영상을 줄여요.', when: () => visible($('videoTile')), go: () => $('videoTile').click() },
-    { icon: 'i-image', color: '#c8f04a', title: '홈 화면 위젯', text: () => IOS() ? '홈 화면을 길게 눌러 위젯에서 사진집사를 추가해 보세요.' : '홈 화면을 길게 눌러 위젯에서 사진집사를 추가해 보세요. 남은 공간이 바로 보여요.', when: () => !!window.PhotoSokNative },
-    { icon: 'i-plus', color: '#b9a2ff', title: '한 번에 50장까지', text: '사진을 한꺼번에 더 많이 줄일 수 있어요.', when: () => true },
+    // 1.37: 아이폰에도 공간 확보·오늘의 정리가 생김. 안드로이드는 의견 보내기·친구에게 알려주기만.
+    { icon: 'i-space', color: '#ffb35c', title: '아이폰에서도 공간 확보', text: '큰 사진·똑같은 사진·스크린샷·큰 동영상을 찾아 정리해요.', when: () => IOS() && visible($('cleanTile')), go: () => $('cleanTile').click() },
+    { icon: 'i-flame', color: '#ffa24d', title: '오늘의 정리 5분', text: '하루 사진 10장, 밀어서 남기거나 버리면 끝나요.', when: () => IOS() && visible($('dailyCard0')), go: () => $('dailyCard0').click() },
+    { icon: 'i-text', color: '#7fb2ff', title: '의견 보내기', text: '불편한 점이나 원하는 기능을 바로 보낼 수 있어요.', when: () => visible($('sendFeedback')), go: () => $('sendFeedback').scrollIntoView({ behavior: 'smooth', block: 'center' }) },
+    { icon: 'i-heart', color: '#ff8fb1', title: '친구에게 알려주기', text: '도움이 됐다면 카톡으로 앱을 알려 주세요.', when: () => visible($('shareApp')), go: () => $('shareApp').click() },
   ];
 
   let d = null;

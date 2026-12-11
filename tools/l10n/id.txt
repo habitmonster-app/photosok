@@ -1108,3 +1108,34 @@
 1107|Tekan lama layar utama, lalu tambahkan Photo Butler dari widget. Ruang kosong langsung terlihat.
 1108|Hingga 50 sekaligus
 1109|Perkecil lebih banyak foto sekaligus.
+1110|Kasih tahu teman
+1111|Kirim tautan aplikasi lewat chat
+1112|Kirim masukan
+1113|Ceritakan kendala atau fitur yang kamu mau
+1114|Bagikan Photo Butler dan masukan
+1115|Coba Photo Butler: perkecil foto dan kosongkan ruang HP. Gratis, foto tidak diunggah ke server.
+1116|Tautan aplikasi disalin.
+1117|Masukan
+1118|Tulis kendala atau fitur yang kamu mau. Tangkapan layar membantu kami memperbaiki lebih cepat.
+1119|Versi aplikasi
+1120|HP
+1121|Bahasa
+1122|Penyimpanan penuh
+1123|Kosongkan ruang HP, mulai dari foto
+1124|Perkecil foto besar, lalu pilih foto kembar, tangkapan layar, dan video besar untuk dihapus. Bisa dipulihkan dalam 30 hari.
+1125|Foto tetap di HP-mu
+1126|Perkecil dan hias tidak perlu izin foto. Izin foto hanya diminta untuk Kosongkan ruang. File tidak pernah keluar dari HP.
+1127|Mulai dari Kosongkan ruang
+1128|Perkecil foto dulu
+1129|Pilih foto untuk diperkecil
+1130|Lihat-lihat dulu
+1131|iPhone selalu bertanya dulu sebelum mengganti atau menghapus.
+1132|iPhone selalu bertanya lagi sebelum menghapus.
+1133|iPhone akan bertanya apakah foto asli dihapus.
+1134|Untuk menemukan foto besar, kembar, dan mirip, kami perlu memeriksa galeri foto. Hanya dipakai di sini, foto tidak keluar dari HP.
+1135|Untuk menemukan video besar, kami perlu memeriksa video di galeri foto. Hanya dipakai di sini, video tidak keluar dari HP.
+1136|Semua foto di galeri sudah kamu lihat. Kami tampilkan lagi saat ada foto baru.
+1137|Kosongkan ruang kini di iPhone
+1138|Menemukan foto besar, kembar, tangkapan layar, dan video besar untuk dirapikan.
+1139|Kirim kendala atau fitur yang kamu mau langsung dari aplikasi.
+1140|Kalau membantu, bagikan aplikasinya ke teman.

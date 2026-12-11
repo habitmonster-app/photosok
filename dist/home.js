@@ -194,3 +194,33 @@ window.PhotoSokBack = () => {
   if (!ev.defaultPrevented && d.open) d.close();
   return true;
 };
+
+// 1.37: 앱 버전 표시, 친구에게 알려주기, 의견 보내기(처음 화면 아래).
+(() => {
+  const $ = id => document.getElementById(id);
+  const bridge = window.PhotoSokNative;
+  const call = (name, ...a) => { try { return bridge && typeof bridge[name] === 'function' ? bridge[name](...a) : undefined; } catch (_) { return undefined; } };
+  const t = s => (window.PhotoSokLang ? window.PhotoSokLang.t(s) : s);
+  const PLAY = 'https://play.google.com/store/apps/details?id=com.habitmonster.photosok';
+  const APPSTORE = 'https://apps.apple.com/app/id6833048126';
+  const MAIL = 'kimdeyer001@gmail.com';
+  const version = () => String(call('appVersion') || ($('appVersion')?.textContent || '').replace(/^v/, ''));
+  if ($('appVersion')) { const v = call('appVersion'); if (v) $('appVersion').textContent = 'v' + String(v).replace(/ \(.*\)$/, ''); $('appVersion').classList.add('no-i18n'); }
+
+  $('shareApp')?.addEventListener('click', async () => {
+    window.PhotoSokStats?.log('share_app', {});
+    const text = t('사진 용량 줄이기·폰 공간 비우기 앱 "사진집사" 써 봐. 무료고 사진을 서버에 안 올려.') +
+      '\n\nAndroid: ' + PLAY + '\niPhone: ' + APPSTORE;
+    if (call('shareText', text)) return;
+    try { if (navigator.share) { await navigator.share({ text }); return; } } catch (_) { return; }
+    try { await navigator.clipboard.writeText(text); window.toast?.(t('앱 주소를 복사했어요.')); } catch (_) {}
+  });
+
+  $('sendFeedback')?.addEventListener('click', () => {
+    window.PhotoSokStats?.log('feedback_open', {});
+    const device = call('deviceInfo') || navigator.userAgent.slice(0, 120);
+    const subject = `[사진집사] ${t('의견')} (v${version()})`;
+    const body = `${t('불편한 점이나 원하는 기능을 적어 주세요. 화면을 캡처해 붙여 주시면 더 빨리 고칠 수 있어요.')}\n\n\n\n---\n${t('앱 버전')}: ${version()}\n${t('휴대폰')}: ${device}\n${t('언어')}: ${window.PhotoSokLang?.get?.() || 'ko'}`;
+    location.href = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+})();

@@ -1108,3 +1108,34 @@
 1107|Nhấn giữ màn hình chính và thêm Photo Butler từ tiện ích. Bạn sẽ thấy ngay dung lượng còn trống.
 1108|Tối đa 50 ảnh một lần
 1109|Giảm dung lượng nhiều ảnh hơn trong một lần.
+1110|Giới thiệu cho bạn bè
+1111|Gửi link ứng dụng qua tin nhắn
+1112|Gửi góp ý
+1113|Cho biết điều bất tiện hoặc tính năng bạn muốn
+1114|Chia sẻ Photo Butler và góp ý
+1115|Dùng thử Photo Butler: giảm dung lượng ảnh và giải phóng bộ nhớ. Miễn phí, ảnh không bị tải lên.
+1116|Đã sao chép link ứng dụng.
+1117|Góp ý
+1118|Hãy viết điều bất tiện hoặc tính năng bạn muốn. Kèm ảnh chụp màn hình giúp chúng tôi sửa nhanh hơn.
+1119|Phiên bản ứng dụng
+1120|Điện thoại
+1121|Ngôn ngữ
+1122|Bộ nhớ đầy
+1123|Giải phóng bộ nhớ, bắt đầu từ ảnh
+1124|Giảm ảnh lớn rồi thay thế, chọn ảnh trùng, ảnh chụp màn hình, video lớn để xóa. Có thể khôi phục trong 30 ngày.
+1125|Ảnh chỉ ở trong điện thoại
+1126|Giảm dung lượng và trang trí không cần quyền ảnh. Chỉ hỏi quyền khi dùng Giải phóng dung lượng. Tệp không rời khỏi điện thoại.
+1127|Bắt đầu với Giải phóng dung lượng
+1128|Giảm dung lượng ảnh trước
+1129|Chọn ảnh để giảm dung lượng
+1130|Xem qua trước
+1131|iPhone luôn hỏi lại trước khi thay thế hoặc xóa.
+1132|iPhone luôn hỏi lại trước khi xóa.
+1133|iPhone sẽ hỏi có xóa ảnh gốc không.
+1134|Để tìm ảnh lớn, ảnh trùng và giống nhau, cần xem thư viện ảnh. Chỉ dùng ở đây, ảnh không rời khỏi điện thoại.
+1135|Để tìm video lớn, cần xem video trong thư viện ảnh. Chỉ dùng ở đây, video không rời khỏi điện thoại.
+1136|Bạn đã xem hết thư viện ảnh. Khi có ảnh mới sẽ hiện tiếp.
+1137|Giải phóng dung lượng nay có trên iPhone
+1138|Tìm ảnh lớn, ảnh trùng, ảnh chụp màn hình và video lớn để dọn.
+1139|Gửi điều bất tiện hoặc tính năng bạn muốn ngay trong ứng dụng.
+1140|Nếu thấy hữu ích, hãy chia sẻ ứng dụng cho bạn bè.

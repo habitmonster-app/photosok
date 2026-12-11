@@ -15,11 +15,11 @@
   ['begin', 'append', 'save', 'share', 'setLang', 'setTheme', 'takeShared', 'setBanner', 'adBreak', 'showRewarded',
    'adFreeUntil', 'adsAvailable', 'adPrivacyRequired', 'showAdPrivacy', 'shutter',
    'videoPick', 'videoEncode', 'videoCancel', 'videoSave', 'videoShare', 'videoTakeShared', 'videoClear',
-   'askReview', 'setFreedTotal', 'takeLaunch'].forEach(m => { api[m] = (...a) => call(m, a); });
+   'askReview', 'setFreedTotal', 'takeLaunch',
+   // 1.37: 공간 확보·오늘의 정리·주간 알림(사진 보관함), 의견 보내기·친구에게 알려주기, 사용 기록
+   'mediaStatus', 'videoStatus', 'requestMedia', 'openAppSettings', 'trash', 'trashVideos', 'storeReplacement', 'deleteOwn',
+   'videoShrinkFromGallery', 'setDaily', 'weeklyStatus', 'setWeekly', 'openNotifySettings',
+   'appVersion', 'deviceInfo', 'shareText', 'logEvent', 'statsOn'].forEach(m => { api[m] = (...a) => call(m, a); });
   window.PhotoSokNative = Object.freeze(api);
   document.documentElement.classList.add('ios-app');
-  // 공간 확보(갤러리 정리)는 아직 안드로이드 전용이라 아이폰에서는 숨긴다.
-  const style = document.createElement('style');
-  style.textContent = '.ios-app #cleanTile{display:none!important}';
-  document.documentElement.appendChild(style);
 })();

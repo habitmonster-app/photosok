@@ -3,5 +3,5 @@
 "CFBundleName" = "Photo Butler";
 "NSCameraUsageDescription" = "A câmera só é usada quando você tira fotos. As fotos nunca saem do seu celular.";
 "NSPhotoLibraryAddUsageDescription" = "É preciso permissão para adicionar fotos e salvar as fotos prontas em Fotos.";
-"NSPhotoLibraryUsageDescription" = "Só as fotos que você escolhe são abertas. As fotos nunca saem do seu celular.";
+"NSPhotoLibraryUsageDescription" = "Olha sua fototeca só para encontrar fotos grandes, duplicadas e capturas de tela em Liberar espaço e Limpeza diária. As fotos nunca saem do seu celular.";
 "NSUserTrackingUsageDescription" = "Se você permitir, os anúncios combinarão com seus interesses. Tudo funciona igual se não permitir.";

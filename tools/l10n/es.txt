@@ -1108,3 +1108,34 @@
 1107|Mantén pulsada la pantalla de inicio y añade Photo Butler desde los widgets. Verás tu espacio libre de un vistazo.
 1108|Hasta 50 a la vez
 1109|Reduce más fotos de una sola vez.
+1110|Recomendar a un amigo
+1111|Envía el enlace por chat o SMS
+1112|Enviar comentarios
+1113|Cuéntanos qué falla o qué te gustaría
+1114|Compartir Photo Butler y comentarios
+1115|Prueba Photo Butler: reduce fotos y libera espacio en el teléfono. Gratis y sin subir tus fotos.
+1116|Enlace copiado.
+1117|Comentarios
+1118|Cuéntanos qué no funciona o qué te gustaría. Una captura nos ayuda a arreglarlo antes.
+1119|Versión de la app
+1120|Teléfono
+1121|Idioma
+1122|Almacenamiento lleno
+1123|Libera espacio empezando por las fotos
+1124|Reduce las fotos grandes y elige duplicadas, capturas y videos grandes para borrar. Puedes recuperarlas en 30 días.
+1125|Las fotos se quedan en tu teléfono
+1126|Reducir y decorar no necesitan permiso de fotos. Solo lo pedimos para Liberar espacio. Los archivos nunca salen del teléfono.
+1127|Empezar liberando espacio
+1128|Primero reduciré una foto
+1129|Elige una foto para reducir
+1130|Solo quiero mirar
+1131|Tu iPhone siempre pregunta antes de reemplazar o borrar algo.
+1132|Tu iPhone siempre vuelve a preguntar antes de borrar.
+1133|Tu iPhone preguntará si borrar los originales.
+1134|Para encontrar fotos grandes, duplicadas y parecidas, necesitamos revisar tu fototeca. Solo se usa aquí y las fotos nunca salen del teléfono.
+1135|Para encontrar videos grandes, necesitamos revisar los videos de tu fototeca. Solo se usa aquí y los videos nunca salen del teléfono.
+1136|Ya revisaste toda tu fototeca. Te mostraremos más cuando haya fotos nuevas.
+1137|Liberar espacio, ahora en iPhone
+1138|Encuentra fotos grandes, duplicadas, capturas y videos grandes para ordenar.
+1139|Cuéntanos qué falla o qué te gustaría, desde la app.
+1140|Si te ayudó, compártela con un amigo.

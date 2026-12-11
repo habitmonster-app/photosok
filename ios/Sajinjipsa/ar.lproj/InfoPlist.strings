@@ -3,5 +3,5 @@
 "CFBundleName" = "Photo Butler";
 "NSCameraUsageDescription" = "تُستخدم الكاميرا فقط عند التقاط الصور. لا تغادر الصور هاتفك أبدًا.";
 "NSPhotoLibraryAddUsageDescription" = "يلزم إذن إضافة الصور لحفظ صورك الجاهزة في تطبيق الصور.";
-"NSPhotoLibraryUsageDescription" = "تُفتح الصور التي تختارها فقط. لا تغادر الصور هاتفك أبدًا.";
+"NSPhotoLibraryUsageDescription" = "يتصفح مكتبة الصور فقط للعثور على الصور الكبيرة والمكررة ولقطات الشاشة في تحرير المساحة والترتيب اليومي. لا تغادر الصور هاتفك أبدًا.";
 "NSUserTrackingUsageDescription" = "إن سمحت، ستناسب الإعلانات اهتماماتك. وإن لم تسمح تعمل كل الميزات كما هي.";

@@ -3,5 +3,5 @@
 "CFBundleName" = "Photo Butler";
 "NSCameraUsageDescription" = "只在拍照時使用相機。照片不會離開你的手機。";
 "NSPhotoLibraryAddUsageDescription" = "需要加入照片的權限,才能把完成的照片儲存到「照片」。";
-"NSPhotoLibraryUsageDescription" = "只會開啟你選的照片。照片不會離開你的手機。";
+"NSPhotoLibraryUsageDescription" = "只在「釋放空間」和「今日整理」中尋找大照片、重複照片和截圖時查看照片圖庫。照片不會離開你的手機。";
 "NSUserTrackingUsageDescription" = "允許後,廣告會更符合你的興趣。即使不允許,所有功能都能照常使用。";
