@@ -63,7 +63,39 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
         if !selfTest { ads.setup() } else { ads.setupForSelfTest() }
     }
 
-    func didBecomeActive() { ads.applyBannerVisibility() }
+    func didBecomeActive() { ads.applyBannerVisibility(); checkInbox() }
+
+    // ---- 공유받기 (사진 앱 등 → 공유 → 사진집사, 1.37) ----
+    // 공유 확장이 앱 그룹 폴더(Inbox)에 넣어 둔 파일을 임시 폴더(shared/)로 옮기고 웹 화면에 담게 한다.
+    static let group = "group.com.habitmonster.photosok"
+    static var sharedDir: URL { FileManager.default.temporaryDirectory.appendingPathComponent("shared", isDirectory: true) }
+    private var pendingShared = "[]"
+
+    func checkInbox() {
+        let fm = FileManager.default
+        guard let inbox = fm.containerURL(forSecurityApplicationGroupIdentifier: Self.group)?.appendingPathComponent("Inbox", isDirectory: true),
+              let files = try? fm.contentsOfDirectory(at: inbox, includingPropertiesForKeys: nil).sorted(by: { $0.lastPathComponent.localizedStandardCompare($1.lastPathComponent) == .orderedAscending }),
+              !files.isEmpty else { return }
+        if let movie = files.first(where: { ["mov", "mp4", "m4v", "3gp"].contains($0.pathExtension.lowercased()) }) {
+            runJS("window.PhotoSokVideo && PhotoSokVideo.open()")
+            video.receive(file: movie)
+            try? fm.removeItem(at: inbox)
+            return
+        }
+        try? fm.removeItem(at: Self.sharedDir)
+        try? fm.createDirectory(at: Self.sharedDir, withIntermediateDirectories: true)
+        var list: [[String: String]] = []
+        for (i, f) in files.prefix(20).enumerated() {
+            let stored = "\(i)_" + f.lastPathComponent.replacingOccurrences(of: "[^\\p{L}\\p{N}._-]", with: "_", options: .regularExpression)
+            guard (try? fm.moveItem(at: f, to: Self.sharedDir.appendingPathComponent(stored))) != nil else { continue }
+            let name = f.lastPathComponent.replacingOccurrences(of: #"^\d+_"#, with: "", options: .regularExpression)
+            list.append(["url": "app://localhost/shared/" + (stored.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? stored), "name": name, "type": AppFiles.mime(f.pathExtension).components(separatedBy: ";")[0]])
+        }
+        try? fm.removeItem(at: inbox)
+        guard !list.isEmpty else { return }
+        pendingShared = Files.json(list)
+        runJS("window.PhotoSokApp && PhotoSokApp.receiveShared(\(files.count > 20))")
+    }
 
     @objc private func edgeBack(_ g: UIScreenEdgePanGestureRecognizer) {
         guard g.state == .ended else { return }
@@ -100,7 +132,7 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
         case "share": reply(Files.json(share(idsJson: str(0))))
         case "setLang": Lang.current = Lang.normalize(str(0)); reply(nil)
         case "setTheme": applyTheme(str(0) == "light" ? .light : .dark); reply(nil)
-        case "takeShared": reply(Files.json("[]"))
+        case "takeShared": let v = pendingShared; pendingShared = "[]"; reply(v)
         case "setBanner": ads.bannerWanted = (args.first as? Bool) ?? true; ads.applyBannerVisibility(); reply(nil)
         case "adBreak": let w = str(0); reply(nil); DispatchQueue.main.async { self.ads.adBreak(where: w) }
         case "showRewarded": reply(nil); DispatchQueue.main.async { self.ads.showRewarded() }
@@ -266,6 +298,7 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         if selfTest { runSelfTest() }
+        checkInbox()
     }
 
     private func openOutside(_ url: URL) {
@@ -357,6 +390,16 @@ final class AppFiles: NSObject, WKURLSchemeHandler {
         guard let url = task.request.url else { return task.didFailWithError(URLError(.badURL)) }
         var path = url.path
         while path.hasPrefix("/") { path.removeFirst() }
+        if path.hasPrefix("shared/") {
+            let name = String(path.dropFirst("shared/".count))
+            let file = WebViewController.sharedDir.appendingPathComponent(name).standardizedFileURL
+            guard file.path.hasPrefix(WebViewController.sharedDir.standardizedFileURL.path), let data = try? Data(contentsOf: file) else {
+                task.didReceive(HTTPURLResponse(url: url, statusCode: 404, httpVersion: "HTTP/1.1", headerFields: ["Content-Type": "text/plain"])!)
+                task.didReceive(Data("Not Found".utf8)); task.didFinish(); return
+            }
+            task.didReceive(HTTPURLResponse(url: url, statusCode: 200, httpVersion: "HTTP/1.1", headerFields: ["Content-Type": Self.mime(file.pathExtension), "Content-Length": "\(data.count)"])!)
+            task.didReceive(data); task.didFinish(); return
+        }
         if path.hasPrefix("media/"), let host {
             let box = WKURLSchemeTaskBox(task)
             let key = ObjectIdentifier(task)
@@ -393,6 +436,8 @@ final class AppFiles: NSObject, WKURLSchemeHandler {
         case "png": return "image/png"
         case "jpg", "jpeg": return "image/jpeg"
         case "webp": return "image/webp"
+        case "heic": return "image/heic"
+        case "heif": return "image/heif"
         case "gif": return "image/gif"
         case "wasm": return "application/wasm"
         case "pdf": return "application/pdf"

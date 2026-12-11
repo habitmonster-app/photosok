@@ -49,6 +49,11 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         self.window = window
     }
 
+    // sajinjipsa://shared (공유 확장의 "사진집사 열기")
+    func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        (window?.rootViewController as? WebViewController)?.checkInbox()
+    }
+
     func sceneDidBecomeActive(_ scene: UIScene) {
         (window?.rootViewController as? WebViewController)?.didBecomeActive()
         Weekly.refresh()
