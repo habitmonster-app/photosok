@@ -22,7 +22,11 @@
   const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} };
   const ymd = t => { const d = new Date(t); return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`; };
   async function getJSON(path) { const r = await fetch(MEDIA + path); if (!r.ok) throw new Error(r.status); return r.json(); }
-  function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; }
+  // 아이폰(1.37부터)에서는 안내 글의 '안드로이드'·'갤러리'를 아이폰 말로 바꾼다.
+  const IOS = document.documentElement.classList.contains('ios-app');
+  const OS_SWAP = [['안드로이드가 꼭 다시', '아이폰이 꼭 다시'], ['휴지통으로 보낼지 안드로이드가', '지울지 아이폰이'], ['갤러리를 살펴봐야', '사진 보관함을 살펴봐야'], ['갤러리의 동영상을', '사진 보관함의 동영상을'], ['갤러리 사진을 이미', '사진 보관함의 사진을 이미']];
+  const os = s => (IOS ? OS_SWAP.reduce((t, [a, b]) => t.split(a).join(b), s) : s);
+  function el(html) { const t = document.createElement('template'); t.innerHTML = os(html).trim(); return t.content.firstElementChild; }
 
   // ---- 오늘의 10장 고르기 ----
   // 날짜로 정해지는 섞기라 같은 날 다시 열어도 같은 사진이 나온다. 이미 본 사진(남기기로 고른 것 포함)은 다시 안 나온다.
@@ -339,7 +343,7 @@
     render(); syncCard();
     if (count) {
       const asked = window.PhotoSokReview ? window.PhotoSokReview.afterCleanup(size) : false;
-      if (!asked) window.PhotoSokAds?.afterSave('갤러리');
+      if (!asked) window.PhotoSokAds?.afterSave(IOS ? '사진 앱' : '갤러리');
     }
     celebrate();
   }

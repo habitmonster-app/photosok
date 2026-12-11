@@ -1108,3 +1108,34 @@
 1107|Appuyez longuement sur l'écran d'accueil et ajoutez Photo Butler depuis les widgets. Vous verrez votre espace libre d'un coup d'œil.
 1108|Jusqu'à 50 à la fois
 1109|Réduisez plus de photos en une seule fois.
+1110|Recommander à un ami
+1111|Envoyer le lien par message
+1112|Envoyer un avis
+1113|Dites-nous ce qui gêne ou ce que vous voulez
+1114|Partager Photo Butler et avis
+1115|Essaie Photo Butler : il allège les photos et libère de l'espace. Gratuit, et tes photos ne sont jamais envoyées.
+1116|Lien copié.
+1117|Avis
+1118|Dites-nous ce qui ne va pas ou ce que vous voulez. Une capture d'écran nous aide à corriger plus vite.
+1119|Version de l'app
+1120|Téléphone
+1121|Langue
+1122|Stockage plein
+1123|Libérez de l'espace en commençant par les photos
+1124|Allégez les grandes photos et choisissez doublons, captures et grandes vidéos à supprimer. Récupérables pendant 30 jours.
+1125|Les photos restent sur votre téléphone
+1126|Alléger et décorer ne demandent aucun accès aux photos. Nous le demandons seulement pour Libérer de l'espace. Les fichiers ne quittent jamais le téléphone.
+1127|Commencer par libérer de l'espace
+1128|D'abord alléger une photo
+1129|Choisir une photo à alléger
+1130|Juste regarder
+1131|Votre iPhone demande toujours avant de remplacer ou supprimer.
+1132|Votre iPhone redemande toujours avant de supprimer.
+1133|Votre iPhone demandera s'il faut supprimer les originaux.
+1134|Pour trouver les grandes photos, doublons et photos similaires, nous devons parcourir votre photothèque. Utilisé uniquement ici, les photos ne quittent jamais le téléphone.
+1135|Pour trouver les grandes vidéos, nous devons parcourir les vidéos de votre photothèque. Utilisé uniquement ici, les vidéos ne quittent jamais le téléphone.
+1136|Vous avez déjà parcouru toute votre photothèque. Nous vous en montrerons d'autres avec les nouvelles photos.
+1137|Libérer de l'espace, désormais sur iPhone
+1138|Trouve grandes photos, doublons, captures et grandes vidéos à trier.
+1139|Dites-nous ce qui gêne ou ce qui vous manque, depuis l'app.
+1140|Si elle vous aide, partagez l'app avec un ami.

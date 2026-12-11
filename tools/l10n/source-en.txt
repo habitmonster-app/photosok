@@ -1108,3 +1108,34 @@
 1107|Long-press your home screen and add Photo Butler from widgets. You'll see your free space at a glance.
 1108|Up to 50 at once
 1109|Shrink more photos in one go.
+1110|Tell a friend
+1111|Send the app link by chat or text
+1112|Send feedback
+1113|Tell us what's bugging you or what you'd like
+1114|Share Photo Butler and send feedback
+1115|Try Photo Butler: it shrinks photos and frees up phone space. Free, and your photos never get uploaded.
+1116|App link copied.
+1117|Feedback
+1118|Tell us what's not working or what you'd like. A screenshot helps us fix things faster.
+1119|App version
+1120|Phone
+1121|Language
+1122|Storage full
+1123|Free up phone space, starting with photos
+1124|Shrink big photos in place, and pick duplicates, screenshots and big videos to delete. Deleted photos can be restored within 30 days.
+1125|Photos stay on your phone
+1126|Shrinking and styling need no photo permission. We ask for photo access only for Free up space. Files never leave your phone.
+1127|Start with Free up space
+1128|I'll shrink a photo first
+1129|Pick a photo to shrink
+1130|Just look around
+1131|Your iPhone always asks you before anything is replaced or removed.
+1132|Your iPhone always asks again before anything is deleted.
+1133|Your iPhone will ask whether to delete the originals.
+1134|To find big, duplicate and similar photos, we need to look through your photo library. It's used only here, and photos never leave your phone.
+1135|To find big videos, we need to look through the videos in your photo library. It's used only here, and videos never leave your phone.
+1136|You've already gone through your photo library. We'll show you more when new photos arrive.
+1137|Free up space, now on iPhone
+1138|Finds big photos, duplicates, screenshots and big videos to clean up.
+1139|Tell us what's bugging you or what you'd like, right from the app.
+1140|If it helped, share the app with a friend.

@@ -53,6 +53,28 @@ final class VideoShrink: NSObject, PHPickerViewControllerDelegate {
         }
     }
 
+    /// 공간 확보 → 큰 동영상에서 고른 동영상(사진 보관함 권한이 있을 때). 아이클라우드에만 있으면 내려받는다.
+    func load(asset: PHAsset) {
+        emit("onLoading()")
+        let o = PHVideoRequestOptions()
+        o.isNetworkAccessAllowed = true
+        o.version = .current
+        o.deliveryMode = .highQualityFormat
+        let original = PHAssetResource.assetResources(for: asset).first?.originalFilename
+        PHImageManager.default().requestAVAsset(forVideo: asset, options: o) { [weak self] av, _, _ in
+            guard let self else { return }
+            guard let url = (av as? AVURLAsset)?.url else { self.emit("onError('read')"); return }
+            let dir = self.root.appendingPathComponent("src", isDirectory: true)
+            try? FileManager.default.removeItem(at: dir)
+            try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+            let ext = url.pathExtension.isEmpty ? "mov" : url.pathExtension
+            let stem = (original as NSString?)?.deletingPathExtension ?? url.deletingPathExtension().lastPathComponent
+            let dest = dir.appendingPathComponent(Files.safeName(stem + "." + ext))
+            do { try FileManager.default.copyItem(at: url, to: dest) } catch { self.emit("onError('read')"); return }
+            Task { await self.probe(dest) }
+        }
+    }
+
     private func probe(_ url: URL) async {
         do {
             let asset = AVURLAsset(url: url)

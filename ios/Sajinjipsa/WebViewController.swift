@@ -14,13 +14,16 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
     private(set) var theme: Theme = .dark
     private(set) lazy var ads = Ads(host: self)
     private(set) lazy var video = VideoShrink(host: self)
+    private(set) lazy var photos = PhotoLibrary(host: self)
+    /// 알림을 눌러 앱을 열었을 때 열 화면(daily). 웹 화면이 takeLaunch 로 한 번 가져간다.
+    var pendingLaunch = ""
 
     override var preferredStatusBarStyle: UIStatusBarStyle { theme == .dark ? .lightContent : .darkContent }
 
     override func viewDidLoad() {
         super.viewDidLoad()
         let config = WKWebViewConfiguration()
-        config.setURLSchemeHandler(AppFiles(), forURLScheme: "app")
+        config.setURLSchemeHandler(AppFiles(host: self), forURLScheme: "app")
         config.allowsInlineMediaPlayback = true
         config.mediaTypesRequiringUserActionForPlayback = []
         if let url = Bundle.main.url(forResource: "bridge", withExtension: "js"), let source = try? String(contentsOf: url, encoding: .utf8) {
@@ -115,7 +118,25 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
         case "videoClear": video.clear(); reply(nil)
         case "askReview": reply(Files.json(ads.askReview() ? "asked" : "skip"))
         case "setFreedTotal": reply(nil)
-        case "takeLaunch": reply(Files.json(""))
+        case "takeLaunch": let v = pendingLaunch; pendingLaunch = ""; reply(Files.json(v))
+        // ---- 공간 확보·오늘의 정리 (1.37부터 아이폰도) ----
+        case "mediaStatus", "videoStatus": reply(Files.json(photos.status()))
+        case "requestMedia": reply(nil); photos.request()
+        case "openAppSettings": reply(nil); photos.openSettings()
+        case "trash", "trashVideos": reply(Files.json(photos.trash(str(0))))
+        case "storeReplacement": photos.storeReplacement(uploadId: str(0), originalId: str(1)) { reply($0) }
+        case "deleteOwn": reply(Files.json(photos.deleteOwn(str(0))))
+        case "videoShrinkFromGallery": reply(Files.json(photos.shrinkVideo(str(0), into: video)))
+        case "setDaily": reply(nil)
+        case "weeklyStatus": reply(Files.json(Weekly.status()))
+        case "setWeekly": reply(Files.json(Weekly.set(str(0) == "on", host: self)))
+        case "openNotifySettings": reply(Files.json(Weekly.openSettings()))
+        // ---- 의견 보내기·친구에게 알려주기·사용 기록 ----
+        case "appVersion": reply(Files.json(Self.appVersion))
+        case "deviceInfo": reply(Files.json("\(Self.machine) · iOS \(UIDevice.current.systemVersion)"))
+        case "shareText": reply(Files.json(shareText(str(0))))
+        case "logEvent": Stats.log(str(0), str(1)); reply(nil)
+        case "statsOn": reply(Files.json(Stats.on))
         default: reply(nil)
         }
     }
@@ -152,6 +173,36 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
             self.topController.present(sheet, animated: true)
         }
         return Files.json(["status": "shared"])
+    }
+
+    static var appVersion: String {
+        let v = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
+        let b = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? ""
+        return b.isEmpty ? v : "\(v) (\(b))"
+    }
+
+    /// 기종 이름(예: iPhone16,2). 의견 보내기 메일에만 쓴다.
+    static var machine: String {
+        var info = utsname(); uname(&info)
+        return withUnsafePointer(to: &info.machine) { $0.withMemoryRebound(to: CChar.self, capacity: 1) { String(cString: $0) } }
+    }
+
+    /// 친구에게 알려주기: 앱 소개 글과 스토어 주소를 공유 창으로.
+    private func shareText(_ text: String) -> String {
+        guard !text.isEmpty else { return "failed" }
+        DispatchQueue.main.async {
+            let sheet = UIActivityViewController(activityItems: [text], applicationActivities: nil)
+            sheet.popoverPresentationController?.sourceView = self.view
+            sheet.popoverPresentationController?.sourceRect = CGRect(x: self.view.bounds.midX, y: self.view.bounds.maxY - 80, width: 1, height: 1)
+            self.topController.present(sheet, animated: true)
+        }
+        return "shared"
+    }
+
+    /// 알림(주간 정리)을 눌러 들어왔을 때: 오늘의 정리를 연다.
+    func openLaunch(_ to: String) {
+        pendingLaunch = to
+        runJS("window.PhotoSokLaunch && PhotoSokLaunch.run()")
     }
 
     var topController: UIViewController {
@@ -244,6 +295,17 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
           r.fonts = document.fonts ? document.fonts.status : '';
           const pdf = new Blob(['%PDF-1.4 selftest'], { type: 'application/pdf' });
           r.save = await PhotoSokApp.save(pdf, 'selftest.pdf');
+          // 1.37 공간 확보(사진 보관함): 권한·목록·썸네일·원본
+          try {
+            r.media = PhotoSokNative.mediaStatus();
+            const recent = await (await fetch('media/list/recent/10.json')).json();
+            const big = await (await fetch('media/list/big/0.json')).json();
+            r.mediaRecent = recent.length; r.mediaBig = big.length; r.mediaSize = recent[0] && recent[0].size;
+            if (recent[0]) {
+              r.thumb = (await fetch('media/thumb/' + recent[0].id + '/200')).status;
+              r.full = (await fetch('media/full/' + recent[0].id)).status;
+            }
+          } catch (e) { r.mediaError = String(e); }
           r.errors = (window.__selftestErrors || []).slice(0, 5);
         } catch (e) { r.error = String(e && e.stack || e); }
         return JSON.stringify(r);
@@ -262,14 +324,47 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
     }
 }
 
+/// 시간이 걸리는 응답(사진 보관함)을 다른 줄에서 만들어 돌려줄 때 쓴다. 웹 화면이 그새 요청을 멈췄으면 아무것도 하지 않는다.
+final class WKURLSchemeTaskBox {
+    private let task: WKURLSchemeTask
+    private(set) var stopped = false
+    var finished: (() -> Void)?
+    init(_ task: WKURLSchemeTask) { self.task = task }
+    func stop() { stopped = true }
+    func respond(url: URL, status: Int, mime: String, data: Data) {
+        DispatchQueue.main.async {
+            guard !self.stopped else { return }
+            let headers = ["Content-Type": mime, "Content-Length": "\(data.count)", "Cache-Control": "no-cache"]
+            self.task.didReceive(HTTPURLResponse(url: url, statusCode: status, httpVersion: "HTTP/1.1", headerFields: headers)!)
+            self.task.didReceive(data)
+            self.task.didFinish()
+            self.stopped = true
+            self.finished?(); self.finished = nil
+        }
+    }
+}
+
 /// 앱 안의 웹 파일(www/)을 app://localhost/ 주소로 준다. 모듈 스크립트·wasm 이 동작하도록 형식(MIME)을 정확히 붙인다.
+/// app://localhost/media/… 는 사진 보관함(공간 확보·오늘의 정리, PhotoLibrary)이 답한다.
 final class AppFiles: NSObject, WKURLSchemeHandler {
     private let root = Bundle.main.resourceURL!.appendingPathComponent("www", isDirectory: true)
+    private weak var host: WebViewController?
+    private var running: [ObjectIdentifier: WKURLSchemeTaskBox] = [:]
+
+    init(host: WebViewController) { self.host = host }
 
     func webView(_ webView: WKWebView, start task: WKURLSchemeTask) {
         guard let url = task.request.url else { return task.didFailWithError(URLError(.badURL)) }
         var path = url.path
         while path.hasPrefix("/") { path.removeFirst() }
+        if path.hasPrefix("media/"), let host {
+            let box = WKURLSchemeTaskBox(task)
+            let key = ObjectIdentifier(task)
+            running[key] = box
+            box.finished = { [weak self] in self?.running.removeValue(forKey: key) }
+            host.photos.handle(path: String(path.dropFirst("media/".count)), url: url, task: box)
+            return
+        }
         if path.isEmpty || path.hasSuffix("/") { path += "index.html" }
         let file = root.appendingPathComponent(path).standardizedFileURL
         guard file.path.hasPrefix(root.standardizedFileURL.path),
@@ -284,7 +379,9 @@ final class AppFiles: NSObject, WKURLSchemeHandler {
         task.didFinish()
     }
 
-    func webView(_ webView: WKWebView, stop task: WKURLSchemeTask) {}
+    func webView(_ webView: WKWebView, stop task: WKURLSchemeTask) {
+        running.removeValue(forKey: ObjectIdentifier(task))?.stop()
+    }
 
     static func mime(_ ext: String) -> String {
         switch ext.lowercased() {

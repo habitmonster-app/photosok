@@ -3,5 +3,5 @@
 "CFBundleName" = "Photo Butler";
 "NSCameraUsageDescription" = "Máy ảnh chỉ được dùng khi bạn chụp. Ảnh không bao giờ rời khỏi điện thoại.";
 "NSPhotoLibraryAddUsageDescription" = "Cần quyền thêm ảnh để lưu ảnh đã xong vào ứng dụng Ảnh.";
-"NSPhotoLibraryUsageDescription" = "Chỉ mở những ảnh bạn chọn. Ảnh không bao giờ rời khỏi điện thoại.";
+"NSPhotoLibraryUsageDescription" = "Chỉ xem thư viện ảnh để tìm ảnh lớn, ảnh trùng và ảnh chụp màn hình trong Giải phóng dung lượng và Dọn dẹp hằng ngày. Ảnh không bao giờ rời khỏi điện thoại.";
 "NSUserTrackingUsageDescription" = "Nếu cho phép, quảng cáo sẽ hợp sở thích của bạn. Không cho phép thì mọi tính năng vẫn như cũ.";

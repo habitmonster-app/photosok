@@ -1,14 +1,32 @@
 import UIKit
+import UserNotifications
 import WidgetKit
 
 /// 사진집사 아이폰 앱.
 /// 웹앱(www/)을 앱 안에 넣어 인터넷 없이 연다. 사진·PDF는 기기 밖으로 보내지 않는다(인터넷은 광고에만 쓴다).
 /// 웹이 못 하는 일(사진 앱 저장, 파일 저장, 다른 앱으로 공유, 광고)은 앱이 맡는다.
 @main
-final class AppDelegate: UIResponder, UIApplicationDelegate {
+final class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         Files.clearOutbox()
+        Stats.start()
+        UNUserNotificationCenter.current().delegate = self
+        Weekly.refresh()
         return true
+    }
+
+    // 주간 정리 알림을 누르면 오늘의 정리를 연다.
+    func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse, withCompletionHandler completionHandler: @escaping () -> Void) {
+        if let to = response.notification.request.content.userInfo["launch"] as? String {
+            let scene = UIApplication.shared.connectedScenes.compactMap { $0.delegate as? SceneDelegate }.first
+            if let web = scene?.window?.rootViewController as? WebViewController { web.openLaunch(to) }
+            else { SceneDelegate.pendingLaunch = to }
+        }
+        completionHandler()
+    }
+
+    func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent notification: UNNotification, withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void) {
+        completionHandler([.banner, .sound])
     }
 
     func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession, options: UIScene.ConnectionOptions) -> UISceneConfiguration {
@@ -18,11 +36,14 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
 
 final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     var window: UIWindow?
+    static var pendingLaunch = ""
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let windowScene = scene as? UIWindowScene else { return }
         let window = UIWindow(windowScene: windowScene)
-        window.rootViewController = WebViewController()
+        let web = WebViewController()
+        web.pendingLaunch = Self.pendingLaunch; Self.pendingLaunch = ""
+        window.rootViewController = web
         window.backgroundColor = Theme.dark.background
         window.makeKeyAndVisible()
         self.window = window
@@ -30,6 +51,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     func sceneDidBecomeActive(_ scene: UIScene) {
         (window?.rootViewController as? WebViewController)?.didBecomeActive()
+        Weekly.refresh()
     }
 
     // 앱을 나갈 때 홈 화면 위젯(남은 저장공간)을 새로 맞춘다.

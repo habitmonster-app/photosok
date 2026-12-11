@@ -63,6 +63,7 @@
 
   function record(kind, count, bytes) {
     bytes = Math.round(Number(bytes) || 0); if (bytes <= 0) return;
+    window.PhotoSokStats?.log(kind === 'shrink' ? 'photos_saved' : 'cleanup_done', { kind, count: count || 0, mb: Math.round(bytes / 1e5) / 10 });
     const now = Date.now();
     try {
       localStorage.setItem(TOTAL, String(total() + bytes));

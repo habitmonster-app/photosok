@@ -71,7 +71,11 @@
     dialog.addEventListener('cancel', e => { if (busy()) { e.preventDefault(); big.stop = sim.stop = dup.stop = blur.stop = true; } });
     dialog.querySelectorAll('[data-ctab]').forEach(b => b.onclick = () => { if (busy()) return; tab = b.dataset.ctab; render(); load(); b.scrollIntoView({ block: 'nearest', inline: 'center' }); });
   }
-  function el(html) { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; }
+  // 아이폰(1.37부터)에서는 안내 글의 '안드로이드'·'갤러리'를 아이폰 말로 바꾼다.
+  const IOS = document.documentElement.classList.contains('ios-app');
+  const OS_SWAP = [['안드로이드가 꼭 다시', '아이폰이 꼭 다시'], ['휴지통으로 보낼지 안드로이드가', '지울지 아이폰이'], ['갤러리를 살펴봐야', '사진 보관함을 살펴봐야'], ['갤러리의 동영상을', '사진 보관함의 동영상을'], ['갤러리 사진을 이미', '사진 보관함의 사진을 이미']];
+  const os = s => (IOS ? OS_SWAP.reduce((t, [a, b]) => t.split(a).join(b), s) : s);
+  function el(html) { const t = document.createElement('template'); t.innerHTML = os(html).trim(); return t.content.firstElementChild; }
   function setBar(html) { const bar = $('cleanBar'); bar.hidden = !html; bar.innerHTML = html || ''; return bar; }
 
   function render() {
@@ -163,7 +167,7 @@
     }
     $('bigProg').value = list.length;
     if (!done.length) { big.running = false; toast(skipped ? '더 작아지는 사진이 없었어요. 바뀐 것은 없어요.' : '사진을 줄이지 못했어요.', !skipped); render(); return; }
-    $('bigProgText').textContent = '원본을 휴지통으로 보낼지 안드로이드가 물어봐요.';
+    $('bigProgText').textContent = os('원본을 휴지통으로 보낼지 안드로이드가 물어봐요.');
     const ok = await askTrash(done.map(d => d.orig));
     big.running = false;
     if (!ok) {
@@ -190,7 +194,7 @@
     body.append(el(`<div class="fs-empty"><div class="fs-badge ok"><svg><use href="#i-check"/></svg></div><h3>${title}</h3><p>${text}</p>${total > freed ? `<p class="fs-total">지금까지 모두 ${fmt(total)} 비웠어요</p>` : ''}${window.PhotoSokHistory ? '<button type="button" class="text-button" id="cleanHistory">정리 기록 보기</button>' : ''}</div>`));
     $('cleanHistory')?.addEventListener('click', () => window.PhotoSokHistory.open());
     const asked = window.PhotoSokReview ? window.PhotoSokReview.afterCleanup(freed) : false;
-    if (!asked) window.PhotoSokAds?.afterSave('갤러리');
+    if (!asked) window.PhotoSokAds?.afterSave(IOS ? '사진 앱' : '갤러리');
     setBar(`<button type="button" class="primary fs-main" id="cleanAgain">계속 정리하기</button>`).querySelector('#cleanAgain').onclick = () => render();
   }
 

@@ -3,6 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
+// 사용 기록(파이어베이스 애널리틱스): 파이어베이스 콘솔에서 받은 google-services.json 이 이 폴더에 있을 때만 켠다.
+// 이 파일은 비밀이 아니라서(앱 안에 그대로 들어가는 설정) 저장소에 넣는다. 없으면 분석 없이 예전처럼 빌드된다.
+if (file("google-services.json").exists()) apply(plugin = "com.google.gms.google-services")
+
 // 웹앱(../../dist)을 그대로 앱 안에 넣는다. 인터넷 없이 앱 안에서만 열린다.
 val webDist = rootProject.projectDir.resolve("../dist")
 val copyWeb by tasks.registering(Sync::class) {
@@ -33,7 +37,7 @@ android {
         targetSdk = 36
         // CI 빌드 번호를 버전으로: 덮어 설치 가능
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-        versionName = "1.36." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+        versionName = "1.37." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
     }
 
     signingConfigs {
@@ -90,6 +94,8 @@ android {
 tasks.named("preBuild") { dependsOn(copyWeb) }
 
 dependencies {
+    implementation(platform("com.google.firebase:firebase-bom:33.7.0"))
+    implementation("com.google.firebase:firebase-analytics")
     implementation("androidx.webkit:webkit:1.11.0")
     implementation("androidx.core:core-ktx:1.13.1")
     // 주간 정리 알림 예약(1.35)

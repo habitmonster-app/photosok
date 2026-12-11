@@ -8,18 +8,26 @@
   try { seen = localStorage.getItem(KEY) === '1'; } catch (_) {}
   if (!force && (seen || navigator.webdriver)) return;
 
-  // 아이폰 앱에는 공간 확보가 없어서 그 안내를 뺀다.
-  const IOS = document.documentElement.classList.contains('ios-app');
+  // 1.37: 가장 많이 찾는 "폰 용량 부족"(공간 확보)을 먼저 보여 주고, 마지막 장에서 바로 해 볼 수 있게 한다.
+  // 공간 확보를 못 쓰는 곳(웹, 안드로이드 10 이하)에서는 그 장을 빼고 '사진 줄이기'만 권한다.
+  const bridge = window.PhotoSokNative;
+  let canClean = false;
+  try { canClean = !!(bridge && typeof bridge.mediaStatus === 'function' && bridge.mediaStatus() !== 'unsupported'); } catch (_) {}
   const SLIDES = [
+    ...(canClean ? [{ art: '<div class="ob-big"><s>저장공간 가득</s><b>-2.4GB</b></div>', title: '폰 용량, 사진부터 비워요', text: '큰 사진은 줄여 바꾸고, 똑같은 사진·스크린샷·큰 동영상은 골라 지워요. 지운 사진은 30일 안에 되살릴 수 있어요.' }] : []),
     { art: '<div class="ob-big"><s>5.2MB</s><b>480KB</b></div>', title: '원하는 용량으로 딱', text: '100KB, 200KB, 500KB… 고르면 그 이하로 맞춰요. 원본 사진은 그대로 남아요.' },
-    { art: '<div class="ob-icon"><svg><use href="#i-lock"/></svg></div>', title: '고른 사진만 열어요', text: IOS ? '사진 접근 권한 없이 고른 사진만 열어요. 파일은 휴대폰 밖으로 보내지 않아요.' : '줄이기·꾸미기는 사진 접근 권한 없이 써요. 공간 확보를 쓸 때만 갤러리 권한을 물어요. 파일은 휴대폰 밖으로 보내지 않아요.' },
-    { art: '<div class="ob-chips"><span>사진 규격 맞추기</span><span>꾸미기</span><span>개인정보 가리기</span><span>PDF로 모으기</span></div>', title: '용량부터 꾸미기까지', text: '사진 크기 맞추기, 필터와 글씨, 개인정보 가리기까지 한 앱에서 해요.' },
+    { art: '<div class="ob-icon"><svg><use href="#i-lock"/></svg></div>', title: '사진은 휴대폰 안에서만', text: canClean ? '줄이기·꾸미기는 사진 접근 권한 없이 써요. 공간 확보를 쓸 때만 사진 접근 권한을 물어요. 파일은 휴대폰 밖으로 보내지 않아요.' : '사진 접근 권한 없이 고른 사진만 열어요. 파일은 휴대폰 밖으로 보내지 않아요.' },
   ];
+  const log = (action, at) => window.PhotoSokStats?.log('onboarding', { action, slide: at + 1 });
   const d = document.createElement('dialog');
   d.id = 'onboard'; d.className = 'onboard';
   d.innerHTML = `<div class="ob-track">${SLIDES.map((s, i) => `<section class="ob-slide" aria-hidden="${i ? 'true' : 'false'}"><div class="ob-art">${s.art}</div><h2>${s.title}</h2><p>${s.text}</p></section>`).join('')}</div>
     <div class="ob-dots" aria-hidden="true">${SLIDES.map(() => '<i></i>').join('')}</div>
-    <div class="ob-actions"><button type="button" class="ob-skip" id="obSkip">건너뛰기</button><button type="button" class="primary ob-next" id="obNext" autofocus>다음</button></div>`;
+    <div class="ob-actions" id="obSteps"><button type="button" class="ob-skip" id="obSkip">건너뛰기</button><button type="button" class="primary ob-next" id="obNext" autofocus>다음</button></div>
+    <div class="ob-actions ob-final" id="obFinal" hidden>
+      ${canClean ? '<button type="button" class="primary ob-next" id="obClean">공간 확보부터 해 보기</button><button type="button" class="ob-next ob-alt" id="obShrink">사진 줄이기부터 할게요</button>' : '<button type="button" class="primary ob-next" id="obShrink">사진 골라 줄여 보기</button>'}
+      <button type="button" class="ob-skip" id="obLater">그냥 둘러볼게요</button>
+    </div>`;
   let i = 0;
   const track = () => d.querySelector('.ob-track');
   function show(n) {
@@ -27,18 +35,23 @@
     track().style.transform = `translateX(${-i * 100}%)`;
     d.querySelectorAll('.ob-slide').forEach((s, k) => s.setAttribute('aria-hidden', k !== i));
     d.querySelectorAll('.ob-dots i').forEach((dot, k) => dot.classList.toggle('on', k === i));
-    d.querySelector('#obNext').textContent = i === SLIDES.length - 1 ? '시작하기' : '다음';
-    d.querySelector('#obSkip').style.visibility = i === SLIDES.length - 1 ? 'hidden' : 'visible';
+    const last = i === SLIDES.length - 1;
+    d.querySelector('#obSteps').hidden = last;
+    d.querySelector('#obFinal').hidden = !last;
   }
-  function done() {
+  function done(then) {
     try { localStorage.setItem(KEY, '1'); } catch (_) {}
     d.close();
+    if (then) setTimeout(then, 60);
   }
   function init() {
     document.body.append(d);
-    d.querySelector('#obSkip').onclick = done;
-    d.querySelector('#obNext').onclick = () => i === SLIDES.length - 1 ? done() : show(i + 1);
-    d.addEventListener('cancel', e => { e.preventDefault(); done(); });
+    d.querySelector('#obSkip').onclick = () => { log('skip', i); done(); };
+    d.querySelector('#obNext').onclick = () => show(i + 1);
+    d.querySelector('#obLater').onclick = () => { log('browse', i); done(); };
+    d.querySelector('#obClean')?.addEventListener('click', () => { log('clean', i); done(() => window.PhotoSokCleanup?.open()); });
+    d.querySelector('#obShrink').onclick = () => { log('shrink', i); done(() => document.getElementById('heroGo')?.click()); };
+    d.addEventListener('cancel', e => { e.preventDefault(); log('skip', i); done(); });
     d.addEventListener('close', () => d.remove());
     // 손가락으로 넘기기
     let x0 = null;
