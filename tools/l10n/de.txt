@@ -1201,3 +1201,44 @@
 1200|$1 Seiten mit Titel · $2 Fotos
 1201|Seite $1 von $2 wird erstellt…
 1202|Dein Wachstumsbuch mit $1 Seiten ist fertig ($2MB)
+1203|Haustier
+1204|Wachstums- & Erinnerungsalbum
+1205|Kinder, Haustiere, Paare – Monat für Monat
+1206|Fotobuch als PDF
+1207|Album schließen
+1208|Deine liebsten Fotos, Monat für Monat
+1209|Gib ein Startdatum ein, etwa den Geburtstag deines Kindes, den Tag, an dem dein Haustier einzog, oder den Tag, an dem ihr euch kennengelernt habt, und wir sortieren die Fotos auf deinem Handy nach Aufnahmedatum in Monate. Aus deiner Auswahl wird ein Fotobuch als PDF.
+1210|Album bearbeiten
+1211|Neues Album
+1212|+ Neues Album
+1213|Wofür ist dieses Album?
+1214|Kind
+1215|Paar
+1216|Ich & mehr
+1217|Geburtstag oder Einzugstag
+1218|Der Tag, an dem ihr euch kennengelernt habt
+1219|Startdatum
+1220|z. B. Coco
+1221|z. B. Wir zwei
+1222|z. B. Training, Unser Zuhause
+1223|Name und Datum bleiben auf diesem Handy. Das Datum dient nur zum Zählen der Monate.
+1224|Dieses Album löschen
+1225|Um Fotos nach Monaten zu sortieren, müssen wir die Fotos auf deinem Handy ansehen. Sie verlassen dein Handy nie.
+1226|Erster gemeinsamer Monat
+1227|1 Jahr zusammen
+1228|1. Jahrestag
+1229|1 Jahr
+1230|Fotobuch erstellen
+1231|Keine Fotos nach diesem Datum gefunden. Bitte prüfe das Datum.
+1232|Keine Fotos nach diesem Datum
+1233|Prüfe das Datum. Wenn du nur einige Fotos freigegeben hast, gib mehr frei.
+1234|Fotobuch-PDF erstellen
+1235|Erinnerungsalbum von $1
+1236|$1 Monate zusammen
+1237|$1 Monate seit wir uns kennen
+1238|$1 Monate dabei
+1239|Zusammen seit $1
+1240|Gestartet am $1
+1241|$1 Jahre
+1242|Dein Fotobuch mit $1 Seiten ist fertig ($2MB)
+1243|$1 Jahre

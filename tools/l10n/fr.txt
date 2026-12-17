@@ -1201,3 +1201,44 @@
 1200|$1 pages avec couverture · $2 photos
 1201|Création de la page $1 sur $2…
 1202|Votre livre de $1 pages est prêt ($2MB)
+1203|Animal
+1204|Album de croissance et souvenirs
+1205|Enfants, animaux, couples, mois par mois
+1206|Livre photo en PDF
+1207|Fermer l'album
+1208|Vos photos précieuses, mois par mois
+1209|Ajoutez une date de départ, comme l'anniversaire de votre enfant, le jour où votre animal est arrivé ou le jour de votre rencontre : nous classons les photos de votre téléphone par mois selon leur date de prise. Faites de votre sélection un livre photo en PDF.
+1210|Modifier l'album
+1211|Nouvel album
+1212|+ Nouvel album
+1213|À quoi sert cet album ?
+1214|Enfant
+1215|Couple
+1216|Moi et plus
+1217|Anniversaire ou jour d'adoption
+1218|Le jour de votre rencontre
+1219|Date de début
+1220|ex. : Coco
+1221|ex. : Nous deux
+1222|ex. : Sport, Notre maison
+1223|Le nom et la date restent sur ce téléphone. La date sert uniquement à compter les mois.
+1224|Supprimer cet album
+1225|Pour classer les photos par mois, nous devons parcourir les photos de votre téléphone. Elles ne quittent jamais votre téléphone.
+1226|Premier mois ensemble
+1227|1 an ensemble
+1228|1er anniversaire
+1229|1 an
+1230|Créer un livre photo
+1231|Aucune photo après cette date. Vérifiez la date.
+1232|Aucune photo prise après cette date
+1233|Vérifiez la date. Si vous n'avez autorisé que certaines photos, autorisez-en davantage.
+1234|Créer le livre photo en PDF
+1235|Album souvenirs de $1
+1236|$1 mois ensemble
+1237|$1 mois depuis notre rencontre
+1238|$1 mois
+1239|Ensemble depuis le $1
+1240|Commencé le $1
+1241|$1 ans
+1242|Votre livre photo de $1 pages est prêt ($2MB)
+1243|$1 ans

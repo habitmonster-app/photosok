@@ -1201,3 +1201,44 @@
 1200|$1 halaman termasuk sampul · $2 foto
 1201|Membuat halaman $1 dari $2…
 1202|Buku tumbuh kembang $1 halaman sudah jadi ($2MB)
+1203|Hewan peliharaan
+1204|Album tumbuh kembang & kenangan
+1205|Anak, hewan, pasangan, per bulan
+1206|Buku foto PDF
+1207|Tutup album
+1208|Foto berhargamu, bulan demi bulan
+1209|Masukkan tanggal awal, seperti ulang tahun anak, hari hewan peliharaan datang, atau hari pertama bertemu, kami akan mengelompokkan foto di HP per bulan berdasarkan tanggal pengambilan. Jadikan pilihanmu buku foto PDF.
+1210|Ubah album
+1211|Album baru
+1212|+ Album baru
+1213|Album ini untuk apa?
+1214|Anak
+1215|Pasangan
+1216|Saya & lainnya
+1217|Ulang tahun atau hari adopsi
+1218|Hari pertama bertemu
+1219|Tanggal mulai
+1220|mis. Coco
+1221|mis. Kita berdua
+1222|mis. Catatan olahraga, Rumah kita
+1223|Nama dan tanggal hanya disimpan di HP ini. Tanggal hanya dipakai untuk menghitung bulan.
+1224|Hapus album ini
+1225|Untuk mengelompokkan foto per bulan, kami perlu melihat foto di HP-mu. Foto tidak pernah keluar dari HP.
+1226|Bulan pertama bersama
+1227|1 tahun bersama
+1228|Anniversary pertama
+1229|1 tahun
+1230|Buat buku foto
+1231|Tidak ada foto setelah tanggal itu. Periksa tanggalnya.
+1232|Tidak ada foto setelah tanggal itu
+1233|Periksa tanggalnya. Jika kamu hanya mengizinkan sebagian foto, izinkan lebih banyak.
+1234|Buat PDF buku foto
+1235|Album kenangan $1
+1236|$1 bulan bersama
+1237|$1 bulan sejak bertemu
+1238|$1 bulan berjalan
+1239|Bersama sejak $1
+1240|Mulai $1
+1241|$1 tahun
+1242|Buku foto $1 halaman sudah jadi ($2MB)
+1243|$1 tahun

@@ -1,6 +1,7 @@
 'use strict';
-// 아이 성장 앨범(1.38): 아이 이름·생일을 넣으면 갤러리 사진을 찍은 날짜로 "생후 N개월"별로 나눠 보여 주고,
-// 고른 사진으로 성장책 PDF(표지 + 월령별 페이지)를 만든다.
+// 성장·추억 앨범(1.38): 아이·반려동물·커플·나/기타 앨범마다 기준 날짜(생일, 데려온 날, 처음 만난 날, 시작한 날)를 넣으면
+// 휴대폰 사진을 찍은 날짜로 "N개월"별로 나눠 보여 주고, 고른 사진으로 포토북 PDF(표지 + 개월별 페이지)를 만든다.
+// 종류(type)는 문구만 바꾼다(정리 방식은 같다). 예전에 만든 앨범은 type 이 없으면 아이(kid).
 // - 사진은 휴대폰 밖으로 보내지 않는다. 고른 사진은 번호(id)와 찍은 날짜만 이 기기(localStorage)에 적어 둔다.
 // - 갤러리 목록은 앱의 /media/list/since/<생일 밀리초>.json (안드로이드 MainActivity, 아이폰 PhotoLibrary).
 // - 앱(안드로이드·아이폰)에서만 보인다. 웹에는 갤러리 목록이 없어서 처음 화면 칸을 숨긴다.
@@ -31,6 +32,15 @@
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (_) {} };
   const kid = () => data.kids.find(k => k.id === data.cur) || data.kids[0] || null;
 
+  // ---- 앨범 종류: 날짜 이름과 개월 문구만 다르다 ----
+  const TYPES = {
+    kid: { label: '아이', icon: 'i-baby', date: '생일', ph: '예: 지안', first: '태어난 첫 달', one: '첫 돌', age: n => `생후 ${n}개월`, year: n => `만 ${n}살`, since: d => `${d} 태어남`, title: n => `${n}의 성장 앨범` },
+    pet: { label: '반려동물', icon: 'i-paw', date: '생일 또는 데려온 날', ph: '예: 콩이', first: '처음 만난 달', one: '함께한 1년', age: n => `함께한 지 ${n}개월`, year: n => `만 ${n}년`, since: d => `${d}부터 함께`, title: n => `${n}의 성장 앨범` },
+    couple: { label: '커플', icon: 'i-heart', date: '처음 만난 날', ph: '예: 우리 둘', first: '처음 만난 달', one: '1주년', age: n => `만난 지 ${n}개월`, year: n => `만 ${n}년`, since: d => `${d}부터 함께`, title: n => `${n}의 추억 앨범` },
+    other: { label: '나·기타', icon: 'i-image', date: '시작한 날', ph: '예: 운동 기록, 우리 집', first: '첫 달', one: '1년', age: n => `시작한 지 ${n}개월`, year: n => `만 ${n}년`, since: d => `${d} 시작`, title: n => `${n}의 추억 앨범` },
+  };
+  const typeOf = k => TYPES[k?.type] || TYPES.kid;
+
   // ---- 나이 계산 ----
   const birthOf = k => { const [y, m, d] = k.birth.split('-').map(Number); return new Date(y, m - 1, d); };
   function addMonths(b, n) {
@@ -47,10 +57,11 @@
   }
   // 섹션 번호: 0~23 = 개월, 102 = 만 2살, 103 = 만 3살 …
   const sectionOf = (b, t) => { const m = monthsOld(b, t); return m < 0 ? -1 : m < 24 ? m : 100 + Math.floor(m / 12); };
-  function sectionLabel(s) {
-    if (s >= 100) return `만 ${s - 100}살`;
-    if (s === 0) return '태어난 첫 달';
-    if (s === 12) return '12개월 · 첫 돌';
+  function sectionLabel(s, k = kid()) {
+    const t = typeOf(k);
+    if (s >= 100) return t.year(s - 100);
+    if (s === 0) return t.first;
+    if (s === 12) return `12개월 · ${t.one}`;
     return `${s}개월`;
   }
   function sectionRange(b, s) {
@@ -98,7 +109,7 @@
     dialog = document.createElement('dialog');
     dialog.id = 'growDialog'; dialog.className = 'fullsheet';
     dialog.innerHTML = `
-      <div class="fs-head"><button type="button" class="icon-button" id="growClose" aria-label="성장 앨범 닫기"><svg><use href="#i-back"/></svg></button><h2 id="growTitle">아이 성장 앨범</h2></div>
+      <div class="fs-head"><button type="button" class="icon-button" id="growClose" aria-label="앨범 닫기"><svg><use href="#i-back"/></svg></button><h2 id="growTitle">아이 성장 앨범</h2></div>
       <div class="fs-body" id="growBody"></div>
       <div class="fs-bar" id="growBar" hidden></div>`;
     document.body.append(dialog);
@@ -129,27 +140,35 @@
   }
 
   function renderIntro(body) {
-    setTitle('아이 성장 앨범');
-    body.append(el(`<div class="fs-empty"><div class="fs-badge gr-badge"><svg><use href="#i-baby"/></svg></div><h3>아이 사진, 개월별로 한눈에</h3>
-      <p>이름과 생일만 넣으면 휴대폰 사진을 찍은 날짜로 "생후 몇 개월"별로 나눠 드려요. 골라 둔 사진은 성장책 PDF로 만들 수 있어요.</p>
-      <ul class="fs-points"><li>사진은 휴대폰 밖으로 보내지 않아요.</li><li>생일 기준 0~23개월은 한 달씩, 그 뒤로는 한 해씩 정리해요.</li><li>성장책은 PDF로 저장해서 인화소에 맡기거나 집에서 인쇄해요.</li></ul>
-      <button type="button" class="primary fs-main" id="growStart">아이 추가하기</button></div>`));
-    $('growStart').onclick = () => { view = 'form'; formFor = null; render(); };
+    setTitle('성장·추억 앨범');
+    body.append(el(`<div class="fs-empty"><div class="fs-badge gr-badge"><svg><use href="#i-heart"/></svg></div><h3>소중한 사진, 개월별로 한눈에</h3>
+      <p>아이 생일, 반려동물을 데려온 날, 처음 만난 날처럼 기준 날짜만 넣으면 휴대폰 사진을 찍은 날짜로 개월별로 나눠 드려요. 골라 둔 사진은 포토북 PDF로 만들 수 있어요.</p>
+      <ul class="fs-points"><li>사진은 휴대폰 밖으로 보내지 않아요.</li><li>0~23개월은 한 달씩, 그 뒤로는 한 해씩 정리해요.</li><li>포토북은 PDF로 저장해서 인화소에 맡기거나 집에서 인쇄해요.</li></ul>
+      <button type="button" class="primary fs-main" id="growStart">앨범 만들기</button></div>`));
+    $('growStart').onclick = () => { view = 'form'; formFor = null; formType = null; render(); };
   }
 
-  let formFor = null;
+  let formFor = null, formType = null;
   function renderForm(body) {
     const k = formFor ? data.kids.find(x => x.id === formFor) : null;
-    setTitle(k ? '아이 정보 고치기' : '아이 추가하기');
+    setTitle(k ? '앨범 정보 고치기' : '새 앨범');
+    let type = k?.type || formType || 'kid';
     const today = new Date(); const max = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
     body.append(el(`<form class="gr-form" id="growForm" autocomplete="off">
+      <p class="field-label">어떤 앨범인가요?</p>
+      <div class="fs-row gr-types">${Object.entries(TYPES).map(([v, t]) => `<button type="button" class="chip${v === type ? ' on' : ''}" data-v="${v}"><svg><use href="#${t.icon}"/></svg>${t.label}</button>`).join('')}</div>
       <label class="field-label" for="growName">이름 (애칭도 좋아요)</label>
-      <input id="growName" maxlength="20" required placeholder="예: 지안" value="${k ? esc(k.name) : ''}">
-      <label class="field-label" for="growBirth">생일</label>
+      <input id="growName" maxlength="20" required placeholder="${typeOf({ type }).ph}" value="${k ? esc(k.name) : ''}">
+      <label class="field-label" for="growBirth" id="growDateLabel">${typeOf({ type }).date}</label>
       <input id="growBirth" type="date" required min="1990-01-01" max="${max}" value="${k ? k.birth : ''}">
-      <p class="fs-note">이름과 생일은 이 휴대폰에만 저장돼요. 생일은 개월 수를 셀 때만 써요.</p>
-      ${k ? '<button type="button" class="text-button muted gr-remove" id="growRemove">이 아이 앨범 지우기</button>' : ''}
+      <p class="fs-note">이름과 날짜는 이 휴대폰에만 저장돼요. 날짜는 개월 수를 셀 때만 써요.</p>
+      ${k ? '<button type="button" class="text-button muted gr-remove" id="growRemove">이 앨범 지우기</button>' : ''}
     </form>`));
+    $('growForm').querySelectorAll('.gr-types .chip').forEach(c => c.onclick = () => {
+      type = c.dataset.v; formType = type;
+      $('growForm').querySelectorAll('.gr-types .chip').forEach(x => x.classList.toggle('on', x === c));
+      $('growDateLabel').textContent = T(TYPES[type].date); $('growName').placeholder = T(TYPES[type].ph);
+    });
     const bar = setBar(`<button type="button" class="primary fs-main" id="growSave">${k ? '저장' : '앨범 만들기'}</button>`);
     const submit = () => {
       const name = $('growName').value.trim(), birth = $('growBirth').value;
@@ -157,10 +176,10 @@
       if (!/^\d{4}-\d{2}-\d{2}$/.test(birth) || birth > max) { $('growBirth').focus(); return; }
       if (k) {
         if (k.birth !== birth) gallery = null;
-        k.name = name; k.birth = birth;
+        k.name = name; k.birth = birth; k.type = type;
       } else {
         const id = 'k' + Date.now().toString(36);
-        data.kids.push({ id, name, birth, photos: [], notes: {}, cover: null });
+        data.kids.push({ id, type, name, birth, photos: [], notes: {}, cover: null });
         data.cur = id;
       }
       save(); view = 'timeline'; marked.clear(); render();
@@ -181,13 +200,13 @@
   function renderPermission(body) {
     setTitle(kid().name, true);
     body.append(el(`<div class="fs-empty"><div class="fs-badge gr-badge"><svg><use href="#i-image"/></svg></div><h3>사진을 보려면 허용이 필요해요</h3>
-      <p>찍은 날짜로 아이 사진을 개월별로 나누려면 휴대폰 사진을 살펴봐야 해요. 사진은 휴대폰 밖으로 보내지 않아요.</p>
+      <p>찍은 날짜로 사진을 개월별로 나누려면 휴대폰 사진을 살펴봐야 해요. 사진은 휴대폰 밖으로 보내지 않아요.</p>
       <button type="button" class="primary fs-main" id="growAllow">${mediaBlocked ? '설정에서 허용하기' : '사진 접근 허용하기'}</button></div>`));
     $('growAllow').onclick = () => mediaBlocked ? bridge.openAppSettings() : bridge.requestMedia();
   }
   window.addEventListener('photosok-media', e => { mediaBlocked = !!e.detail?.blocked; if (dialog?.open) render(); });
 
-  // 아이 고르기 줄(여러 아이)
+  // 앨범 고르기 줄(여러 앨범)
   function kidRow(k) {
     const row = el(`<div class="fs-row gr-kids"></div>`);
     for (const x of data.kids) {
@@ -200,8 +219,8 @@
     edit.onclick = () => { formFor = k.id; view = 'form'; render(); };
     row.append(edit);
     if (data.kids.length < MAX_KIDS) {
-      const add = el(`<button type="button" class="chip">＋ 아이 추가</button>`);
-      add.onclick = () => { formFor = null; view = 'form'; render(); };
+      const add = el(`<button type="button" class="chip">＋ 새 앨범</button>`);
+      add.onclick = () => { formFor = null; formType = null; view = 'form'; render(); };
       row.append(add);
     }
     return row;
@@ -212,7 +231,7 @@
     setTitle(k.name, true);
     body.append(kidRow(k));
     const age = Math.max(0, monthsOld(b, Date.now()));
-    body.append(el(`<div class="fs-summary"><strong>${k.photos.length}장</strong><span>생후 ${age}개월 · ${ymd(b)} 태어남</span></div>`));
+    body.append(el(`<div class="fs-summary"><strong>${k.photos.length}장</strong><span>${typeOf(k).age(age)} · ${typeOf(k).since(ymd(b))}</span></div>`));
     showNotice(body);
     loadGallery(k).catch(() => {}); // 아이폰은 목록을 한 번 받아야 썸네일 번호를 안다
     if (!k.photos.length) {
@@ -231,7 +250,7 @@
     const cover = coverId(k);
     for (const [s, list] of group(b, k.photos)) {
       const g = el(`<section class="gr-sec"><div class="gr-sec-head"><h3>${sectionLabel(s)}</h3><span>${rangeText(b, s)} · ${list.length}장</span></div>
-        <input class="gr-memo" maxlength="60" placeholder="한 줄 메모 (성장책에 들어가요)"><div class="fs-grid"></div></section>`);
+        <input class="gr-memo" maxlength="60" placeholder="한 줄 메모 (포토북에 들어가요)"><div class="fs-grid"></div></section>`);
       const memo = g.querySelector('.gr-memo');
       memo.value = k.notes[s] || '';
       memo.onchange = () => { const v = memo.value.trim(); if (v) k.notes[s] = v; else delete k.notes[s]; save(); };
@@ -249,7 +268,7 @@
   function timelineBar() {
     const k = kid();
     if (!marked.size) {
-      const bar = setBar(`<button type="button" class="primary fs-main" id="growBook"><svg><use href="#i-pdf"/></svg>성장책 만들기</button>`);
+      const bar = setBar(`<button type="button" class="primary fs-main" id="growBook"><svg><use href="#i-pdf"/></svg>포토북 만들기</button>`);
       bar.querySelector('#growBook').onclick = () => { view = 'book'; book = null; render(); };
       return;
     }
@@ -290,7 +309,7 @@
     }
     save();
     notice = added ? `${months}개 묶음에서 사진 ${added}장을 골랐어요. 마음에 안 드는 사진은 눌러서 빼 주세요.`
-      : list.length ? '새로 고를 사진이 없어요. 모든 달에 이미 사진이 있어요.' : '생일 뒤에 찍은 사진을 찾지 못했어요. 생일을 확인해 주세요.';
+      : list.length ? '새로 고를 사진이 없어요. 모든 달에 이미 사진이 있어요.' : '그 날짜 뒤에 찍은 사진을 찾지 못했어요. 날짜를 확인해 주세요.';
     view = 'timeline'; render();
   }
 
@@ -309,7 +328,7 @@
     if (view !== 'pick') return;
     body.replaceChildren();
     const groups = group(b, list.filter(p => pick.shots || !isShot(p)));
-    if (!groups.length) { body.append(el(`<div class="fs-empty"><h3>생일 뒤에 찍은 사진이 없어요</h3><p>생일이 맞는지 확인해 주세요. 사진 접근을 일부만 허용했다면 더 허용해 주세요.</p></div>`)); return; }
+    if (!groups.length) { body.append(el(`<div class="fs-empty"><h3>그 날짜 뒤에 찍은 사진이 없어요</h3><p>날짜가 맞는지 확인해 주세요. 사진 접근을 일부만 허용했다면 더 허용해 주세요.</p></div>`)); return; }
     if (pick.sec == null || !groups.some(g => g[0] === pick.sec)) pick.sec = (groups.find(g => !g[1].some(p => pick.sel.has(p.id))) || groups[0])[0];
     const tabs = el(`<div class="gr-tabs" role="tablist"></div>`);
     for (const [s, ps] of groups) {
@@ -352,7 +371,7 @@
     };
   }
 
-  // ---- 성장책 ----
+  // ---- 포토북 ----
   const SHAPES = { a4: { w: 1240, h: 1754, pw: 595.276, ph: 841.89 }, square: { w: 1600, h: 1600, pw: 566.93, ph: 566.93 } };
   function bookPages(k, per) {
     const b = birthOf(k), pages = [{ kind: 'cover' }];
@@ -361,8 +380,8 @@
   }
   function renderBook(body) {
     const k = kid();
-    if (!book) book = { title: T(`${k.name}의 성장 앨범`), shape: 'a4', per: 4, memo: true, dates: true, blob: null, previews: [] };
-    setTitle('성장책 만들기');
+    if (!book) book = { title: T(typeOf(k).title(k.name)), shape: 'a4', per: 4, memo: true, dates: true, blob: null, previews: [] };
+    setTitle('포토북 만들기');
     if (!k.photos.length) { body.append(el(`<div class="fs-empty"><h3>먼저 사진을 골라 주세요</h3></div>`)); return; }
     const pages = bookPages(k, book.per);
     const form = el(`<div class="gr-book">
@@ -399,10 +418,10 @@
       bar.querySelector('#growShare').onclick = () => window.FileDelivery.share([new File([book.blob], fileName(), { type: 'application/pdf' })]);
       return;
     }
-    const bar = setBar(`<button type="button" class="primary fs-main" id="growMake"${ok ? '' : ' disabled'}><svg><use href="#i-pdf"/></svg>성장책 PDF 만들기</button>`);
+    const bar = setBar(`<button type="button" class="primary fs-main" id="growMake"${ok ? '' : ' disabled'}><svg><use href="#i-pdf"/></svg>포토북 PDF 만들기</button>`);
     bar.querySelector('#growMake').onclick = makeBook;
   }
-  const fileName = () => (book.title.trim() || T('성장 앨범')).replace(/[\\/:*?"<>|]+/g, ' ').trim() + '.pdf';
+  const fileName = () => (book.title.trim() || T('앨범')).replace(/[\\/:*?"<>|]+/g, ' ').trim() + '.pdf';
 
   async function fontsReady() { try { await Promise.all([document.fonts.load('800 60px Pretendard'), document.fonts.load('500 30px Pretendard')]); } catch (_) {} }
   async function bitmap(id) {
@@ -441,14 +460,14 @@
       drawCover(ctx, img, M, M, W - M * 2, ph, 36 * F); img?.close?.();
       ctx.textAlign = 'center';
       ctx.fillStyle = INK; ctx.font = `800 ${Math.round(76 * F)}px Pretendard, sans-serif`;
-      const tl = wrap(ctx, book.title.trim() || T(`${k.name}의 성장 앨범`), W - M * 2, 2);
+      const tl = wrap(ctx, book.title.trim() || T(typeOf(k).title(k.name)), W - M * 2, 2);
       let y = M + ph + 130 * F;
       for (const l of tl) { ctx.fillText(l, W / 2, y); y += 92 * F; }
       ctx.fillStyle = ACCENT; ctx.fillRect(W / 2 - 40 * F, y - 50 * F, 80 * F, 6 * F);
       ctx.fillStyle = SOFT; ctx.font = `500 ${Math.round(34 * F)}px Pretendard, sans-serif`;
-      ctx.fillText(T(`${ymd(b)} 태어남`), W / 2, y + 20 * F);
+      ctx.fillText(T(typeOf(k).since(ymd(b))), W / 2, y + 20 * F);
       const secs = group(b, k.photos).map(g => g[0]);
-      if (secs.length) ctx.fillText(T(sectionLabel(secs[0]).split(' · ')[0]) + '  –  ' + T(sectionLabel(secs[secs.length - 1]).split(' · ')[0]), W / 2, y + 72 * F);
+      if (secs.length) ctx.fillText(T(sectionLabel(secs[0], k).split(' · ')[0]) + '  –  ' + T(sectionLabel(secs[secs.length - 1], k).split(' · ')[0]), W / 2, y + 72 * F);
       return c;
     }
     // 머리: 개월 이름, 기간, 메모
@@ -456,7 +475,7 @@
     const tx = ctx.textAlign === 'right' ? W - M : M;
     let y = M + 64 * F;
     ctx.fillStyle = INK; ctx.font = `800 ${Math.round(64 * F)}px Pretendard, sans-serif`;
-    ctx.fillText(T(sectionLabel(page.s)), tx, y);
+    ctx.fillText(T(sectionLabel(page.s, k)), tx, y);
     y += 50 * F; ctx.fillStyle = SOFT; ctx.font = `500 ${Math.round(28 * F)}px Pretendard, sans-serif`;
     ctx.fillText(rangeText(b, page.s), tx, y);
     const memo = book.memo && page.first ? (k.notes[page.s] || '') : '';
@@ -527,7 +546,7 @@
         c.width = c.height = 1;
       }
       book.blob = writePdf(jpegs, S);
-      bar.value = 100; txt.textContent = T(`성장책 ${pages.length}쪽을 만들었어요 (${(book.blob.size / 1e6).toFixed(1)}MB)`);
+      bar.value = 100; txt.textContent = T(`포토북 ${pages.length}쪽을 만들었어요 (${(book.blob.size / 1e6).toFixed(1)}MB)`);
       window.PhotoSokStats?.log('grow_book', { pages: pages.length, photos: k.photos.length });
     } catch (e) {
       txt.textContent = T(building.stop ? '멈췄어요.' : '만들지 못했어요. 사진 수를 줄이거나 다시 시도해 주세요.');

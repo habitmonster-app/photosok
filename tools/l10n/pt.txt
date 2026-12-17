@@ -1201,3 +1201,44 @@
 1200|$1 páginas com capa · $2 fotos
 1201|Criando página $1 de $2…
 1202|Seu livro de $1 páginas está pronto ($2MB)
+1203|Pet
+1204|Álbum de crescimento e memórias
+1205|Filhos, pets e casais, mês a mês
+1206|Fotolivro em PDF
+1207|Fechar álbum
+1208|Suas fotos queridas, mês a mês
+1209|Adicione uma data de início, como o aniversário do seu filho, o dia em que o pet chegou ou o dia em que vocês se conheceram, e organizamos as fotos do celular por mês, pela data em que foram tiradas. Transforme sua seleção em um fotolivro em PDF.
+1210|Editar álbum
+1211|Novo álbum
+1212|+ Novo álbum
+1213|Para que é este álbum?
+1214|Criança
+1215|Casal
+1216|Eu e mais
+1217|Aniversário ou dia da adoção
+1218|O dia em que se conheceram
+1219|Data de início
+1220|ex.: Paçoca
+1221|ex.: Nós dois
+1222|ex.: Treinos, Nossa casa
+1223|O nome e a data ficam só neste celular. A data serve apenas para contar os meses.
+1224|Apagar este álbum
+1225|Para organizar as fotos por mês, precisamos ver as fotos do celular. Elas nunca saem do seu celular.
+1226|Primeiro mês juntos
+1227|1 ano juntos
+1228|1º aniversário de namoro
+1229|1 ano
+1230|Criar fotolivro
+1231|Nenhuma foto depois dessa data. Confira a data.
+1232|Nenhuma foto tirada depois dessa data
+1233|Confira a data. Se você permitiu só algumas fotos, permita mais.
+1234|Criar fotolivro em PDF
+1235|Álbum de memórias de $1
+1236|$1 meses juntos
+1237|$1 meses desde que nos conhecemos
+1238|$1 meses
+1239|Juntos desde $1
+1240|Começou em $1
+1241|$1 anos
+1242|Seu fotolivro de $1 páginas está pronto ($2MB)
+1243|$1 anos

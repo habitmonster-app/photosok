@@ -1201,3 +1201,44 @@
 1200|$1 pages with cover · $2 photos
 1201|Making page $1 of $2…
 1202|Your $1-page growth book is ready ($2MB)
+1203|Pet
+1204|Growth & memory album
+1205|Kids, pets, couples, month by month
+1206|Photo book PDF
+1207|Close album
+1208|Your precious photos, month by month
+1209|Add a starting date, like a child's birthday, the day your pet came home or the day you met, and we'll sort your phone photos into months by the date they were taken. Turn your picks into a photo book PDF.
+1210|Edit album
+1211|New album
+1212|+ New album
+1213|What's this album for?
+1214|Child
+1215|Couple
+1216|Me & more
+1217|Birthday or adoption day
+1218|The day you met
+1219|Start date
+1220|e.g. Coco
+1221|e.g. Us
+1222|e.g. Workout log, Our home
+1223|The name and date stay on this phone. The date is only used to count months.
+1224|Delete this album
+1225|To sort photos by month, we need to look at the photos on your phone. They never leave your phone.
+1226|First month together
+1227|1 year together
+1228|1st anniversary
+1229|1 year
+1230|Make a photo book
+1231|No photos found after that date. Please check the date.
+1232|No photos taken after that date
+1233|Check the date. If you allowed access to only some photos, allow more.
+1234|Make photo book PDF
+1235|$1's memory album
+1236|$1 months together
+1237|$1 months since we met
+1238|$1 months in
+1239|Together since $1
+1240|Started $1
+1241|Year $1+
+1242|Your $1-page photo book is ready ($2MB)
+1243|$1 years

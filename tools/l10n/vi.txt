@@ -1201,3 +1201,44 @@
 1200|$1 trang kèm bìa · $2 ảnh
 1201|Đang tạo trang $1/$2…
 1202|Sách trưởng thành $1 trang đã xong ($2MB)
+1203|Thú cưng
+1204|Album trưởng thành & kỷ niệm
+1205|Bé, thú cưng, cặp đôi theo từng tháng
+1206|Photobook PDF
+1207|Đóng album
+1208|Những tấm ảnh quý, theo từng tháng
+1209|Chỉ cần nhập một ngày mốc như sinh nhật của bé, ngày đón thú cưng về hay ngày gặp nhau, ảnh trong điện thoại sẽ được chia theo tháng dựa trên ngày chụp. Ảnh đã chọn có thể làm thành photobook PDF.
+1210|Sửa album
+1211|Album mới
+1212|+ Album mới
+1213|Album này dành cho ai?
+1214|Bé
+1215|Cặp đôi
+1216|Tôi & khác
+1217|Sinh nhật hoặc ngày đón về
+1218|Ngày gặp nhau
+1219|Ngày bắt đầu
+1220|VD: Mochi
+1221|VD: Hai đứa mình
+1222|VD: Nhật ký tập luyện, Nhà mình
+1223|Tên và ngày chỉ lưu trên điện thoại này. Ngày chỉ dùng để tính số tháng.
+1224|Xóa album này
+1225|Để chia ảnh theo tháng, chúng tôi cần xem ảnh trong điện thoại. Ảnh không bao giờ rời khỏi điện thoại của bạn.
+1226|Tháng đầu bên nhau
+1227|1 năm bên nhau
+1228|Kỷ niệm 1 năm
+1229|1 năm
+1230|Làm photobook
+1231|Không tìm thấy ảnh sau ngày đó. Hãy kiểm tra ngày.
+1232|Không có ảnh chụp sau ngày đó
+1233|Hãy kiểm tra ngày. Nếu bạn chỉ cho phép một số ảnh, hãy cho phép thêm.
+1234|Tạo PDF photobook
+1235|Album kỷ niệm của $1
+1236|$1 tháng bên nhau
+1237|$1 tháng từ khi gặp nhau
+1238|Đã $1 tháng
+1239|Bên nhau từ $1
+1240|Bắt đầu $1
+1241|$1 năm
+1242|Photobook $1 trang đã xong ($2MB)
+1243|$1 năm
