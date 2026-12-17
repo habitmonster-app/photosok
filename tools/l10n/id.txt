@@ -1139,3 +1139,65 @@
 1138|Menemukan foto besar, kembar, tangkapan layar, dan video besar untuk dirapikan.
 1139|Kirim kendala atau fitur yang kamu mau langsung dari aplikasi.
 1140|Kalau membantu, bagikan aplikasinya ke teman.
+1141|Album tumbuh kembang anak
+1142|Diurutkan menurut usia dari tanggal lahir
+1143|Buku tumbuh kembang PDF
+1144|Tutup album tumbuh kembang
+1145|Album tumbuh kembang
+1146|Foto si kecil, bulan demi bulan
+1147|Masukkan nama dan tanggal lahir, kami akan mengelompokkan foto di HP menurut usia dalam bulan berdasarkan tanggal pengambilan. Jadikan pilihanmu buku tumbuh kembang PDF.
+1148|Per bulan sampai 23 bulan, lalu per tahun.
+1149|Simpan buku sebagai PDF untuk dicetak di rumah atau di toko foto.
+1150|Tambah anak
+1151|Ubah data anak
+1152|Nama (boleh nama panggilan)
+1153|mis. Aisyah
+1154|Tanggal lahir
+1155|Nama dan tanggal lahir hanya disimpan di HP ini. Tanggal lahir hanya dipakai untuk menghitung bulan.
+1156|Hapus album anak ini
+1157|Ketuk sekali lagi untuk menghapus (foto di HP tetap ada)
+1158|Buat album
+1159|Perlu akses foto
+1160|Untuk mengelompokkan foto si kecil per bulan, kami perlu melihat foto di HP-mu. Foto tidak pernah keluar dari HP.
+1161|+ Tambah anak
+1162|Belum ada foto yang dipilih. Mau kami pilihkan beberapa dari tiap bulan?
+1163|Pilih otomatis 4 foto per bulan
+1164|Pilih sendiri
+1165|Pilih foto
+1166|Isi otomatis bulan yang kosong
+1167|Ketuk foto untuk mengeluarkannya dari album. Pilih satu saja untuk dijadikan sampul.
+1168|Bulan pertama
+1169|Ulang tahun pertama
+1170|Catatan singkat (masuk ke buku)
+1171|Sampul
+1172|Jadikan sampul
+1173|Buat buku tumbuh kembang
+1174|Daftar foto tidak dapat dibaca. Coba lagi.
+1175|Tidak ada foto baru untuk dipilih. Semua bulan sudah ada fotonya.
+1176|Tidak ada foto setelah tanggal lahir. Periksa tanggal lahirnya.
+1177|Tidak ada foto setelah tanggal lahir
+1178|Periksa tanggal lahir. Jika kamu hanya mengizinkan sebagian foto, izinkan lebih banyak.
+1179|Sembunyikan tangkapan layar
+1180|Tampilkan tangkapan layar juga
+1181|Pilih beberapa foto dulu
+1182|Judul sampul
+1183|Bentuk buku
+1184|A4 tegak
+1185|Foto per halaman
+1186|Sertakan catatan
+1187|Tampilkan tanggal di bawah tiap foto
+1188|Buat PDF buku tumbuh kembang
+1189|Gagal membuat. Kurangi foto atau coba lagi.
+1190|Album tumbuh kembang $1
+1191|Usia $1 bulan
+1192|Lahir $1
+1193|Bulan ke-$1
+1194|Usia $1 tahun
+1195|$1 foto
+1196|Keluarkan $1
+1197|Buat album dengan $1 foto
+1198|Memilih $2 foto dari $1 periode. Ketuk foto yang tidak kamu suka untuk mengeluarkannya.
+1199|$1 halaman terlalu banyak. Taruh lebih banyak foto per halaman atau kurangi foto.
+1200|$1 halaman termasuk sampul · $2 foto
+1201|Membuat halaman $1 dari $2…
+1202|Buku tumbuh kembang $1 halaman sudah jadi ($2MB)

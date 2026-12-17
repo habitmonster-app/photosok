@@ -1139,3 +1139,65 @@
 1138|Tìm ảnh lớn, ảnh trùng, ảnh chụp màn hình và video lớn để dọn.
 1139|Gửi điều bất tiện hoặc tính năng bạn muốn ngay trong ứng dụng.
 1140|Nếu thấy hữu ích, hãy chia sẻ ứng dụng cho bạn bè.
+1141|Album trưởng thành của bé
+1142|Sắp xếp theo tuổi từ ngày sinh
+1143|Sách trưởng thành PDF
+1144|Đóng album trưởng thành
+1145|Album trưởng thành
+1146|Ảnh của bé, theo từng tháng
+1147|Chỉ cần nhập tên và ngày sinh, ảnh trong điện thoại sẽ được chia theo "bé được mấy tháng" dựa trên ngày chụp. Ảnh đã chọn có thể làm thành sách trưởng thành PDF.
+1148|Đến 23 tháng chia theo từng tháng, sau đó theo từng năm.
+1149|Lưu sách dạng PDF để in tại nhà hoặc ở tiệm ảnh.
+1150|Thêm bé
+1151|Sửa thông tin bé
+1152|Tên (tên ở nhà cũng được)
+1153|VD: Bông
+1154|Ngày sinh
+1155|Tên và ngày sinh chỉ lưu trên điện thoại này. Ngày sinh chỉ dùng để tính số tháng.
+1156|Xóa album của bé này
+1157|Chạm lần nữa để xóa (ảnh trong điện thoại vẫn giữ nguyên)
+1158|Tạo album
+1159|Cần quyền truy cập ảnh
+1160|Để chia ảnh của bé theo tháng, chúng tôi cần xem ảnh trong điện thoại. Ảnh không bao giờ rời khỏi điện thoại của bạn.
+1161|+ Thêm bé
+1162|Chưa chọn ảnh nào. Để chúng tôi tự chọn vài ảnh mỗi tháng nhé?
+1163|Tự chọn 4 ảnh mỗi tháng
+1164|Tự tôi chọn
+1165|Chọn ảnh
+1166|Tự điền các tháng còn trống
+1167|Chạm vào ảnh để bỏ khỏi album. Chọn đúng một ảnh để đặt làm bìa.
+1168|Tháng đầu tiên
+1169|Thôi nôi
+1170|Ghi chú ngắn (sẽ có trong sách)
+1171|Bìa
+1172|Đặt làm bìa
+1173|Làm sách trưởng thành
+1174|Không đọc được danh sách ảnh. Vui lòng thử lại.
+1175|Không có ảnh mới để chọn. Tháng nào cũng đã có ảnh.
+1176|Không tìm thấy ảnh sau ngày sinh. Hãy kiểm tra ngày sinh.
+1177|Không có ảnh chụp sau ngày sinh
+1178|Hãy kiểm tra ngày sinh. Nếu bạn chỉ cho phép một số ảnh, hãy cho phép thêm.
+1179|Ẩn ảnh chụp màn hình
+1180|Hiện cả ảnh chụp màn hình
+1181|Hãy chọn ảnh trước
+1182|Tiêu đề bìa
+1183|Kiểu sách
+1184|A4 dọc
+1185|Số ảnh mỗi trang
+1186|Thêm ghi chú
+1187|Ghi ngày chụp dưới mỗi ảnh
+1188|Tạo PDF sách trưởng thành
+1189|Không tạo được. Hãy bớt ảnh hoặc thử lại.
+1190|Album trưởng thành của $1
+1191|$1 tháng tuổi
+1192|Sinh ngày $1
+1193|Tháng $1
+1194|$1 tuổi
+1195|$1 ảnh
+1196|Bỏ $1 ảnh
+1197|Tạo album với $1 ảnh
+1198|Đã chọn $2 ảnh từ $1 giai đoạn. Chạm vào ảnh bạn không thích để bỏ.
+1199|$1 trang là quá nhiều. Hãy để nhiều ảnh hơn mỗi trang hoặc chọn ít ảnh hơn.
+1200|$1 trang kèm bìa · $2 ảnh
+1201|Đang tạo trang $1/$2…
+1202|Sách trưởng thành $1 trang đã xong ($2MB)

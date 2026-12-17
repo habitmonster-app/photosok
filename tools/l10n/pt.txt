@@ -1139,3 +1139,65 @@
 1138|Encontra fotos grandes, duplicadas, capturas e vídeos grandes para limpar.
 1139|Conte o que incomoda ou o que você quer, direto do app.
 1140|Se ajudou, compartilhe o app com um amigo.
+1141|Álbum de crescimento
+1142|Organizado por idade a partir do aniversário
+1143|Livro de crescimento em PDF
+1144|Fechar álbum de crescimento
+1145|Álbum de crescimento
+1146|As fotos do seu filho, mês a mês
+1147|Adicione um nome e o aniversário e organizamos as fotos do celular por meses de idade, pela data em que foram tiradas. Transforme sua seleção em um livro de crescimento em PDF.
+1148|Mês a mês até 23 meses, depois ano a ano.
+1149|Salve o livro em PDF para imprimir em casa ou numa loja de fotos.
+1150|Adicionar criança
+1151|Editar criança
+1152|Nome (pode ser apelido)
+1153|ex.: Laura
+1154|Aniversário
+1155|O nome e o aniversário ficam só neste celular. O aniversário serve apenas para contar os meses.
+1156|Apagar o álbum desta criança
+1157|Toque de novo para apagar (as fotos continuam no celular)
+1158|Criar álbum
+1159|É preciso acesso às fotos
+1160|Para organizar as fotos do seu filho por mês, precisamos ver as fotos do celular. Elas nunca saem do seu celular.
+1161|+ Adicionar criança
+1162|Nenhuma foto escolhida ainda. Quer que a gente escolha algumas de cada mês?
+1163|Escolher 4 fotos por mês
+1164|Escolher eu mesmo
+1165|Escolher fotos
+1166|Preencher meses vazios
+1167|Toque nas fotos para tirá-las do álbum. Selecione só uma para usar como capa.
+1168|Primeiro mês
+1169|1º aniversário
+1170|Nota curta (vai no livro)
+1171|Capa
+1172|Usar como capa
+1173|Criar livro de crescimento
+1174|Não foi possível ler a lista de fotos. Tente de novo.
+1175|Nada novo para escolher. Todos os meses já têm fotos.
+1176|Nenhuma foto depois do aniversário. Confira a data.
+1177|Nenhuma foto tirada depois do aniversário
+1178|Confira o aniversário. Se você permitiu só algumas fotos, permita mais.
+1179|Ocultar capturas de tela
+1180|Mostrar capturas também
+1181|Escolha algumas fotos primeiro
+1182|Título da capa
+1183|Formato do livro
+1184|A4 retrato
+1185|Fotos por página
+1186|Incluir notas
+1187|Mostrar a data embaixo de cada foto
+1188|Criar livro em PDF
+1189|Não foi possível criar. Tente com menos fotos ou de novo.
+1190|Álbum de crescimento de $1
+1191|$1 meses
+1192|Nasceu em $1
+1193|Mês $1
+1194|$1 anos
+1195|$1 fotos
+1196|Remover $1
+1197|Criar álbum com $1 fotos
+1198|Escolhemos $2 fotos em $1 períodos. Toque nas que não gostar para removê-las.
+1199|$1 páginas é demais. Coloque mais fotos por página ou escolha menos fotos.
+1200|$1 páginas com capa · $2 fotos
+1201|Criando página $1 de $2…
+1202|Seu livro de $1 páginas está pronto ($2MB)

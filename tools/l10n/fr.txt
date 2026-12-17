@@ -1139,3 +1139,65 @@
 1138|Trouve grandes photos, doublons, captures et grandes vidéos à trier.
 1139|Dites-nous ce qui gêne ou ce qui vous manque, depuis l'app.
 1140|Si elle vous aide, partagez l'app avec un ami.
+1141|Album de croissance
+1142|Classé par âge depuis l'anniversaire
+1143|Livre de croissance en PDF
+1144|Fermer l'album de croissance
+1145|Album de croissance
+1146|Les photos de votre enfant, mois par mois
+1147|Ajoutez un prénom et une date de naissance : nous classons les photos de votre téléphone par mois d'âge selon leur date de prise. Faites de votre sélection un livre de croissance en PDF.
+1148|Mois par mois jusqu'à 23 mois, puis année par année.
+1149|Enregistrez le livre en PDF pour l'imprimer chez vous ou chez un photographe.
+1150|Ajouter un enfant
+1151|Modifier l'enfant
+1152|Prénom (un surnom suffit)
+1153|ex. : Léa
+1154|Date de naissance
+1155|Le prénom et la date de naissance restent sur ce téléphone. La date sert uniquement à compter les mois.
+1156|Supprimer l'album de cet enfant
+1157|Touchez encore pour supprimer (vos photos restent sur le téléphone)
+1158|Créer l'album
+1159|Accès aux photos nécessaire
+1160|Pour classer les photos de votre enfant par mois, nous devons parcourir les photos de votre téléphone. Elles ne quittent jamais votre téléphone.
+1161|+ Ajouter un enfant
+1162|Aucune photo choisie pour l'instant. On en choisit quelques-unes par mois ?
+1163|Choisir 4 photos par mois
+1164|Choisir moi-même
+1165|Choisir des photos
+1166|Remplir les mois vides
+1167|Touchez une photo pour la retirer de l'album. Sélectionnez-en une seule pour en faire la couverture.
+1168|Premier mois
+1169|1er anniversaire
+1170|Note courte (dans le livre)
+1171|Couverture
+1172|Mettre en couverture
+1173|Créer un livre de croissance
+1174|Impossible de lire la liste des photos. Réessayez.
+1175|Rien de nouveau à choisir. Chaque mois a déjà des photos.
+1176|Aucune photo après la date de naissance. Vérifiez la date.
+1177|Aucune photo prise après la naissance
+1178|Vérifiez la date de naissance. Si vous n'avez autorisé que certaines photos, autorisez-en davantage.
+1179|Masquer les captures d'écran
+1180|Afficher aussi les captures
+1181|Choisissez d'abord des photos
+1182|Titre de couverture
+1183|Format du livre
+1184|A4 portrait
+1185|Photos par page
+1186|Inclure les notes
+1187|Afficher la date sous chaque photo
+1188|Créer le livre en PDF
+1189|Création impossible. Essayez avec moins de photos ou réessayez.
+1190|Album de croissance de $1
+1191|$1 mois
+1192|Né(e) le $1
+1193|Mois $1
+1194|$1 ans
+1195|$1 photos
+1196|Retirer $1
+1197|Créer l'album avec $1 photos
+1198|$2 photos choisies sur $1 périodes. Touchez celles qui ne vous plaisent pas pour les retirer.
+1199|$1 pages, c'est trop. Mettez plus de photos par page ou choisissez-en moins.
+1200|$1 pages avec couverture · $2 photos
+1201|Création de la page $1 sur $2…
+1202|Votre livre de $1 pages est prêt ($2MB)
