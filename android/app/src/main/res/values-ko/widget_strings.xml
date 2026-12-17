@@ -17,4 +17,6 @@
     <string name="weekly_body">5분만 넘겨 보며 정리해 볼까요?</string>
     <string name="weekly_generic_title">오늘의 정리 5분</string>
     <string name="weekly_generic_body">사진 10장만 넘겨 보면 끝나요.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">정리 알림</string>
 </resources>

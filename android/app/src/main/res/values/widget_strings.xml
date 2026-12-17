@@ -17,4 +17,6 @@
     <string name="weekly_body">Take 5 minutes to swipe through and tidy up?</string>
     <string name="weekly_generic_title">5-minute daily tidy</string>
     <string name="weekly_generic_body">Just swipe through 10 photos and you\'re done.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">Tidy reminders</string>
 </resources>

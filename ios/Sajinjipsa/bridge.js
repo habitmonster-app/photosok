@@ -19,7 +19,9 @@
    // 1.37: 공간 확보·오늘의 정리·주간 알림(사진 보관함), 의견 보내기·친구에게 알려주기, 사용 기록
    'mediaStatus', 'videoStatus', 'requestMedia', 'openAppSettings', 'trash', 'trashVideos', 'storeReplacement', 'deleteOwn',
    'videoShrinkFromGallery', 'setDaily', 'weeklyStatus', 'setWeekly', 'openNotifySettings',
-   'appVersion', 'deviceInfo', 'shareText', 'logEvent', 'statsOn'].forEach(m => { api[m] = (...a) => call(m, a); });
+   'appVersion', 'deviceInfo', 'shareText', 'logEvent', 'statsOn',
+   // 1.39: 다시 오기 알림, 광고 없는 시간 더하기
+   'comebackStatus', 'setComeback', 'planComeback', 'grantAdFree'].forEach(m => { api[m] = (...a) => call(m, a); });
   window.PhotoSokNative = Object.freeze(api);
   document.documentElement.classList.add('ios-app');
 })();

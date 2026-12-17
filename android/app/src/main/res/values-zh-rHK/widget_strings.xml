@@ -17,4 +17,6 @@
     <string name="weekly_body">花 5 分鐘滑一滑,整理一下吧?</string>
     <string name="weekly_generic_title">今日 5 分鐘整理</string>
     <string name="weekly_generic_body">只要滑過 10 張照片就完成了。</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">整理提醒</string>
 </resources>

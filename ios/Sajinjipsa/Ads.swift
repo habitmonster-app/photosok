@@ -29,6 +29,14 @@ final class Ads: NSObject, BannerViewDelegate, NativeAdLoaderDelegate, FullScree
 
     var adFreeUntil: Double { UserDefaults.standard.double(forKey: "adFreeUntil") }
     private var adFree: Bool { Date().timeIntervalSince1970 * 1000 < adFreeUntil }
+    /// 광고 없는 시간 더하기(1.39: 7일 목표 큰 상, 광고 없는 시간 저금통). 지금 광고 없이 쓰는 중이면 그 뒤로 이어 붙인다.
+    func grantAdFree(ms: Double) -> Double {
+        guard ms > 0, ms <= 7 * 86_400_000 else { return 0 }
+        let until = max(Date().timeIntervalSince1970 * 1000, adFreeUntil) + ms
+        UserDefaults.standard.set(until, forKey: "adFreeUntil")
+        applyBannerVisibility()
+        return until
+    }
     var privacyRequired: Bool { ConsentInformation.shared.privacyOptionsRequirementStatus == .required }
 
     // ---- 시작: 동의(유럽 등) → 추적 허용 여부(아이폰) → 광고 ----

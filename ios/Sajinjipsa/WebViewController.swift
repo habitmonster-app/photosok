@@ -131,6 +131,11 @@ final class WebViewController: UIViewController, WKUIDelegate, WKNavigationDeleg
         case "weeklyStatus": reply(Files.json(Weekly.status()))
         case "setWeekly": reply(Files.json(Weekly.set(str(0) == "on", host: self)))
         case "openNotifySettings": reply(Files.json(Weekly.openSettings()))
+        // ---- 1.39 다시 오기: 알림(켠 사람만), 광고 없는 시간 더하기 ----
+        case "comebackStatus": reply(Files.json(Comeback.status()))
+        case "setComeback": reply(Files.json(Comeback.set(str(0) == "on", plan: str(1), host: self)))
+        case "planComeback": Comeback.plan(str(0)); reply(nil)
+        case "grantAdFree": reply(Files.json(ads.grantAdFree(ms: Double(str(0)) ?? 0)))
         // ---- 의견 보내기·친구에게 알려주기·사용 기록 ----
         case "appVersion": reply(Files.json(Self.appVersion))
         case "deviceInfo": reply(Files.json("\(Self.machine) · iOS \(UIDevice.current.systemVersion)"))

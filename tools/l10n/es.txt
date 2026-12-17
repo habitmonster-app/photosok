@@ -1243,3 +1243,60 @@
 1242|Tu fotolibro de $1 páginas está listo ($2MB)
 1243|$1 años
 1244|Reúne fotos de niños, mascotas y parejas por meses y las convierte en un fotolibro en PDF.
+1245|Con un toque encontramos fotos que puedes borrar. Tus fotos nunca salen del teléfono y las borradas se pueden recuperar durante 30 días.
+1246|Elige una foto y la reducimos al instante. El original queda igual y nada sale de tu teléfono.
+1247|Buscar fotos para liberar espacio
+1248|Elegir una foto para reducir
+1249|Como es tu primera vez, elegimos las más fáciles. Solo toca el botón de abajo.
+1250|Mejor ver las 10 fotos de hoy
+1251|Desliza las 10 fotos de hoy
+1252|¡Meta de 7 días cumplida! Tu gran premio: 3 días sin anuncios.
+1253|¡Meta de 7 días cumplida! Muy bien hecho.
+1254|No se puede recibir ahora. Inténtalo de nuevo en un momento.
+1255|Te avisaremos mañana a las 7 p. m.
+1256|Tus 10 fotos de hoy están listas
+1257|Terminas en un minuto. Mantén tu racha.
+1258|Se abrió el día 3 de tu meta de 7 días
+1259|Hoy: borrar capturas. Te elegimos las más antiguas.
+1260|Último paso de tu meta de 7 días
+1261|Ya falta poco para el premio de tu meta de 7 días
+1262|Ordena hoy y acércate un paso más al gran premio: 3 días sin anuncios.
+1263|Tus 60 minutos sin anuncios están llenos
+1264|Abre la app para recibirlos.
+1265|Vuelve mañana y recibe esto
+1266|10 fotos nuevas · Orden diario
+1267|Terminas en un minuto
+1268|Ordena mañana para seguir tu racha
+1269|Completa los 7 para 3 días sin anuncios
+1270|Se acumula tiempo sin anuncios
+1271|5 minutos por cada hora con la app cerrada
+1272|Las notificaciones están desactivadas en los ajustes del teléfono
+1273|Te avisaremos mañana a las 7 p. m.
+1274|Avisarme mañana a las 7 p. m.
+1275|Toca para permitir en Ajustes
+1276|Una vez más el día 3 y el día 7 · nunca de noche
+1277|¡Meta de 7 días cumplida!
+1278|Gran premio: 3 días sin anuncios
+1279|Paso de hoy completado. El siguiente se abre mañana
+1280|Ordena cualquier cosa hoy para completar un paso
+1281|Mañana
+1282|Hoy
+1283|Premio en el paso 7: 3 días sin anuncios
+1284|Tu tiempo sin anuncios está lleno
+1285|Acumulando tiempo sin anuncios
+1286|Suma 5 minutos por cada hora con la app cerrada
+1287|Meta de 7 días
+1288|Ordena una vez al día para completar un paso. Completa los 7 y usa la app sin anuncios durante 3 días.
+1289|Acumula tiempo sin anuncios
+1290|Gana 5 minutos sin anuncios por cada hora con la app cerrada.
+1291|Recibiste $1 minutos sin anuncios.
+1292|Racha: día $1
+1293|Meta de 7 días: se abre el paso $1
+1294|Meta de 7 días · paso $1
+1295|$1 / $2 min
+1296|Recibir $1 minutos sin anuncios
+1297|Borrar capturas
+1298|Borrar fotos borrosas
+1299|Borrar fotos duplicadas
+1300|Borrar fotos parecidas
+1301|Reducir fotos grandes para liberar espacio

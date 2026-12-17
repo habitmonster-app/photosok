@@ -162,6 +162,7 @@
     } else if (done) {
       body.append(el(`<section class="hist-card dl-today done"><h3 class="hist-h">오늘의 사진 ${today.items.length}장</h3>
         <p class="dl-result">${today.trashed ? `${today.trashed}장 정리 · ${fmt(today.freed)} 비움` : '모두 남겼어요'}</p></section>`));
+      window.PhotoSokComeback?.attach(body);
     } else if (!today.items.length) {
       body.append(el(`<section class="hist-card dl-today"><h3 class="hist-h">오늘은 볼 사진이 없어요</h3><p class="fs-note">갤러리 사진을 이미 다 살펴봤어요. 새 사진이 생기면 다시 보여 드릴게요.</p></section>`));
     } else {

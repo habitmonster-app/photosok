@@ -1243,3 +1243,60 @@
 1242|Photobook $1 trang đã xong ($2MB)
 1243|$1 năm
 1244|Gom ảnh của bé, thú cưng, cặp đôi theo từng tháng và làm thành photobook PDF.
+1245|Chỉ một chạm để tìm ảnh có thể xóa. Ảnh không bao giờ rời khỏi điện thoại, ảnh đã xóa có thể khôi phục trong 30 ngày.
+1246|Chọn ảnh là thu nhỏ ngay. Ảnh gốc vẫn giữ nguyên và không có gì rời khỏi điện thoại.
+1247|Tìm ảnh có thể xóa trên máy
+1248|Chọn một ảnh để thu nhỏ
+1249|Vì là lần đầu, chúng tôi đã chọn sẵn những ảnh dễ nhất. Chỉ cần nhấn nút bên dưới.
+1250|Xem 10 ảnh hôm nay thay thế
+1251|Lướt qua 10 ảnh hôm nay
+1252|Hoàn thành mục tiêu 7 ngày! Giải lớn: 3 ngày không quảng cáo.
+1253|Hoàn thành mục tiêu 7 ngày! Bạn làm tốt lắm.
+1254|Hiện chưa nhận được. Hãy thử lại sau giây lát.
+1255|Chúng tôi sẽ nhắc bạn lúc 7 giờ tối mai.
+1256|10 ảnh hôm nay đã sẵn sàng
+1257|Xong trong một phút. Hãy giữ chuỗi ngày.
+1258|Ngày 3 của mục tiêu 7 ngày đã mở
+1259|Hôm nay: dọn ảnh chụp màn hình. Chúng tôi chọn sẵn ảnh cũ nhất.
+1260|Ô cuối cùng của mục tiêu 7 ngày
+1261|Sắp tới giải thưởng mục tiêu 7 ngày rồi
+1262|Dọn hôm nay để tiến thêm một bước tới giải lớn: 3 ngày không quảng cáo.
+1263|60 phút không quảng cáo đã đầy
+1264|Mở ứng dụng để nhận nhé.
+1265|Quay lại ngày mai để nhận những thứ này
+1266|10 ảnh mới · Dọn mỗi ngày
+1267|Xong trong một phút
+1268|Dọn tiếp ngày mai để giữ chuỗi
+1269|Hoàn thành 7 ô để được 3 ngày không quảng cáo
+1270|Thời gian không quảng cáo được tích lũy
+1271|5 phút cho mỗi giờ ứng dụng đóng
+1272|Thông báo đang tắt trong cài đặt điện thoại
+1273|Đã đặt nhắc lúc 7 giờ tối mai
+1274|Nhắc tôi lúc 7 giờ tối mai
+1275|Nhấn để cho phép trong Cài đặt
+1276|Thêm một lần vào ngày 3 và ngày 7 · không gửi ban đêm
+1277|Hoàn thành mục tiêu 7 ngày!
+1278|Giải lớn: 3 ngày không quảng cáo
+1279|Đã xong ô hôm nay. Ô tiếp theo mở vào ngày mai
+1280|Dọn bất cứ thứ gì hôm nay để lấp một ô
+1281|Ngày mai
+1282|Hôm nay
+1283|Giải ở ô thứ 7: 3 ngày không quảng cáo
+1284|Thời gian không quảng cáo đã đầy
+1285|Đang tích thời gian không quảng cáo
+1286|Thêm 5 phút cho mỗi giờ ứng dụng đóng
+1287|Mục tiêu 7 ngày
+1288|Dọn mỗi ngày một lần để lấp một ô. Lấp đủ 7 ô để dùng ứng dụng không quảng cáo trong 3 ngày.
+1289|Tích thời gian không quảng cáo
+1290|Nhận 5 phút không quảng cáo cho mỗi giờ ứng dụng đóng.
+1291|Bạn đã nhận $1 phút không quảng cáo.
+1292|Chuỗi ngày thứ $1
+1293|Mục tiêu 7 ngày: mở ô $1
+1294|Mục tiêu 7 ngày · ô $1
+1295|$1 / $2 phút
+1296|Nhận $1 phút không quảng cáo
+1297|Dọn ảnh chụp màn hình
+1298|Dọn ảnh bị mờ
+1299|Dọn ảnh trùng lặp
+1300|Dọn ảnh giống nhau
+1301|Thu nhỏ ảnh lớn để giải phóng dung lượng

@@ -116,11 +116,28 @@
     heroTarget = Number(b.dataset.heroTarget);
     document.querySelectorAll('[data-hero-target]').forEach(x => x.classList.toggle('on', x === b));
   }));
+  // 1.39: 맨 위 큰 버튼으로 사진을 고르면 '용량 줄이기'를 한 번 더 누르지 않아도 바로 줄인다(처음 성공까지 한 번 덜 누르기).
+  let autoAt = 0;
   $('heroGo')?.addEventListener('click', () => {
     tiles.find(t => t.dataset.tool === 'compress')?.click();
     document.querySelector(`[data-target="${heroTarget}"]`)?.click();
+    autoAt = Date.now();
     $('choose')?.click();
   });
+  const autoRun = () => {
+    if (!autoAt || Date.now() - autoAt > 10 * 60e3) return;
+    autoAt = 0;
+    const t0 = Date.now();
+    const tick = () => {
+      if (typeof state === 'undefined' || Date.now() - t0 > 20e3) return;
+      const ready = state.items.length && !state.busy && state.mode === 'compress' && !$('process').disabled;
+      if (!ready) return setTimeout(tick, 150);
+      if (state.items.some(i => !i.result)) $('process').click();
+    };
+    setTimeout(tick, 150);
+  };
+  // 앱에서는 사진 고르기(gallery), 웹에서는 파일 담기(files)로 열린다.
+  ['files', 'gallery'].forEach(id => $(id)?.addEventListener('change', autoRun));
 
   // ---- 큰 숫자 결과 카드 ----
   const fmt = bytes => bytes >= 1e9 ? (bytes / 1e9).toFixed(1).replace(/\.0$/, '') + 'GB' : bytes >= 1e6 ? (bytes / 1e6).toFixed(bytes >= 1e7 ? 0 : 1) + 'MB' : Math.max(1, Math.round(bytes / 1e3)) + 'KB';

@@ -17,4 +17,6 @@
     <string name="weekly_body">ใช้เวลา 5 นาทีปัดจัดรูปกันไหม?</string>
     <string name="weekly_generic_title">จัดรูป 5 นาทีวันนี้</string>
     <string name="weekly_generic_body">แค่ปัดดูรูป 10 รูปก็เสร็จ</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">การแจ้งเตือนจัดระเบียบ</string>
 </resources>
