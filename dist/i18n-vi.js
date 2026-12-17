@@ -1080,6 +1080,7 @@
     "성장·추억 앨범": "Album trưởng thành & kỷ niệm",
     "아이·반려동물·커플 사진을 개월별로": "Bé, thú cưng, cặp đôi theo từng tháng",
     "포토북 PDF": "Photobook PDF",
+    "아이·반려동물·커플 사진을 개월별로 모아 포토북 PDF로 만들어요.": "Gom ảnh của bé, thú cưng, cặp đôi theo từng tháng và làm thành photobook PDF.",
     "앨범 닫기": "Đóng album",
     "앨범": "Album",
     "소중한 사진, 개월별로 한눈에": "Những tấm ảnh quý, theo từng tháng",

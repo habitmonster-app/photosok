@@ -1242,3 +1242,4 @@
 1241|$1 anos
 1242|Seu fotolivro de $1 páginas está pronto ($2MB)
 1243|$1 anos
+1244|Reúne fotos de filhos, pets e casais por mês e transforma em um fotolivro em PDF.

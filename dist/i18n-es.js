@@ -1080,6 +1080,7 @@
     "성장·추억 앨범": "Álbum de crecimiento y recuerdos",
     "아이·반려동물·커플 사진을 개월별로": "Niños, mascotas y parejas, mes a mes",
     "포토북 PDF": "Fotolibro en PDF",
+    "아이·반려동물·커플 사진을 개월별로 모아 포토북 PDF로 만들어요.": "Reúne fotos de niños, mascotas y parejas por meses y las convierte en un fotolibro en PDF.",
     "앨범 닫기": "Cerrar álbum",
     "앨범": "Álbum",
     "소중한 사진, 개월별로 한눈에": "Tus fotos más queridas, mes a mes",

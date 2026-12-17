@@ -1242,3 +1242,4 @@
 1241|$1 Jahre
 1242|Dein Fotobuch mit $1 Seiten ist fertig ($2MB)
 1243|$1 Jahre
+1244|Sammelt Fotos von Kindern, Haustieren und Paaren nach Monaten und macht daraus ein Fotobuch als PDF.

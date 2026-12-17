@@ -1242,3 +1242,4 @@
 1241|Year $1+
 1242|Your $1-page photo book is ready ($2MB)
 1243|$1 years
+1244|Gathers photos of kids, pets and couples by month and turns them into a photo book PDF.

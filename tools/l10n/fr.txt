@@ -1242,3 +1242,4 @@
 1241|$1 ans
 1242|Votre livre photo de $1 pages est prêt ($2MB)
 1243|$1 ans
+1244|Rassemble les photos d'enfants, d'animaux et de couples par mois et en fait un livre photo en PDF.

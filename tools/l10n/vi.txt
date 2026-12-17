@@ -1242,3 +1242,4 @@
 1241|$1 năm
 1242|Photobook $1 trang đã xong ($2MB)
 1243|$1 năm
+1244|Gom ảnh của bé, thú cưng, cặp đôi theo từng tháng và làm thành photobook PDF.

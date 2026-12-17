@@ -1242,3 +1242,4 @@
 1241|$1 tahun
 1242|Buku foto $1 halaman sudah jadi ($2MB)
 1243|$1 tahun
+1244|Mengumpulkan foto anak, hewan peliharaan, dan pasangan per bulan lalu menjadikannya buku foto PDF.
