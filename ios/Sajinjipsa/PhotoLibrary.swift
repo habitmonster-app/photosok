@@ -112,6 +112,15 @@ final class PhotoLibrary {
         return o
     }
 
+    /// 용량·파일 이름을 읽지 않는 가벼운 항목(성장 앨범처럼 사진이 많을 때). 스크린샷 여부는 shot 으로 알린다.
+    private func liteItem(_ a: PHAsset) -> [String: Any] {
+        let n = remember(a.localIdentifier)
+        lock.lock(); let mine = made[n] != nil; lock.unlock()
+        let shot = a.mediaSubtypes.contains(.photoScreenshot)
+        return ["id": n, "size": 0, "w": a.pixelWidth, "h": a.pixelHeight, "date": millis(a.creationDate ?? a.modificationDate),
+                "mime": "image/jpeg", "name": "", "path": "", "album": shot ? "Screenshots" : "", "mine": mine, "shot": shot]
+    }
+
     // MARK: 목록 (안드로이드 /media/list/… 와 같은 모양의 JSON)
 
     private func fetch(_ type: PHAssetMediaType, _ predicate: NSPredicate? = nil, newestFirst: Bool = true, limit: Int = 0) -> [PHAsset] {
@@ -146,6 +155,11 @@ final class PhotoLibrary {
                 parts.append(NSPredicate(format: "creationDate >= %@ AND creationDate < %@", start as NSDate, end as NSDate))
             }
             return fetch(.image, NSCompoundPredicate(orPredicateWithSubpredicates: parts), limit: 400).map(item)
+        case "since":
+            // 아이 성장 앨범: 생일(n, 밀리초) 뒤에 찍은 사진을 오래된 순서로. 용량은 안 읽는다(많아도 빠르게).
+            let from = Date(timeIntervalSince1970: TimeInterval(n) / 1000)
+            let p = NSPredicate(format: "creationDate >= %@", from as NSDate)
+            return fetch(.image, p, newestFirst: false, limit: 15000).map(liteItem)
         default: // recent
             return fetch(.image, limit: Int(max(1, min(n, 5000)))).map(item)
         }

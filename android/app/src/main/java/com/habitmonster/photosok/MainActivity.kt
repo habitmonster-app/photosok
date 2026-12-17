@@ -525,6 +525,7 @@ class MainActivity : Activity() {
 
     /** /media/list/big/<최소바이트>.json, /media/list/recent/<개수>.json, /media/thumb/<id>/<px>, /media/full/<id>,
      *  스크린샷: /media/list/shots/0.json, N년 전 오늘: /media/list/onthisday/0.json,
+ *  아이 성장 앨범: /media/list/since/<생일 밀리초>.json,
      *  동영상: /media/vlist/<최소바이트>.json, /media/vthumb/<id>/<px> */
     private inner class MediaFiles : WebViewAssetLoader.PathHandler {
         override fun handle(path: String): WebResourceResponse? {
@@ -574,6 +575,8 @@ class MainActivity : Activity() {
         val big = mode == "big"
         val shots = mode == "shots"
         val onThisDay = mode == "onthisday"
+        // 아이 성장 앨범: 생일(n, 밀리초) 뒤에 찍은 사진을 오래된 순서로.
+        val since = mode == "since"
         // N년 전 오늘: 1~20년 전 오늘 하루(이 휴대폰 시간대) 동안 찍은 사진.
         val dayRanges = if (onThisDay) (1..20).map { ago ->
             val c = java.util.Calendar.getInstance()
@@ -588,16 +591,18 @@ class MainActivity : Activity() {
             big -> "${MediaStore.Images.Media.SIZE} >= ?"
             shots -> "(${MediaStore.Images.Media.RELATIVE_PATH} LIKE ? OR ${MediaStore.Images.Media.BUCKET_DISPLAY_NAME} LIKE ? OR ${MediaStore.Images.Media.DISPLAY_NAME} LIKE ?)"
             onThisDay -> dayRanges.joinToString(" OR ") { "(${MediaStore.Images.Media.DATE_TAKEN} >= ? AND ${MediaStore.Images.Media.DATE_TAKEN} < ?)" }
+            since -> "${MediaStore.Images.Media.DATE_TAKEN} >= ?"
             else -> null
         }
         val args = when {
             big -> arrayOf(n.toString())
             shots -> arrayOf("%Screenshot%", "Screenshot%", "Screenshot%")
             onThisDay -> dayRanges.flatMap { listOf(it.first.toString(), it.second.toString()) }.toTypedArray()
+            since -> arrayOf(n.toString())
             else -> null
         }
-        val order = if (big) "${MediaStore.Images.Media.SIZE} DESC" else "${MediaStore.Images.Media.DATE_TAKEN} DESC"
-        val limit = if (big) 3000 else if (shots) 5000 else if (onThisDay) 400 else n.coerceIn(1, 5000).toInt()
+        val order = if (big) "${MediaStore.Images.Media.SIZE} DESC" else if (since) "${MediaStore.Images.Media.DATE_TAKEN} ASC" else "${MediaStore.Images.Media.DATE_TAKEN} DESC"
+        val limit = if (big) 3000 else if (shots) 5000 else if (onThisDay) 400 else if (since) 15000 else n.coerceIn(1, 5000).toInt()
         val list = JSONArray()
         contentResolver.query(imagesUri, cols, selection, args, order)?.use { c ->
             while (c.moveToNext() && list.length() < limit) {

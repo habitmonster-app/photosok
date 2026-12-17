@@ -1139,3 +1139,107 @@
 1138|Findet große Fotos, Duplikate, Screenshots und große Videos zum Aufräumen.
 1139|Schick uns direkt aus der App, was stört oder fehlt.
 1140|Wenn sie dir hilft, empfiehl die App weiter.
+1141|Kinder-Wachstumsalbum
+1142|Nach Alter ab Geburtstag sortiert
+1143|Wachstumsbuch als PDF
+1144|Wachstumsalbum schließen
+1145|Wachstumsalbum
+1146|Die Fotos deines Kindes, Monat für Monat
+1147|Gib Name und Geburtstag ein, und wir sortieren die Fotos auf deinem Handy nach Aufnahmedatum in Lebensmonate. Aus deiner Auswahl wird ein Wachstumsbuch als PDF.
+1148|Bis 23 Monate Monat für Monat, danach Jahr für Jahr.
+1149|Speichere das Buch als PDF und drucke es zu Hause oder im Fotoladen.
+1150|Kind hinzufügen
+1151|Kind bearbeiten
+1152|Name (Spitzname geht auch)
+1153|z. B. Emma
+1154|Geburtstag
+1155|Name und Geburtstag bleiben auf diesem Handy. Der Geburtstag dient nur zum Zählen der Monate.
+1156|Album dieses Kindes löschen
+1157|Zum Löschen noch einmal tippen (deine Fotos bleiben auf dem Handy)
+1158|Album erstellen
+1159|Fotozugriff wird benötigt
+1160|Um die Fotos deines Kindes nach Monaten zu sortieren, müssen wir die Fotos auf deinem Handy ansehen. Sie verlassen dein Handy nie.
+1161|+ Kind hinzufügen
+1162|Noch keine Fotos ausgewählt. Sollen wir aus jedem Monat ein paar auswählen?
+1163|Automatisch 4 Fotos pro Monat
+1164|Selbst auswählen
+1165|Fotos auswählen
+1166|Leere Monate automatisch füllen
+1167|Tippe auf Fotos, um sie aus dem Album zu nehmen. Wähle genau eins, um es als Titelbild zu nutzen.
+1168|Erster Monat
+1169|1. Geburtstag
+1170|Kurze Notiz (kommt ins Buch)
+1171|Titelbild
+1172|Als Titelbild
+1173|Wachstumsbuch erstellen
+1174|Fotoliste konnte nicht gelesen werden. Bitte versuche es erneut.
+1175|Nichts Neues zum Auswählen. Jeder Monat hat schon Fotos.
+1176|Keine Fotos nach dem Geburtstag gefunden. Bitte prüfe den Geburtstag.
+1177|Keine Fotos nach dem Geburtstag
+1178|Prüfe den Geburtstag. Wenn du nur einige Fotos freigegeben hast, gib mehr frei.
+1179|Screenshots ausblenden
+1180|Screenshots auch zeigen
+1181|Wähle zuerst Fotos aus
+1182|Titel
+1183|Buchformat
+1184|A4 hoch
+1185|Fotos pro Seite
+1186|Notizen einfügen
+1187|Datum unter jedem Foto zeigen
+1188|Wachstumsbuch-PDF erstellen
+1189|Konnte nicht erstellt werden. Versuche es mit weniger Fotos oder erneut.
+1190|Wachstumsalbum von $1
+1191|$1 Monate alt
+1192|Geboren am $1
+1193|Monat $1
+1194|$1 Jahre
+1195|$1 Fotos
+1196|$1 entfernen
+1197|Album mit $1 Fotos erstellen
+1198|$2 Fotos aus $1 Zeiträumen ausgewählt. Tippe auf Fotos, die dir nicht gefallen, um sie zu entfernen.
+1199|$1 Seiten sind zu viele. Lege mehr Fotos auf eine Seite oder wähle weniger Fotos.
+1200|$1 Seiten mit Titel · $2 Fotos
+1201|Seite $1 von $2 wird erstellt…
+1202|Dein Wachstumsbuch mit $1 Seiten ist fertig ($2MB)
+1203|Haustier
+1204|Wachstums- & Erinnerungsalbum
+1205|Kinder, Haustiere, Paare – Monat für Monat
+1206|Fotobuch als PDF
+1207|Album schließen
+1208|Deine liebsten Fotos, Monat für Monat
+1209|Gib ein Startdatum ein, etwa den Geburtstag deines Kindes, den Tag, an dem dein Haustier einzog, oder den Tag, an dem ihr euch kennengelernt habt, und wir sortieren die Fotos auf deinem Handy nach Aufnahmedatum in Monate. Aus deiner Auswahl wird ein Fotobuch als PDF.
+1210|Album bearbeiten
+1211|Neues Album
+1212|+ Neues Album
+1213|Wofür ist dieses Album?
+1214|Kind
+1215|Paar
+1216|Ich & mehr
+1217|Geburtstag oder Einzugstag
+1218|Der Tag, an dem ihr euch kennengelernt habt
+1219|Startdatum
+1220|z. B. Coco
+1221|z. B. Wir zwei
+1222|z. B. Training, Unser Zuhause
+1223|Name und Datum bleiben auf diesem Handy. Das Datum dient nur zum Zählen der Monate.
+1224|Dieses Album löschen
+1225|Um Fotos nach Monaten zu sortieren, müssen wir die Fotos auf deinem Handy ansehen. Sie verlassen dein Handy nie.
+1226|Erster gemeinsamer Monat
+1227|1 Jahr zusammen
+1228|1. Jahrestag
+1229|1 Jahr
+1230|Fotobuch erstellen
+1231|Keine Fotos nach diesem Datum gefunden. Bitte prüfe das Datum.
+1232|Keine Fotos nach diesem Datum
+1233|Prüfe das Datum. Wenn du nur einige Fotos freigegeben hast, gib mehr frei.
+1234|Fotobuch-PDF erstellen
+1235|Erinnerungsalbum von $1
+1236|$1 Monate zusammen
+1237|$1 Monate seit wir uns kennen
+1238|$1 Monate dabei
+1239|Zusammen seit $1
+1240|Gestartet am $1
+1241|$1 Jahre
+1242|Dein Fotobuch mit $1 Seiten ist fertig ($2MB)
+1243|$1 Jahre
+1244|Sammelt Fotos von Kindern, Haustieren und Paaren nach Monaten und macht daraus ein Fotobuch als PDF.

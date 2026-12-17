@@ -1139,3 +1139,107 @@
 1138|Encuentra fotos grandes, duplicadas, capturas y videos grandes para ordenar.
 1139|Cuéntanos qué falla o qué te gustaría, desde la app.
 1140|Si te ayudó, compártela con un amigo.
+1141|Álbum de crecimiento
+1142|Ordenado por edad según el cumpleaños
+1143|Libro de crecimiento en PDF
+1144|Cerrar álbum de crecimiento
+1145|Álbum de crecimiento
+1146|Las fotos de tu hijo, mes a mes
+1147|Añade un nombre y un cumpleaños y ordenaremos las fotos de tu teléfono por meses de edad según la fecha en que se tomaron. Convierte tu selección en un libro de crecimiento en PDF.
+1148|Mes a mes hasta los 23 meses, y luego año a año.
+1149|Guarda el libro como PDF para imprimirlo en casa o en una tienda de fotos.
+1150|Añadir niño
+1151|Editar niño
+1152|Nombre (vale un apodo)
+1153|p. ej., Sofía
+1154|Cumpleaños
+1155|El nombre y el cumpleaños se quedan en este teléfono. El cumpleaños solo sirve para contar los meses.
+1156|Eliminar el álbum de este niño
+1157|Toca otra vez para eliminar (tus fotos siguen en el teléfono)
+1158|Crear álbum
+1159|Se necesita acceso a las fotos
+1160|Para ordenar las fotos de tu hijo por meses, necesitamos ver las fotos de tu teléfono. Nunca salen de tu teléfono.
+1161|+ Añadir niño
+1162|Aún no has elegido fotos. ¿Elegimos unas cuantas de cada mes?
+1163|Elegir 4 fotos al mes automáticamente
+1164|Elegir yo
+1165|Elegir fotos
+1166|Rellenar meses vacíos
+1167|Toca las fotos para quitarlas del álbum. Selecciona solo una para usarla de portada.
+1168|Primer mes
+1169|1.er cumpleaños
+1170|Nota breve (va en el libro)
+1171|Portada
+1172|Usar de portada
+1173|Crear libro de crecimiento
+1174|No se pudo leer la lista de fotos. Inténtalo de nuevo.
+1175|No hay nada nuevo que elegir. Todos los meses ya tienen fotos.
+1176|No hay fotos después del cumpleaños. Revisa la fecha.
+1177|No hay fotos tomadas después del cumpleaños
+1178|Revisa el cumpleaños. Si solo permitiste algunas fotos, permite más.
+1179|Ocultar capturas de pantalla
+1180|Mostrar también capturas
+1181|Primero elige algunas fotos
+1182|Título de la portada
+1183|Forma del libro
+1184|A4 vertical
+1185|Fotos por página
+1186|Incluir notas
+1187|Poner la fecha bajo cada foto
+1188|Crear libro en PDF
+1189|No se pudo crear. Prueba con menos fotos o inténtalo de nuevo.
+1190|Álbum de crecimiento de $1
+1191|$1 meses
+1192|Nació el $1
+1193|Mes $1
+1194|$1 años
+1195|$1 fotos
+1196|Quitar $1
+1197|Crear álbum con $1 fotos
+1198|Elegimos $2 fotos en $1 periodos. Toca las que no te gusten para quitarlas.
+1199|$1 páginas son demasiadas. Pon más fotos por página o elige menos fotos.
+1200|$1 páginas con portada · $2 fotos
+1201|Creando página $1 de $2…
+1202|Tu libro de $1 páginas está listo ($2MB)
+1203|Mascota
+1204|Álbum de crecimiento y recuerdos
+1205|Niños, mascotas y parejas, mes a mes
+1206|Fotolibro en PDF
+1207|Cerrar álbum
+1208|Tus fotos más queridas, mes a mes
+1209|Añade una fecha de inicio, como el cumpleaños de tu hijo, el día que llegó tu mascota o el día que os conocisteis, y ordenaremos las fotos de tu teléfono por meses según la fecha en que se tomaron. Convierte tu selección en un fotolibro en PDF.
+1210|Editar álbum
+1211|Álbum nuevo
+1212|+ Álbum nuevo
+1213|¿Para qué es este álbum?
+1214|Niño
+1215|Pareja
+1216|Yo y más
+1217|Cumpleaños o día de adopción
+1218|El día que os conocisteis
+1219|Fecha de inicio
+1220|p. ej., Coco
+1221|p. ej., Nosotros
+1222|p. ej., Entrenamiento, Nuestra casa
+1223|El nombre y la fecha se quedan en este teléfono. La fecha solo sirve para contar los meses.
+1224|Eliminar este álbum
+1225|Para ordenar las fotos por meses, necesitamos ver las fotos de tu teléfono. Nunca salen de tu teléfono.
+1226|Primer mes juntos
+1227|1 año juntos
+1228|1.er aniversario
+1229|1 año
+1230|Crear fotolibro
+1231|No hay fotos después de esa fecha. Revisa la fecha.
+1232|No hay fotos tomadas después de esa fecha
+1233|Revisa la fecha. Si solo permitiste algunas fotos, permite más.
+1234|Crear fotolibro en PDF
+1235|Álbum de recuerdos de $1
+1236|$1 meses juntos
+1237|$1 meses desde que nos conocimos
+1238|$1 meses
+1239|Juntos desde el $1
+1240|Empezó el $1
+1241|$1 años
+1242|Tu fotolibro de $1 páginas está listo ($2MB)
+1243|$1 años
+1244|Reúne fotos de niños, mascotas y parejas por meses y las convierte en un fotolibro en PDF.

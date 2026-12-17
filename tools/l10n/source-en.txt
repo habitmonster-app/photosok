@@ -1139,3 +1139,107 @@
 1138|Finds big photos, duplicates, screenshots and big videos to clean up.
 1139|Tell us what's bugging you or what you'd like, right from the app.
 1140|If it helped, share the app with a friend.
+1141|Kids' growth album
+1142|Sorted by age from birthday
+1143|Growth book PDF
+1144|Close growth album
+1145|Growth album
+1146|Your child's photos, month by month
+1147|Add a name and birthday, and we'll sort your phone photos by age in months using the date they were taken. Turn your picks into a growth book PDF.
+1148|Month by month up to 23 months, then year by year.
+1149|Save the book as a PDF to print at home or at a photo shop.
+1150|Add a child
+1151|Edit child
+1152|Name (a nickname is fine)
+1153|e.g. Emma
+1154|Birthday
+1155|The name and birthday stay on this phone. The birthday is only used to count months.
+1156|Delete this child's album
+1157|Tap again to delete (your photos stay on the phone)
+1158|Create album
+1159|Photo access is needed
+1160|To sort your child's photos by month, we need to look at the photos on your phone. They never leave your phone.
+1161|+ Add child
+1162|No photos picked yet. Want us to pick a few from each month?
+1163|Auto-pick 4 photos per month
+1164|Pick myself
+1165|Pick photos
+1166|Auto-fill empty months
+1167|Tap photos to remove them from the album. Select just one to make it the cover.
+1168|First month
+1169|1st birthday
+1170|One-line note (goes in the book)
+1171|Cover
+1172|Set as cover
+1173|Make a growth book
+1174|Couldn't read your photo list. Please try again.
+1175|Nothing new to pick. Every month already has photos.
+1176|No photos found after the birthday. Please check the birthday.
+1177|No photos taken after the birthday
+1178|Check the birthday. If you allowed access to only some photos, allow more.
+1179|Hide screenshots
+1180|Show screenshots too
+1181|Pick some photos first
+1182|Cover title
+1183|Book shape
+1184|A4 portrait
+1185|Photos per page
+1186|Include notes
+1187|Show the date under each photo
+1188|Make growth book PDF
+1189|Couldn't make it. Try fewer photos or try again.
+1190|$1's growth album
+1191|$1 months old
+1192|Born $1
+1193|Month $1
+1194|Age $1
+1195|$1 photos
+1196|Remove $1
+1197|Make album with $1 photos
+1198|Picked $2 photos across $1 periods. Tap any you don't like to remove them.
+1199|$1 pages is too many. Put more photos on each page or pick fewer photos.
+1200|$1 pages with cover · $2 photos
+1201|Making page $1 of $2…
+1202|Your $1-page growth book is ready ($2MB)
+1203|Pet
+1204|Growth & memory album
+1205|Kids, pets, couples, month by month
+1206|Photo book PDF
+1207|Close album
+1208|Your precious photos, month by month
+1209|Add a starting date, like a child's birthday, the day your pet came home or the day you met, and we'll sort your phone photos into months by the date they were taken. Turn your picks into a photo book PDF.
+1210|Edit album
+1211|New album
+1212|+ New album
+1213|What's this album for?
+1214|Child
+1215|Couple
+1216|Me & more
+1217|Birthday or adoption day
+1218|The day you met
+1219|Start date
+1220|e.g. Coco
+1221|e.g. Us
+1222|e.g. Workout log, Our home
+1223|The name and date stay on this phone. The date is only used to count months.
+1224|Delete this album
+1225|To sort photos by month, we need to look at the photos on your phone. They never leave your phone.
+1226|First month together
+1227|1 year together
+1228|1st anniversary
+1229|1 year
+1230|Make a photo book
+1231|No photos found after that date. Please check the date.
+1232|No photos taken after that date
+1233|Check the date. If you allowed access to only some photos, allow more.
+1234|Make photo book PDF
+1235|$1's memory album
+1236|$1 months together
+1237|$1 months since we met
+1238|$1 months in
+1239|Together since $1
+1240|Started $1
+1241|Year $1+
+1242|Your $1-page photo book is ready ($2MB)
+1243|$1 years
+1244|Gathers photos of kids, pets and couples by month and turns them into a photo book PDF.
