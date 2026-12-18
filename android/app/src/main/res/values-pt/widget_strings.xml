@@ -17,4 +17,6 @@
     <string name="weekly_body">Que tal 5 minutos deslizando para organizar?</string>
     <string name="weekly_generic_title">Faxina diária de 5 minutos</string>
     <string name="weekly_generic_body">Deslize só 10 fotos e pronto.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">Lembretes de organização</string>
 </resources>

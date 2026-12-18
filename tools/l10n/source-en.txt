@@ -1243,3 +1243,60 @@
 1242|Your $1-page photo book is ready ($2MB)
 1243|$1 years
 1244|Gathers photos of kids, pets and couples by month and turns them into a photo book PDF.
+1245|One tap finds photos you can clear. Your photos never leave your phone, and deleted ones can be restored for 30 days.
+1246|Pick a photo and we shrink it right away. The original stays as is, and nothing leaves your phone.
+1247|Find photos to clear on my phone
+1248|Pick one photo to shrink
+1249|Since it's your first time, we picked the easiest ones. Just tap the button below.
+1250|Swipe through today's 10 photos instead
+1251|Swipe through today's 10 photos
+1252|7-day goal complete! Your big prize: 3 days with no ads.
+1253|7-day goal complete! Great job.
+1254|Can't claim it right now. Please try again in a moment.
+1255|We'll remind you tomorrow at 7 PM.
+1256|Today's 10 photos are ready
+1257|Done in a minute. Keep your streak going.
+1258|Day 3 of your 7-day goal is open
+1259|Today: clear screenshots. We'll pick the oldest ones for you.
+1260|Last step of your 7-day goal
+1261|Your 7-day goal prize is getting close
+1262|Tidy up today to get one step closer to the big prize: 3 days with no ads.
+1263|Your 60 ad-free minutes are full
+1264|Open the app to claim them.
+1265|Come back tomorrow for this
+1266|10 new photos · Daily tidy
+1267|Done in a minute
+1268|Tidy tomorrow to keep your streak
+1269|Fill all 7 for 3 days with no ads
+1270|Ad-free time adds up
+1271|5 minutes for every hour the app is closed
+1272|Notifications are off in your phone settings
+1273|Reminder set for tomorrow at 7 PM
+1274|Remind me tomorrow at 7 PM
+1275|Tap to allow in Settings
+1276|Once more on day 3 and day 7 · never at night
+1277|7-day goal complete!
+1278|Big prize: 3 days with no ads
+1279|Today's step is done. The next one opens tomorrow
+1280|Tidy anything today to fill a step
+1281|Tomorrow
+1282|Today
+1283|Prize at step 7: 3 days with no ads
+1284|Your ad-free time is full
+1285|Saving up ad-free time
+1286|Adds 5 minutes for every hour the app is closed
+1287|7-day goal
+1288|Tidy once a day to fill a step. Fill all 7 to use the app with no ads for 3 days.
+1289|Save up ad-free time
+1290|Get 5 ad-free minutes for every hour the app is closed.
+1291|Got $1 ad-free minutes.
+1292|Streak day $1
+1293|7-day goal: step $1 opens
+1294|7-day goal · step $1
+1295|$1 / $2 min
+1296|Claim $1 ad-free minutes
+1297|Clear screenshots
+1298|Clear blurry photos
+1299|Clear duplicate photos
+1300|Clear similar photos
+1301|Shrink big photos to free space

@@ -4,7 +4,7 @@
 // 새 버전을 낼 때: ID를 바꾸고 ITEMS를 그 버전의 새 기능으로 고친다(ID가 같으면 다시 뜨지 않는다).
 // 자동 검사(브라우저 자동화)에서는 띄우지 않는다. 주소에 ?whatsnew=1 을 붙이면 항상 보인다.
 (() => {
-  const ID = '1.38';
+  const ID = '1.39';
   const KEY = 'photosok-whatsnew';
   const force = /[?&]whatsnew=1/.test(location.search);
   const get = k => { try { return localStorage.getItem(k); } catch (_) { return null; } };
@@ -16,6 +16,9 @@
   // go: 누르면 그 기능을 바로 연다. 최대 4개.
   const IOS = () => document.documentElement.classList.contains('ios-app');
   const ITEMS = [
+    // 1.39: 7일 목표(하루 한 칸, 7칸째 큰 상 광고 없이 3일), 광고 없는 시간 저금통, 내일 알림(켠 사람만)
+    { icon: 'i-check', color: '#c8f04a', title: '7일 목표', text: '하루에 한 번 정리하면 한 칸씩 채워져요. 7칸을 채우면 3일 동안 광고 없이 써요.', when: () => visible($('dailyCard0')) && typeof window.PhotoSokNative?.grantAdFree === 'function', go: () => $('dailyCard0').click() },
+    { icon: 'i-sparkle', color: '#ffb35c', title: '광고 없는 시간 모으기', text: '앱을 꺼 둔 동안 1시간에 5분씩 광고 없는 시간이 쌓여요.', when: () => visible($('dailyCard0')) && typeof window.PhotoSokNative?.grantAdFree === 'function' },
     // 1.38: 성장·추억 앨범(아이·반려동물·커플 사진을 개월별로, 포토북 PDF)
     { icon: 'i-heart', color: '#ff9cc6', title: '성장·추억 앨범', text: '아이·반려동물·커플 사진을 개월별로 모아 포토북 PDF로 만들어요.', when: () => visible($('growTile')), go: () => $('growTile').click() },
     // 1.37 (1.37을 건너뛴 사람도 보게 남겨 둠): 아이폰에도 공간 확보·오늘의 정리가 생김. 안드로이드는 의견 보내기·친구에게 알려주기만.

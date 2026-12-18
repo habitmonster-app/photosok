@@ -17,4 +17,6 @@
     <string name="weekly_body">هل تخصص 5 دقائق للسحب والترتيب؟</string>
     <string name="weekly_generic_title">ترتيب اليوم في 5 دقائق</string>
     <string name="weekly_generic_body">اسحب 10 صور فقط وانتهيت.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">تذكيرات الترتيب</string>
 </resources>

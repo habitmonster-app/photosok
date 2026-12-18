@@ -312,6 +312,7 @@ enum Weekly {
     private static let key = "weeklyOn"
     private static let id = "photosok.weekly"
     private static var cached: UNAuthorizationStatus = .notDetermined
+    static var authorization: UNAuthorizationStatus { cached }
 
     static func refresh(_ done: (() -> Void)? = nil) {
         UNUserNotificationCenter.current().getNotificationSettings { s in
@@ -358,5 +359,61 @@ enum Weekly {
             if let url = URL(string: s) { UIApplication.shared.open(url) }
         }
         return "asked"
+    }
+}
+
+/// 다시 오기 알림(1.39). 사용자가 '내일 오면 이걸 받아요' 카드에서 켰을 때만 보낸다(처음엔 꺼짐).
+/// 언제·무슨 글을 보낼지는 웹 화면(comeback.js)이 정해서 넘긴다: 다음 날·3일째·7일째 저녁 7시, 광고 없는 시간이 가득 찬 때.
+/// 앱을 나갈 때마다 새 계획으로 바꾸므로 그날 이미 앱을 연 날의 알림은 빠진다. 밤(오후 9시 ~ 오전 9시) 시각은 웹이 넣지 않는다.
+enum Comeback {
+    private static let key = "comebackOn"
+    private static let planKey = "comebackPlan"
+    private static let ids = (0..<8).map { "photosok.comeback.\($0)" }
+
+    static func status() -> String {
+        if !UserDefaults.standard.bool(forKey: key) { return "off" }
+        return (Weekly.authorization == .denied) ? "blocked" : "on"
+    }
+
+    /// 켜기·끄기(사용자가 눌렀을 때만). 처음이면 아이폰이 알림 허용을 묻는다. 끝나면 PhotoSokComeback.onNotify().
+    static func set(_ on: Bool, plan: String, host: WebViewController?) -> String {
+        UserDefaults.standard.set(on, forKey: key)
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ids)
+        guard on else { return "off" }
+        UserDefaults.standard.set(plan, forKey: planKey)
+        UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
+            if granted { schedule() } else { UserDefaults.standard.set(false, forKey: key) }
+            Weekly.refresh { host?.runJS("window.PhotoSokComeback && PhotoSokComeback.onNotify()") }
+        }
+        return "asked"
+    }
+
+    /// 앱을 나가고 들어올 때마다 새 계획으로(켜져 있을 때만, 묻지 않음).
+    static func plan(_ json: String) {
+        guard UserDefaults.standard.bool(forKey: key) else { return }
+        UserDefaults.standard.set(json, forKey: planKey)
+        schedule()
+    }
+
+    private static func schedule() {
+        let center = UNUserNotificationCenter.current()
+        center.removePendingNotificationRequests(withIdentifiers: ids)
+        guard UserDefaults.standard.bool(forKey: key),
+              let data = (UserDefaults.standard.string(forKey: planKey) ?? "[]").data(using: .utf8),
+              let arr = (try? JSONSerialization.jsonObject(with: data)) as? [[String: Any]] else { return }
+        let now = Date()
+        for (i, o) in arr.prefix(ids.count).enumerated() {
+            let ms = (o["at"] as? NSNumber)?.doubleValue ?? 0
+            let when = Date(timeIntervalSince1970: ms / 1000)
+            let title = (o["title"] as? String) ?? ""
+            guard when > now, !title.isEmpty else { continue }
+            let content = UNMutableNotificationContent()
+            content.title = String(title.prefix(120))
+            content.body = String(((o["body"] as? String) ?? "").prefix(240))
+            content.sound = .default
+            if let launch = o["launch"] as? String, !launch.isEmpty { content.userInfo = ["launch": launch] }
+            let comps = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute], from: when)
+            center.add(UNNotificationRequest(identifier: ids[i], content: content, trigger: UNCalendarNotificationTrigger(dateMatching: comps, repeats: false)))
+        }
     }
 }

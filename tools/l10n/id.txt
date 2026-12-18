@@ -1243,3 +1243,60 @@
 1242|Buku foto $1 halaman sudah jadi ($2MB)
 1243|$1 tahun
 1244|Mengumpulkan foto anak, hewan peliharaan, dan pasangan per bulan lalu menjadikannya buku foto PDF.
+1245|Sekali ketuk untuk menemukan foto yang bisa dihapus. Foto tidak pernah keluar dari ponsel, dan foto yang dihapus bisa dipulihkan selama 30 hari.
+1246|Pilih foto dan langsung kami kecilkan. Foto asli tetap utuh dan tidak ada yang keluar dari ponsel.
+1247|Cari foto yang bisa dihapus di ponselku
+1248|Pilih satu foto untuk dikecilkan
+1249|Karena ini pertama kali, kami pilihkan yang paling mudah. Cukup ketuk tombol di bawah.
+1250|Lihat 10 foto hari ini saja
+1251|Geser 10 foto hari ini
+1252|Target 7 hari tercapai! Hadiah utama: 3 hari tanpa iklan.
+1253|Target 7 hari tercapai! Hebat.
+1254|Belum bisa diambil sekarang. Coba lagi sebentar lagi.
+1255|Kami akan mengingatkan besok pukul 19.00.
+1256|10 foto hari ini sudah siap
+1257|Selesai dalam semenit. Lanjutkan rekormu.
+1258|Hari ke-3 target 7 harimu sudah terbuka
+1259|Hari ini: rapikan tangkapan layar. Yang paling lama kami pilihkan dulu.
+1260|Langkah terakhir target 7 harimu
+1261|Hadiah target 7 harimu sudah dekat
+1262|Rapikan hari ini dan selangkah lebih dekat ke hadiah utama: 3 hari tanpa iklan.
+1263|60 menit tanpa iklan sudah penuh
+1264|Buka aplikasi untuk mengambilnya.
+1265|Kembali besok dan dapatkan ini
+1266|10 foto baru · Rapikan harian
+1267|Selesai dalam semenit
+1268|Rapikan besok agar rekor berlanjut
+1269|Isi ke-7 kotak untuk 3 hari tanpa iklan
+1270|Waktu tanpa iklan terus bertambah
+1271|5 menit untuk setiap jam aplikasi ditutup
+1272|Notifikasi dimatikan di pengaturan ponsel
+1273|Pengingat besok pukul 19.00 aktif
+1274|Ingatkan aku besok pukul 19.00
+1275|Ketuk untuk mengizinkan di Pengaturan
+1276|Sekali lagi di hari ke-3 dan ke-7 · tidak pernah malam hari
+1277|Target 7 hari tercapai!
+1278|Hadiah utama: 3 hari tanpa iklan
+1279|Langkah hari ini selesai. Langkah berikutnya dibuka besok
+1280|Rapikan apa saja hari ini untuk mengisi satu langkah
+1281|Besok
+1282|Hari ini
+1283|Hadiah di langkah 7: 3 hari tanpa iklan
+1284|Waktu tanpa iklanmu sudah penuh
+1285|Mengumpulkan waktu tanpa iklan
+1286|Bertambah 5 menit setiap jam aplikasi ditutup
+1287|Target 7 hari
+1288|Rapikan sekali sehari untuk mengisi satu langkah. Isi ke-7 langkah dan pakai aplikasi tanpa iklan selama 3 hari.
+1289|Kumpulkan waktu tanpa iklan
+1290|Dapatkan 5 menit tanpa iklan untuk setiap jam aplikasi ditutup.
+1291|Kamu mendapat $1 menit tanpa iklan.
+1292|Rekor hari ke-$1
+1293|Target 7 hari: langkah $1 terbuka
+1294|Target 7 hari · langkah $1
+1295|$1 / $2 menit
+1296|Ambil $1 menit tanpa iklan
+1297|Rapikan tangkapan layar
+1298|Rapikan foto buram
+1299|Rapikan foto kembar
+1300|Rapikan foto mirip
+1301|Kecilkan foto besar untuk mengosongkan ruang

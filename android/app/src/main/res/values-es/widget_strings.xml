@@ -17,4 +17,6 @@
     <string name="weekly_body">¿Dedicas 5 minutos a deslizar y ordenar?</string>
     <string name="weekly_generic_title">Limpieza diaria de 5 minutos</string>
     <string name="weekly_generic_body">Desliza solo 10 fotos y listo.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">Recordatorios de orden</string>
 </resources>

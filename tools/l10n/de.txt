@@ -1243,3 +1243,60 @@
 1242|Dein Fotobuch mit $1 Seiten ist fertig ($2MB)
 1243|$1 Jahre
 1244|Sammelt Fotos von Kindern, Haustieren und Paaren nach Monaten und macht daraus ein Fotobuch als PDF.
+1245|Ein Tipp findet Fotos, die du löschen kannst. Deine Fotos verlassen nie dein Handy, gelöschte lassen sich 30 Tage lang wiederherstellen.
+1246|Wähle ein Foto und wir verkleinern es sofort. Das Original bleibt erhalten und nichts verlässt dein Handy.
+1247|Fotos zum Aufräumen finden
+1248|Ein Foto zum Verkleinern wählen
+1249|Weil es dein erstes Mal ist, haben wir die einfachsten ausgewählt. Tippe einfach unten auf den Button.
+1250|Stattdessen die 10 Fotos von heute ansehen
+1251|Die 10 Fotos von heute durchwischen
+1252|7-Tage-Ziel geschafft! Dein Hauptpreis: 3 Tage ohne Werbung.
+1253|7-Tage-Ziel geschafft! Super gemacht.
+1254|Gerade nicht verfügbar. Bitte versuche es gleich noch einmal.
+1255|Wir erinnern dich morgen um 19 Uhr.
+1256|Deine 10 Fotos für heute sind bereit
+1257|In einer Minute erledigt. Halte deine Serie.
+1258|Tag 3 deines 7-Tage-Ziels ist offen
+1259|Heute: Screenshots aufräumen. Wir wählen die ältesten für dich aus.
+1260|Letzter Schritt deines 7-Tage-Ziels
+1261|Der Preis deines 7-Tage-Ziels ist nah
+1262|Räume heute auf und komm dem Hauptpreis einen Schritt näher: 3 Tage ohne Werbung.
+1263|Deine 60 werbefreien Minuten sind voll
+1264|Öffne die App, um sie abzuholen.
+1265|Komm morgen wieder und hol dir das
+1266|10 neue Fotos · Tägliches Aufräumen
+1267|In einer Minute erledigt
+1268|Räum morgen auf, damit deine Serie hält
+1269|Alle 7 füllen = 3 Tage ohne Werbung
+1270|Werbefreie Zeit sammelt sich an
+1271|5 Minuten pro Stunde, in der die App zu ist
+1272|Mitteilungen sind in den Handy-Einstellungen aus
+1273|Erinnerung für morgen 19 Uhr ist an
+1274|Morgen um 19 Uhr erinnern
+1275|Tippen, um es in den Einstellungen zu erlauben
+1276|Noch je einmal an Tag 3 und Tag 7 · nie nachts
+1277|7-Tage-Ziel geschafft!
+1278|Hauptpreis: 3 Tage ohne Werbung
+1279|Der heutige Schritt ist geschafft. Der nächste öffnet morgen
+1280|Räum heute irgendetwas auf, um einen Schritt zu füllen
+1281|Morgen
+1282|Heute
+1283|Preis bei Schritt 7: 3 Tage ohne Werbung
+1284|Deine werbefreie Zeit ist voll
+1285|Werbefreie Zeit wird gesammelt
+1286|Pro Stunde mit geschlossener App kommen 5 Minuten dazu
+1287|7-Tage-Ziel
+1288|Räum einmal am Tag auf, um einen Schritt zu füllen. Füll alle 7 und nutze die App 3 Tage ohne Werbung.
+1289|Werbefreie Zeit sammeln
+1290|Für jede Stunde mit geschlossener App gibt es 5 werbefreie Minuten.
+1291|Du hast $1 werbefreie Minuten bekommen.
+1292|Serie: Tag $1
+1293|7-Tage-Ziel: Schritt $1 öffnet
+1294|7-Tage-Ziel · Schritt $1
+1295|$1 / $2 Min.
+1296|$1 werbefreie Minuten abholen
+1297|Screenshots aufräumen
+1298|Unscharfe Fotos aufräumen
+1299|Doppelte Fotos aufräumen
+1300|Ähnliche Fotos aufräumen
+1301|Große Fotos verkleinern und Platz schaffen

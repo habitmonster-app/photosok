@@ -137,6 +137,8 @@ class MainActivity : Activity() {
     private val pendingShared = ArrayList<JSONObject>()
     /** 위젯 등에서 앱을 열 때 웹 화면이 바로 열어야 할 곳(clean = 공간 확보). 웹이 takeLaunch로 한 번 가져간다. */
     @Volatile private var pendingLaunch: String = ""
+    /** 알림 허용을 누가 물었는지(weekly / comeback). 결과를 알맞은 곳에 알려 준다. */
+    private var notifyFor: String = ""
     /** 동영상 용량 줄이기 */
     private val video by lazy { VideoShrink(this) { script -> web.evaluateJavascript(script, null) } }
 
@@ -505,9 +507,16 @@ class MainActivity : Activity() {
             return
         }
         if (requestCode == NOTIFY_PERM) {
-            // 거절하면 주간 알림을 다시 끈다(다음에 다시 켤 수 있다).
-            if (Weekly.canPost(this)) Weekly.schedule(this) else Weekly.setEnabled(this, false)
-            web.evaluateJavascript("window.PhotoSokDaily && PhotoSokDaily.onWeekly()", null)
+            if (notifyFor == "comeback") {
+                // 다시 오기 알림(1.39): 거절하면 다시 끈다.
+                if (Weekly.canPost(this)) Comeback.scheduleSaved(this) else Comeback.setEnabled(this, false)
+                web.evaluateJavascript("window.PhotoSokComeback && PhotoSokComeback.onNotify()", null)
+            } else {
+                // 거절하면 주간 알림을 다시 끈다(다음에 다시 켤 수 있다).
+                if (Weekly.canPost(this)) Weekly.schedule(this) else Weekly.setEnabled(this, false)
+                web.evaluateJavascript("window.PhotoSokDaily && PhotoSokDaily.onWeekly()", null)
+            }
+            notifyFor = ""
             return
         }
         if (requestCode != PERM) return
@@ -1062,11 +1071,57 @@ class MainActivity : Activity() {
                 val askedBefore = prefs.getBoolean("notifyAsked", false)
                 if (!askedBefore || shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS)) {
                     prefs.edit().putBoolean("notifyAsked", true).apply()
+                    notifyFor = "weekly"
                     runOnUiThread { requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), NOTIFY_PERM) }
                     return "asked"
                 }
             }
             return "blocked"
+        }
+
+        /** 다시 오기 알림(1.39): on / off / blocked */
+        @JavascriptInterface
+        fun comebackStatus(): String = Comeback.status(this@MainActivity)
+
+        /** 다시 오기 알림 켜기·끄기(사용자가 눌렀을 때만). plan 은 [{at, title, body, launch}].
+         *  알림 권한이 없으면(안드로이드 13+) 묻고 asked 를 돌려준다(결과는 PhotoSokComeback.onNotify). */
+        @JavascriptInterface
+        fun setComeback(on: String, plan: String): String {
+            val ctx = this@MainActivity
+            if (on != "on") { Comeback.setEnabled(ctx, false); Comeback.cancel(ctx); return "off" }
+            Comeback.setEnabled(ctx, true)
+            Comeback.savePlan(ctx, plan)
+            if (Weekly.canPost(ctx)) { Comeback.scheduleSaved(ctx); return "on" }
+            if (Build.VERSION.SDK_INT >= 33) {
+                val askedBefore = prefs.getBoolean("notifyAsked", false)
+                if (!askedBefore || shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS)) {
+                    prefs.edit().putBoolean("notifyAsked", true).apply()
+                    notifyFor = "comeback"
+                    runOnUiThread { requestPermissions(arrayOf(Manifest.permission.POST_NOTIFICATIONS), NOTIFY_PERM) }
+                    return "asked"
+                }
+            }
+            return "blocked"
+        }
+
+        /** 앱을 나가고 들어올 때마다 새 계획으로 바꾼다. 켜져 있을 때만, 권한은 묻지 않는다. */
+        @JavascriptInterface
+        fun planComeback(plan: String) {
+            val ctx = this@MainActivity
+            if (!Comeback.enabled(ctx)) return
+            Comeback.savePlan(ctx, plan)
+            Comeback.scheduleSaved(ctx)
+        }
+
+        /** 광고 없는 시간 더하기(1.39: 7일 목표 큰 상, 광고 없는 시간 저금통). 지금 광고 없이 쓰는 중이면 그 뒤로 이어 붙인다. 새 만료 시각을 돌려준다. */
+        @JavascriptInterface
+        fun grantAdFree(ms: String): Long {
+            val add = ms.toLongOrNull() ?: return 0L
+            if (add <= 0L || add > 7L * 86400_000L) return 0L
+            val until = maxOf(System.currentTimeMillis(), adFreeUntil()) + add
+            prefs.edit().putLong("adFreeUntil", until).apply()
+            runOnUiThread { applyBannerVisibility() }
+            return until
         }
 
         /** 이 앱의 알림 설정 화면을 연다. */

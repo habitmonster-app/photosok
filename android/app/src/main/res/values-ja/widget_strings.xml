@@ -17,4 +17,6 @@
     <string name="weekly_body">5分だけ、めくりながら整理しませんか?</string>
     <string name="weekly_generic_title">今日の5分整理</string>
     <string name="weekly_generic_body">写真10枚をめくるだけで終わります。</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">整理のお知らせ</string>
 </resources>

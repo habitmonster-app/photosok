@@ -17,4 +17,6 @@
     <string name="weekly_body">Luangkan 5 menit untuk geser dan rapikan?</string>
     <string name="weekly_generic_title">Rapikan 5 menit hari ini</string>
     <string name="weekly_generic_body">Cukup geser 10 foto, selesai.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">Pengingat merapikan</string>
 </resources>

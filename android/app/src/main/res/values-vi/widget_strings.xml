@@ -17,4 +17,6 @@
     <string name="weekly_body">Dành 5 phút vuốt và dọn dẹp nhé?</string>
     <string name="weekly_generic_title">Dọn 5 phút hôm nay</string>
     <string name="weekly_generic_body">Chỉ cần vuốt qua 10 ảnh là xong.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">Nhắc dọn ảnh</string>
 </resources>

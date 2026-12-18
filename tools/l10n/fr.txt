@@ -1243,3 +1243,60 @@
 1242|Votre livre photo de $1 pages est prêt ($2MB)
 1243|$1 ans
 1244|Rassemble les photos d'enfants, d'animaux et de couples par mois et en fait un livre photo en PDF.
+1245|Un seul geste trouve les photos à supprimer. Vos photos ne quittent jamais le téléphone, et celles supprimées restent récupérables 30 jours.
+1246|Choisissez une photo, on la réduit tout de suite. L'original reste intact et rien ne quitte votre téléphone.
+1247|Trouver des photos à supprimer
+1248|Choisir une photo à réduire
+1249|Comme c'est votre première fois, on a choisi les plus faciles. Touchez simplement le bouton ci-dessous.
+1250|Voir plutôt les 10 photos du jour
+1251|Faire défiler les 10 photos du jour
+1252|Objectif 7 jours atteint ! Votre grand prix : 3 jours sans pub.
+1253|Objectif 7 jours atteint ! Bravo.
+1254|Impossible pour le moment. Réessayez dans un instant.
+1255|On vous le rappellera demain à 19 h.
+1256|Vos 10 photos du jour sont prêtes
+1257|C'est fait en une minute. Gardez votre série.
+1258|Le jour 3 de votre objectif 7 jours est ouvert
+1259|Aujourd'hui : trier les captures d'écran. On choisit les plus anciennes pour vous.
+1260|Dernière case de votre objectif 7 jours
+1261|Le prix de votre objectif 7 jours approche
+1262|Triez aujourd'hui pour vous rapprocher du grand prix : 3 jours sans pub.
+1263|Vos 60 minutes sans pub sont pleines
+1264|Ouvrez l'appli pour les récupérer.
+1265|Revenez demain pour obtenir ceci
+1266|10 nouvelles photos · Tri du jour
+1267|C'est fait en une minute
+1268|Triez demain pour garder votre série
+1269|Remplissez les 7 cases pour 3 jours sans pub
+1270|Le temps sans pub s'accumule
+1271|5 minutes par heure d'appli fermée
+1272|Les notifications sont désactivées dans les réglages du téléphone
+1273|Rappel prévu demain à 19 h
+1274|Me le rappeler demain à 19 h
+1275|Touchez pour autoriser dans Réglages
+1276|Encore une fois le jour 3 et le jour 7 · jamais la nuit
+1277|Objectif 7 jours atteint !
+1278|Grand prix : 3 jours sans pub
+1279|La case du jour est remplie. La suivante s'ouvre demain
+1280|Triez n'importe quoi aujourd'hui pour remplir une case
+1281|Demain
+1282|Aujourd'hui
+1283|Prix à la case 7 : 3 jours sans pub
+1284|Votre temps sans pub est plein
+1285|Temps sans pub en cours de cumul
+1286|5 minutes de plus par heure d'appli fermée
+1287|Objectif 7 jours
+1288|Triez une fois par jour pour remplir une case. Remplissez les 7 pour utiliser l'appli sans pub pendant 3 jours.
+1289|Cumuler du temps sans pub
+1290|5 minutes sans pub pour chaque heure d'appli fermée.
+1291|Vous avez reçu $1 minutes sans pub.
+1292|Série : jour $1
+1293|Objectif 7 jours : la case $1 s'ouvre
+1294|Objectif 7 jours · case $1
+1295|$1 / $2 min
+1296|Récupérer $1 minutes sans pub
+1297|Trier les captures d'écran
+1298|Trier les photos floues
+1299|Trier les photos en double
+1300|Trier les photos similaires
+1301|Réduire les grandes photos pour libérer de l'espace

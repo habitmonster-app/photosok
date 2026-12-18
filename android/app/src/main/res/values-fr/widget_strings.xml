@@ -17,4 +17,6 @@
     <string name="weekly_body">5 minutes pour trier en balayant ?</string>
     <string name="weekly_generic_title">Rangement du jour en 5 minutes</string>
     <string name="weekly_generic_body">Balayez 10 photos, c\'est tout.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">Rappels de tri</string>
 </resources>

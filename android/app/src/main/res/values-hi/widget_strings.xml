@@ -17,4 +17,6 @@
     <string name="weekly_body">5 मिनट स्वाइप करके सफ़ाई करें?</string>
     <string name="weekly_generic_title">आज की 5 मिनट सफ़ाई</string>
     <string name="weekly_generic_body">बस 10 फ़ोटो स्वाइप करें, हो गया।</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">सफ़ाई रिमाइंडर</string>
 </resources>

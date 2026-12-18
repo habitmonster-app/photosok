@@ -28,6 +28,11 @@
   const shots = { list: null, age: 30, selected: new Set() };
   // blur: 흐리거나 흔들린 사진. level strong = 많이 흐린 것만, mild = 조금 흐린 것도.
   const BLUR_LIMIT = { strong: 10, mild: 25 };
+  // 1.39 첫 성공: 처음 공간 확보를 열면 정리할 게 있는 칸(큰 사진 → 스크린샷)을 찾아 열고, 미리 다 골라 둔다.
+  // 한 번이라도 비우면(photosok-firstwin) 그 뒤로는 평소처럼 연다.
+  const FIRST = 'photosok-firstwin';
+  let first = false;
+  const firstDone = () => { try { return localStorage.getItem(FIRST) === '1' || (window.PhotoSokHistory?.total() || 0) > 0; } catch (_) { return true; } };
   const blur = { items: null, level: 'strong', running: false, stop: false, selected: new Set(), scanned: 0 };
   const busy = () => big.running || sim.running || dup.running || blur.running;
   let trashResolve = null;
@@ -100,6 +105,7 @@
     }
     if (status === 'partial') body.append(el(`<p class="fs-note">일부 사진만 허용돼 있어요. 고른 사진 안에서만 찾아요. 전체를 정리하려면 <button type="button" class="link-button" id="cleanMore">설정에서 ‘모두 허용’</button>을 골라주세요.</p>`));
     $('cleanMore')?.addEventListener('click', () => bridge.openAppSettings());
+    if (first && (tab === 'big' || tab === 'shots')) body.append(el(`<p class="fs-first">처음이라 가장 쉬운 것부터 골라 뒀어요. 아래 버튼만 누르면 돼요.</p>`));
     if (tab === 'big') renderBig(body);
     else if (tab === 'shots') renderShots(body);
     else if (tab === 'blur') renderBlur(body);
@@ -184,6 +190,8 @@
   }
   // 비운 용량을 기록한다(첫 화면 합계 + 정리 기록 화면). kind: big·video·shots·blur·dup·sim
   function recordFreed(freed, kind, count) {
+    try { localStorage.setItem(FIRST, '1'); } catch (_) {}
+    first = false;
     if (window.PhotoSokHistory) { window.PhotoSokHistory.record(kind, count, freed); return; }
     try { const k = 'photosok-saved-total'; localStorage.setItem(k, String((Number(localStorage.getItem(k)) || 0) + freed)); window.dispatchEvent(new Event('photosok-saved')); } catch (_) {}
   }
@@ -195,6 +203,7 @@
     $('cleanHistory')?.addEventListener('click', () => window.PhotoSokHistory.open());
     const asked = window.PhotoSokReview ? window.PhotoSokReview.afterCleanup(freed) : false;
     if (!asked) window.PhotoSokAds?.afterSave(IOS ? '사진 앱' : '갤러리');
+    window.PhotoSokComeback?.attach(body.querySelector('.fs-empty'));
     setBar(`<button type="button" class="primary fs-main" id="cleanAgain">계속 정리하기</button>`).querySelector('#cleanAgain').onclick = () => render();
   }
 
@@ -209,7 +218,16 @@
     const list = shotCandidates();
     const total = list.reduce((s, p) => s + p.size, 0);
     body.append(el(`<div class="fs-summary"><strong>${list.length}장 · ${fmt(total)}</strong><span>${shots.age ? `${AGE_LABEL[shots.age]} · 오래된 순서` : '모든 스크린샷 · 오래된 순서'}</span></div>`));
-    if (!list.length) { body.append(el(`<p class="fs-note">${shots.list.length ? '이 기간에 해당하는 스크린샷이 없어요.' : '스크린샷이 없어요.'}</p>`)); return; }
+    if (!list.length) {
+      body.append(el(`<p class="fs-note">${shots.list.length ? '이 기간에 해당하는 스크린샷이 없어요.' : '스크린샷이 없어요.'}</p>`));
+      // 처음인데 지울 스크린샷도 없으면 '오늘의 정리 10장'으로 안내한다(누구나 사진은 있으니 첫 성공을 맛볼 수 있게).
+      if (first && window.PhotoSokDaily) {
+        const b = el(`<button type="button" class="primary fs-main fs-first-go">대신 오늘의 사진 10장 넘겨 보기</button>`);
+        b.onclick = () => { dialog.close(); window.PhotoSokDaily.open(); };
+        body.append(b);
+      }
+      return;
+    }
     body.append(el(`<p class="fs-note">화면을 찍어 둔 사진만 모았어요. 지울 스크린샷을 눌러 고르세요.</p>`));
     body.append(el(`<div class="fs-selrow"><span id="shotSelCount"></span><button type="button" class="link-button" id="shotSelAll"></button></div>`));
     const grid = el(`<div class="fs-grid"></div>`);
@@ -597,6 +615,11 @@
       // 오래된 것부터 보여 준다(지울 만한 것이 먼저 보이게).
       try { shots.list = (await getJSON('list/shots/0.json')).sort((a, b) => a.date - b.date); }
       catch (_) { shots.list = []; toast('사진을 불러오지 못했어요.', true); }
+      if (first) {
+        // 한 달 지난 것이 없으면 모든 스크린샷으로 넓히고, 다 골라 둔다.
+        if (!shotCandidates().length) shots.age = 0;
+        shots.selected = new Set(shotCandidates().map(p => p.id));
+      }
       if (dialog.open && tab === 'shots') render();
       return;
     }
@@ -605,13 +628,19 @@
         big.list = await getJSON('list/big/' + THRESHOLDS[0] + '.json');
         big.selected = new Set(candidates().map(p => p.id));
       } catch (_) { big.list = []; toast('사진을 불러오지 못했어요.', true); }
+      // 처음인데 줄일 큰 사진이 없으면 스크린샷 칸으로 옮겨 간다.
+      if (first && dialog.open && tab === 'big' && !candidates().length) { tab = 'shots'; render(); load(); return; }
       if (dialog.open && tab === 'big') render();
     }
   }
-  function open(startTab) {
+  // opts.ask: 처음 소개에서 바로 온 경우, 앱 안 '허용하기' 단계 없이 곧바로 사진 접근을 묻는다.
+  function open(startTab, opts) {
     if (!dialog) build();
+    first = !startTab && !firstDone();
+    if (first) { tab = 'big'; big.min = THRESHOLDS[0]; }
     if (startTab) tab = startTab;
     refreshStatus();
+    if (opts?.ask && inApp() && (status === 'denied' || status === 'unknown') && !blocked) { try { bridge.requestMedia(); } catch (_) {} }
     // 권한을 새로 받았거나 사진이 바뀌었을 수 있으니 열 때마다 다시 살펴본다.
     if (!big.running) big.list = null;
     vid.list = null; shots.list = null;

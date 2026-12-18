@@ -17,4 +17,6 @@
     <string name="weekly_body">5 Minuten durchwischen und aufräumen?</string>
     <string name="weekly_generic_title">5-Minuten-Aufräumen</string>
     <string name="weekly_generic_body">Nur 10 Fotos durchwischen, fertig.</string>
+    <!-- 1.39 다시 오기 알림 채널 이름 -->
+    <string name="comeback_channel">Aufräum-Erinnerungen</string>
 </resources>
