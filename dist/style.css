@@ -130,7 +130,7 @@ h1 { margin: 0 0 17px; font-size: clamp(34px, 4vw, 48px); line-height: 1.23; let
 .preset-grid strong span { font-size: 12px; font-weight: 500; letter-spacing: 0; }
 .preset-grid small { display: block; margin-top: 7px; font-size: 12px; line-height: 1.4; color: var(--muted); overflow-wrap: anywhere; hyphens: auto; }
 .preset-grid.four small { font-size: 11px; }
-.preset-check { position: absolute; top: 5px; right: 7px; font-size: 12px; }
+.preset-check { position: absolute; top: 5px; inset-inline-end: 7px; font-size: 12px; }
 .preset-grid button:not(.selected) .preset-check { display: none; }
 .custom-toggle { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 44px; padding: 12px 0 4px; background: none; color: var(--muted); font-size: 13px; }
 .custom-toggle span { font-size: 18px; }
