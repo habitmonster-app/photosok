@@ -276,7 +276,7 @@
 275|Dung lượng tệp khác nhau tùy ảnh.
 276|Cỡ ảnh có sẵn (cm)
 277|Cỡ ảnh để nộp hồ sơ
-278|Nửa người
+278|Cỡ nửa
 279|Nhỏ
 280|3×4 cm · JPG dưới 200 KB
 281|2,5×3,5 cm · JPG dưới 200 KB
@@ -1300,3 +1300,104 @@
 1299|Dọn ảnh trùng lặp
 1300|Dọn ảnh giống nhau
 1301|Thu nhỏ ảnh lớn để giải phóng dung lượng
+1302|Ảnh HEIC sau khi chuyển quá lớn. Hãy chọn ảnh nhỏ hơn.
+1303|Không tải được công cụ chuyển HEIC. Kiểm tra kết nối rồi thử lại.
+1304|Không thể bắt đầu chuyển HEIC. Hãy thử lại bằng trình duyệt khác.
+1305|Đã hủy chuyển HEIC.
+1306|Chuyển HEIC quá lâu nên đã dừng. Hãy thử với ảnh nhỏ hơn.
+1307|Không đọc được kích thước ảnh HEIC. Hãy chọn ảnh khác.
+1308|Không chuyển được ảnh HEIC. Tệp bị hỏng hoặc định dạng HEIC không được hỗ trợ.
+1309|Không mở được ảnh HEIC này. Tệp bị hỏng hoặc định dạng HEIC không được hỗ trợ.
+1310|Hãy chọn JPG, PNG hoặc WebP.
+1311|Không tải được công cụ PDF. Hãy tải lại rồi thử lại.
+1312|Không tải được công cụ PDF. Kiểm tra kết nối rồi thử lại.
+1313|Không tải được bản xem trước PDF. Hãy tải lại rồi thử lại.
+1314|Hãy kiểm tra cách lưu PDF.
+1315|PDF vượt dung lượng mục tiêu. Hãy tăng mục tiêu lên một chút.
+1316|Hãy chọn tệp PDF. Ảnh thì thêm bằng Thêm ảnh.
+1317|Số trang nằm ngoài PDF gốc.
+1318|Hãy kiểm tra số trang PDF.
+1319|Không đọc được kích thước trang PDF.
+1320|Hãy kiểm tra kích thước trang PDF.
+1321|Mỗi PDF mở được 1–20 trang. Hãy tách các trang cần dùng rồi chọn lại.
+1322|Hãy chọn 1–20 ảnh để tạo PDF.
+1323|Không đọc được PDF. Hãy kiểm tra tệp có bị hỏng không.
+1324|Nhập chiều rộng và chiều cao, mỗi chiều 100–4.000 px.
+1325|Đã thêm hai tài liệu mẫu. Chọn cách lưu rồi gộp thành PDF.
+1326|Đã chuyển tệp sang bảng chia sẻ.
+1327|Không mở được bảng chia sẻ. Hãy lưu tệp rồi gửi.
+1328|Đã hủy chia sẻ. Bạn cũng có thể tải xuống hoặc mở tệp.
+1329|Chưa hỗ trợ sửa PDF có sẵn. Hãy chọn ảnh để gộp thành PDF.
+1330|Ảnh này trống.
+1331|Tệp này trống. Hãy chọn ảnh khác.
+1332|Không thể bắt đầu tải xuống.
+1333|Không thể tải xuống. Hãy dùng Mở tệp hoặc Chia sẻ.
+1334|Các góc quá gần nhau. Hãy mở rộng vùng chọn một chút.
+1335|Kéo các góc ra để chúng không chồng lên nhau.
+1336|Hãy đặt mục tiêu từ 1 KB trở lên.
+1337|Kích thước xem trước phải từ 64–3.200 px.
+1338|Không tạo được bản xem trước.
+1339|Không sửa được. Hãy thử lại.
+1340|Trang PDF đã sửa sẽ thành ảnh nên không tìm chữ được nữa. Xử lý lại để áp dụng.
+1341|Không thể bắt đầu sửa ảnh.
+1342|Không dùng được tệp trống. Hãy chọn lại tệp.
+1343|Không thể bắt đầu chuyển ảnh.
+1344|Kích thước ảnh phải từ 1–8.192 px.
+1345|Ảnh sẽ phải thu nhỏ quá mức. Hãy tăng dung lượng tổng hoặc bớt số ảnh.
+1346|Mỗi ảnh tối đa 40 MB.
+1347|Hãy kiểm tra chiều xoay ảnh.
+1348|Hãy chọn xoay 0°, 90°, 180° hoặc 270°.
+1349|Ảnh chỉ xoay được theo bước 90°.
+1350|Không mở được ảnh. Hãy thử lại.
+1351|Không lưu được ảnh. Hãy thử ảnh nhỏ hơn.
+1352|Ảnh quá nhỏ. Hãy chọn ảnh rộng và cao ít nhất 2 px.
+1353|Không sửa được tài liệu.
+1354|Tổng dung lượng tệp đã chọn tối đa 200 MB.
+1355|Tổng dung lượng tệp đã chọn tối đa 200 MB. Hãy bỏ bớt tệp không cần.
+1356|Không mở được PDF có mật khẩu. Hãy gỡ mật khẩu trong ứng dụng gốc rồi chọn lại.
+1357|Tệp ZIP quá lớn. Hãy lưu ảnh thành nhiều lần.
+1358|Hãy hoàn tất cửa sổ lưu đang mở trước.
+1359|Hãy hoàn tất phần chỉnh sửa đang mở trước.
+1360|Không tải được ví dụ. Hãy chọn ảnh.
+1361|PDF hoàn chỉnh vượt 200 MB. Hãy bớt số trang hoặc chọn Vừa dung lượng.
+1362|Không hỗ trợ GIF động. Hãy chọn ảnh JPG, PNG hoặc WebP.
+1363|Không hỗ trợ PNG động. Hãy chọn ảnh tĩnh.
+1364|Không hỗ trợ WebP động. Hãy chọn ảnh tĩnh.
+1365|Ảnh HEIC này quá lớn. Hãy chọn ảnh tối đa 32 megapixel.
+1366|Dữ liệu ảnh HEIC này quá lớn để mở an toàn. Hãy chọn ảnh khác.
+1367|Hình này khó sửa. Hãy chỉnh lại các góc.
+1368|Không lưu được ở định dạng đã chọn. Hãy chọn JPG hoặc PNG.
+1369|Không vẽ được trang PDF.
+1370|Không thể bắt đầu xử lý ảnh.
+1371|Không mở được ảnh này. Hãy chọn JPG, PNG hoặc WebP.
+1372|Không hỗ trợ chuyển HEIC ở đây. Hãy chọn ảnh JPG hoặc PNG.
+1373|Không hỗ trợ chia sẻ tệp trực tiếp ở đây. Hãy lưu tệp rồi gửi.
+1374|Không mở được ảnh này. Hãy dùng JPG, PNG hoặc WebP.
+1375|Hãy kiểm tra loại tác vụ.
+1376|Đã hủy.
+1377|Hãy kiểm tra ảnh cần lưu.
+1378|Không có ảnh nào để lưu.
+1379|Tối đa 20 trang. Hãy dùng PDF có ít trang hơn.
+1380|Tổng dung lượng PDF phải từ 10 KB–200 MB.
+1381|Hãy chọn tổng cộng 1–20 trang.
+1382|Không lưu trực tiếp được nên đã chuyển sang tải xuống. Hãy kiểm tra danh sách tải xuống.
+1383|Tên tệp quá dài.
+1384|Mỗi tệp tối đa 40 MB.
+1385|Không mở được tệp.
+1386|Ảnh trang quá lớn. Hãy tách PDF và xử lý từng phần.
+1387|Không chuyển được trang thành ảnh.
+1388|Hãy kiểm tra thông tin trang.
+1389|Trang chỉ xoay được theo bước 90°.
+1390|Không lưu được ảnh đã sửa. Hãy thử lại.
+1391|Không tải được ảnh để sửa.
+1392|Quá nhiều ảnh để lưu cùng lúc.
+1393|Hãy nhập tên.
+1394|Hãy chọn ngày.
+1395|Hãy chọn hôm nay hoặc ngày trước đó.
+1396|Bạn có thể thêm tối đa 50 ảnh một lần, và tối đa 20 trang khi gộp thành PDF. Mỗi tệp tối đa 40 MB, tổng các tệp gốc tối đa 200 MB. Ảnh rất lớn có thể được thu nhỏ còn 24 megapixel. Ảnh HEIC được chuyển đổi ngay trên thiết bị, và ảnh HEIC trên 32 megapixel có thể không mở được để bảo vệ thiết bị.
+1397|Thông tin máy ảnh được xóa khỏi ảnh và PDF vừa dung lượng. 'Giữ chữ · gộp' không tự xóa thông tin trong PDF có sẵn hay chữ trong ảnh. Ứng dụng lưu ảnh vào Thư viện (Ảnh trên iPhone), PDF và ZIP vào thư mục Tệp, và bạn có thể gửi ngay bằng nút Chia sẻ.
+1398|Ảnh bị xóa trong Giải phóng dung lượng và Dọn ảnh hôm nay sẽ vào thùng rác của điện thoại (Đã xóa gần đây trên iPhone) và có thể khôi phục trong 30 ngày. Ảnh và video không bao giờ được tải lên máy chủ; mọi thứ đều xử lý trên thiết bị này.
+1399|Đã xoay $1°
+1400|$1 / $2
+1401|$1 trang có độ phân giải thấp. Hãy kiểm tra chữ nhỏ.
+1402|Trang $1 của PDF gốc

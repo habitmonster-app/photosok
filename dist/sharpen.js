@@ -131,8 +131,8 @@
       if (!blob) throw new Error();
       if (!item.editBackup) item.editBackup = { file: item.file, sourceType: item.sourceType, pageIndex: item.pageIndex, width: item.width, height: item.height, rotation: item.rotation, url: item.url };
       else if (item.url !== item.editBackup.url) URL.revokeObjectURL(item.url);
-      const stem = (item.originalFile?.name || item.file.name || '사진').replace(/\.[^.]+$/, '').replace(/_(글씨|꾸미기|선명)$/, '');
-      const name = stem + '_선명.jpg';
+      const stem = (item.originalFile?.name || item.file.name || '사진').replace(/\.[^.]+$/, '').replace(/_(글씨|꾸미기|선명|text|decorated|sharp)$/, '');
+      const name = (window.photoSokFileName||(n=>n))(stem + '_선명.jpg');
       item.file = new File([blob], name, { type: 'image/jpeg' });
       item.sourceType = 'photo'; delete item.pageIndex;
       item.url = URL.createObjectURL(item.file); item.width = width; item.height = height; item.rotation = 0;

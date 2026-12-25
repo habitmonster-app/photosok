@@ -5,6 +5,7 @@
 (m, n, c, x, y) => 'Canto ' + n + ' (' + C(c).toLowerCase() + '), x ' + x + '%, y ' + y + '%. Use as setas para mover',
 (m, n, a) => ({ '앞으로': 'Subir página ' + n, '뒤로': 'Descer página ' + n, '90도 회전': 'Girar página ' + n + ' 90°', '서류 보정': 'Corrigir página ' + n }[a]),
 (m, x) => 'Remover ' + C(x).toLowerCase(),
+(m, n, r) => n + (n === '1' ? ' página' : ' páginas') + ' · ' + C(r),
 (m, n, t) => ({ '용량 줄이기': 'Reduzir', '크기 조절': 'Redimensionar', '형식 변환': 'Converter' }[t]) + ' ' + n + (n === '1' ? ' foto' : ' fotos'),
 (m, n, w) => n + (n === '1' ? ' salva em ' : ' salvas em ') + C(w) + '.',
 (m, w) => 'Salvo em ' + C(w) + '.',

@@ -9,8 +9,12 @@
     <string name="widget_desc">फ़ोन में बचा स्टोरेज देखें। जगह खाली करने के लिए टैप करें।</string>
     <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
     <string name="widget_daily">आज की 5 मिनट सफ़ाई ›</string>
-    <string name="widget_daily_streak">%1$d दिन लगातार ›</string>
-    <string name="widget_daily_done">%1$d दिन लगातार ✓</string>
+    <plurals name="widget_daily_streak">
+        <item quantity="other">%1$d दिन लगातार ›</item>
+    </plurals>
+    <plurals name="widget_daily_done">
+        <item quantity="other">%1$d दिन लगातार ✓</item>
+    </plurals>
     <string name="weekly_channel">साप्ताहिक सफ़ाई रिमाइंडर</string>
     <string name="weekly_shots_title">इस हफ़्ते %1$d नए स्क्रीनशॉट</string>
     <string name="weekly_photos_title">इस हफ़्ते %1$d नई फ़ोटो</string>

@@ -5,6 +5,7 @@
 (m, n, c, x, y) => 'Esquina ' + n + ' (' + C(c).toLowerCase() + '), x ' + x + ' %, y ' + y + ' %. Usa las flechas para mover',
 (m, n, a) => ({ '앞으로': 'Subir página ' + n, '뒤로': 'Bajar página ' + n, '90도 회전': 'Girar página ' + n + ' 90°', '서류 보정': 'Corregir página ' + n }[a]),
 (m, x) => 'Quitar ' + C(x).toLowerCase(),
+(m, n, r) => n + (n === '1' ? ' página' : ' páginas') + ' · ' + C(r),
 (m, n, t) => ({ '용량 줄이기': 'Reducir', '크기 조절': 'Redimensionar', '형식 변환': 'Convertir' }[t]) + ' ' + n + (n === '1' ? ' foto' : ' fotos'),
 (m, n, w) => n + (n === '1' ? ' guardada en ' : ' guardadas en ') + C(w) + '.',
 (m, w) => 'Guardado en ' + C(w) + '.',

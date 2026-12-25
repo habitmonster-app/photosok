@@ -1300,3 +1300,104 @@
 1299|Clear duplicate photos
 1300|Clear similar photos
 1301|Shrink big photos to free space
+1302|The converted HEIC is too large. Please choose a smaller photo.
+1303|Couldn't load the HEIC converter. Check your connection and try again.
+1304|Couldn't start the HEIC conversion. Please try again in another browser.
+1305|HEIC conversion cancelled.
+1306|HEIC conversion took too long and was stopped. Please try a smaller photo.
+1307|Couldn't read the HEIC photo's size. Please choose another photo.
+1308|Couldn't convert the HEIC photo. The file is damaged or uses an unsupported HEIC format.
+1309|Can't open this HEIC photo. The file is damaged or uses an unsupported HEIC format.
+1310|Please choose JPG, PNG or WebP.
+1311|Couldn't load the PDF tools. Please reload and try again.
+1312|Couldn't load the PDF tools. Check your connection and try again.
+1313|Couldn't load the PDF preview. Please reload and try again.
+1314|Please check the PDF save option.
+1315|The PDF is over the target size. Please raise the target a little.
+1316|Please choose a PDF file. Add photos with Add photos.
+1317|The PDF page number is outside the original.
+1318|Please check the PDF page number.
+1319|Couldn't read the PDF page size.
+1320|Please check the PDF page size.
+1321|Each PDF can have 1 to 20 pages. Split out the pages you need, then choose it.
+1322|Please choose 1 to 20 photos for the PDF.
+1323|Couldn't read the PDF. Please check that the file isn't damaged.
+1324|Enter a width and height of 100–4,000 px each.
+1325|Added two sample documents. Pick the save options and combine them into a PDF.
+1326|Sent the file to the share sheet.
+1327|Couldn't open the share sheet. Save the file first, then send it.
+1328|Sharing cancelled. You can also download or open the file.
+1329|Editing existing PDFs isn't supported yet. Please choose photos to combine into a PDF.
+1330|This photo is empty.
+1331|This file is empty. Please choose another photo.
+1332|Couldn't start the download.
+1333|Couldn't start the download. Please use Open file or Share.
+1334|The corners are too close together. Please widen the area a little.
+1335|Spread the corners out so they don't overlap.
+1336|Please set a target of at least 1 KB.
+1337|Preview size must be 64–3,200 px.
+1338|Couldn't make the preview.
+1339|Couldn't fix it. Please try again.
+1340|Fixed PDF pages become images, so their text is no longer searchable. Process again to apply it.
+1341|Couldn't start photo editing.
+1342|Empty files can't be used. Please choose the file again.
+1343|Couldn't start converting the photo.
+1344|Photo size must be 1–8,192 px.
+1345|The photos would have to shrink too much. Raise the total size or use fewer photos.
+1346|Each photo must be 40 MB or less.
+1347|Please check the photo rotation.
+1348|Choose a rotation of 0°, 90°, 180° or 270°.
+1349|Photos can only be rotated in 90° steps.
+1350|Couldn't open the photo. Please try again.
+1351|Can't save this photo. Please try a smaller one.
+1352|This photo is too small. Choose one at least 2 px wide and tall.
+1353|Couldn't fix the document.
+1354|The chosen files must total 200 MB or less.
+1355|The chosen files must total 200 MB or less. Please remove files you don't need.
+1356|Password-protected PDFs can't be opened. Remove the password in the original app, then choose the PDF.
+1357|The ZIP file is too large. Please save the photos in smaller batches.
+1358|Please finish the open save window first.
+1359|Please finish the open edit first.
+1360|Couldn't load the sample. Please choose a photo.
+1361|The finished PDF is over 200 MB. Use fewer pages or choose Fit size.
+1362|Animated GIFs aren't supported. Please choose a JPG, PNG or WebP photo.
+1363|Animated PNGs aren't supported. Please choose a still photo.
+1364|Animated WebP isn't supported. Please choose a still photo.
+1365|This HEIC photo is too large. Please choose one of 32 megapixels or less.
+1366|This HEIC photo's data is too large to open safely. Please choose another photo.
+1367|This shape is hard to fix. Please adjust the corners again.
+1368|Can't save in the chosen format. Please choose JPG or PNG.
+1369|Couldn't draw the PDF page.
+1370|Couldn't start processing the photo.
+1371|This photo can't be opened. Please choose a JPG, PNG or WebP.
+1372|HEIC conversion isn't supported here. Please choose a JPG or PNG photo.
+1373|Sharing files directly isn't supported here. Save the file first, then send it.
+1374|This photo can't be opened. Please use JPG, PNG or WebP.
+1375|Please check the task type.
+1376|Cancelled.
+1377|Please check the photos to save.
+1378|There are no photos to save.
+1379|Up to 20 pages in total. Please use a PDF with fewer pages.
+1380|Set the PDF total to 10 KB–200 MB.
+1381|Choose 1–20 pages in total.
+1382|Couldn't save directly, so it switched to a download. Check your downloads to see if it finished.
+1383|The file name is too long.
+1384|Each file must be 40 MB or less.
+1385|Couldn't open the file.
+1386|The page image is too large. Please split the PDF and process it in parts.
+1387|Couldn't convert the page to an image.
+1388|Please check the page details.
+1389|Pages can only be rotated in 90° steps.
+1390|Couldn't save the edited photo. Please try again.
+1391|Couldn't load the photo to edit.
+1392|Too many photos to save at once.
+1393|Please enter a name.
+1394|Please pick a date.
+1395|Please pick today or an earlier date.
+1396|You can add up to 50 photos at once, and up to 20 pages when combining into a PDF. Each file can be up to 40 MB, and all originals together up to 200 MB. Very large photos may be reduced to 24 megapixels. HEIC photos are converted on your device, and HEIC photos over 32 megapixels may not open, to protect your device.
+1397|Camera info is removed from photos and size-fitted PDFs. 'Keep text · merge' doesn't remove information inside existing PDFs or text in photos. The app saves photos to your Gallery (Photos on iPhone) and PDFs and ZIPs to your Files folder, and you can send them right away with Share.
+1398|Photos deleted in Free up space and Daily tidy go to your phone's trash (Recently Deleted on iPhone) and can be restored within 30 days. Photos and videos are never uploaded to a server; everything is processed on this device.
+1399|Rotated $1°
+1400|$1 / $2
+1401|Low save resolution on $1 page(s). Please check small text.
+1402|Original PDF page $1

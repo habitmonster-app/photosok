@@ -9,8 +9,14 @@
     <string name="widget_desc">Mira cuánto almacenamiento te queda. Toca para liberar espacio.</string>
     <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
     <string name="widget_daily">Limpieza diaria de 5 min ›</string>
-    <string name="widget_daily_streak">Racha de %1$d días ›</string>
-    <string name="widget_daily_done">Racha de %1$d días ✓</string>
+    <plurals name="widget_daily_streak">
+        <item quantity="one">Racha de %1$d día ›</item>
+        <item quantity="other">Racha de %1$d días ›</item>
+    </plurals>
+    <plurals name="widget_daily_done">
+        <item quantity="one">Racha de %1$d día ✓</item>
+        <item quantity="other">Racha de %1$d días ✓</item>
+    </plurals>
     <string name="weekly_channel">Recordatorio semanal de limpieza</string>
     <string name="weekly_shots_title">%1$d capturas nuevas esta semana</string>
     <string name="weekly_photos_title">%1$d fotos nuevas esta semana</string>

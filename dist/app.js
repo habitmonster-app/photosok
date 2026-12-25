@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const state = {mode:'compress',target:500000,custom:false,quality:null,spec:null,items:[],busy:false,importing:false,controller:null,selected:null};
 const names = Object.fromEntries(Object.entries(PhotoSokCopy.photoModes).map(([mode, copy]) => [mode, copy.label]));
 let toastTimer;
-function toast(message,error=false){$('toast').textContent=message;$('toast').classList.toggle('error',error);$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,6000);}
+function toast(message,error=false){const box=$('toast'),host=[...document.querySelectorAll('dialog[open]')].pop()||document.body;if(box.parentElement!==host)host.append(box);$('toast').textContent=message;$('toast').classList.toggle('error',error);$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,6000);}
 function icon(id){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');const u=document.createElementNS(s.namespaceURI,'use');u.setAttribute('href','#i-'+id);s.append(u);return s;}
 function button(text,fn){const b=document.createElement('button');b.textContent=text;b.onclick=fn;return b;}
 function fmt(n){return PhotoEngine.formatBytes(n);}
@@ -96,7 +96,7 @@ async function editItem(item){
   if(!item.editBackup)item.editBackup={file:item.file,sourceType:item.sourceType,pageIndex:item.pageIndex,width:item.width,height:item.height,rotation:item.rotation,url:item.url};
   else if(item.url!==item.editBackup.url)URL.revokeObjectURL(item.url);
   const alreadyRotated=item.sourceType==='pdf';
-  item.file=new File([edited.blob],itemTitle(item).replace(/\.[^.]+$/,'')+'_보정.png',{type:'image/png'});item.sourceType='photo';delete item.pageIndex;
+  item.file=new File([edited.blob],(window.photoSokFileName||(n=>n))(itemTitle(item).replace(/\.[^.]+$/,'')+'_보정.png'),{type:'image/png'});item.sourceType='photo';delete item.pageIndex;
   item.url=URL.createObjectURL(item.file);item.width=edited.width;item.height=edited.height;if(alreadyRotated)item.rotation=0;touchItem(item);
   toast(alreadyRotated?'보정한 PDF 페이지는 사진으로 바뀌어 글자 검색이 사라져요. 다시 처리하면 반영돼요.':'서류 보정을 적용했어요. 다시 처리하면 반영돼요.');
  }catch(e){if(e.name!=='AbortError')toast(errText(e,'서류를 보정하지 못했어요.'),true);}
@@ -138,9 +138,9 @@ async function addFiles(files){
    }
    if(signal.aborted)throw new DOMException('작업을 중단했어요.','AbortError');
    state.items.push(...pending);added+=pending.length;render();
-  }catch(e){for(const p of pending)disposeItem(p);if(pdfInput)await PDFTools.release(file);if(e.name==='AbortError')break;problems.push(file.name+': '+errText(e,'파일을 열지 못했어요.'));}
+  }catch(e){for(const p of pending)disposeItem(p);if(pdfInput)await PDFTools.release(file);if(e.name==='AbortError')break;problems.push(file.name+': '+(window.PhotoSokLang?PhotoSokLang.t(errText(e,'파일을 열지 못했어요.')):errText(e,'파일을 열지 못했어요.')));}
   $('progress').value=(at+1)/list.length*100;
- }}finally{const cancelled=signal.aborted;state.busy=false;state.importing=false;state.controller=null;render();if(skipped)problems.push(state.mode==='pdf'?'전체 20페이지까지 선택할 수 있어요.':'한 번에 50장까지 넣을 수 있어요.');if(problems.length)toast([...new Set(problems)].join(' '),true);else if(cancelled)toast('불러오기를 중단했어요. 추가된 페이지는 그대로예요.');else if(added)toast(added+(state.mode==='pdf'?'페이지를 추가했어요.':'장을 추가했어요.'));window.PhotoSokText?.afterAdd(state.items.slice(startLen));window.PhotoSokDeco?.afterAdd(state.items.slice(startLen));window.PhotoSokMask?.afterAdd(state.items.slice(startLen));window.PhotoSokSharpen?.afterAdd(state.items.slice(startLen));window.PhotoSokRetouch?.afterAdd(state.items.slice(startLen));window.PhotoSokStickerMaker?.afterAdd(state.items.slice(startLen));if(state.spec&&added)window.PhotoSokID?.fitAll(state.items.slice(startLen));}
+ }}finally{const cancelled=signal.aborted;state.busy=false;state.importing=false;state.controller=null;render();if(skipped){const msg=state.mode==='pdf'?'전체 20페이지까지 선택할 수 있어요.':'한 번에 50장까지 넣을 수 있어요.';problems.push(window.PhotoSokLang?PhotoSokLang.t(msg):msg);state.skipNotice={text:msg,at:Date.now()};}if(problems.length)toast([...new Set(problems)].join(' '),true);else if(cancelled)toast('불러오기를 중단했어요. 추가된 페이지는 그대로예요.');else if(added)toast(added+(state.mode==='pdf'?'페이지를 추가했어요.':'장을 추가했어요.'));window.PhotoSokText?.afterAdd(state.items.slice(startLen));window.PhotoSokDeco?.afterAdd(state.items.slice(startLen));window.PhotoSokMask?.afterAdd(state.items.slice(startLen));window.PhotoSokSharpen?.afterAdd(state.items.slice(startLen));window.PhotoSokRetouch?.afterAdd(state.items.slice(startLen));window.PhotoSokStickerMaker?.afterAdd(state.items.slice(startLen));if(state.spec&&added)window.PhotoSokID?.fitAll(state.items.slice(startLen));}
 }
 // 앱에서는 사진 고르기를 갤러리(안드로이드 사진 선택 화면)로, PDF는 파일 앱으로.
 $('choose').onclick=$('addMore').onclick=()=>$(window.PhotoSokApp&&state.mode!=='pdf'?'gallery':'files').click();
@@ -164,7 +164,7 @@ $('process').onclick=async()=>{
   catch(e){if(e.name!=='AbortError'){item.error=errText(e,'사진을 처리하지 못했어요. 다른 사진으로 다시 시도해주세요.');if(item.result)item.stale=true;}}
   finally{item.processing=false;render();}
  }
- const cancelled=state.controller.signal.aborted;state.busy=false;state.controller=null;render();if(successes&&window.PhotoSokScreen?.get()==='work')$('queueSection').scrollIntoView({behavior:'smooth',block:'start'});toast(cancelled?'중단했어요. 완료된 사진은 저장할 수 있어요.':successes+'장 처리 완료. 비교 후 저장해주세요.',!successes&&!cancelled);
+ const cancelled=state.controller.signal.aborted;state.busy=false;state.controller=null;render();if(successes&&window.PhotoSokScreen?.get()==='work')$('queueSection').scrollIntoView({behavior:'smooth',block:'start'});toast(cancelled?'중단했어요. 완료된 사진은 저장할 수 있어요.':successes+'장 처리 완료. 비교 후 저장해주세요.',!successes&&!cancelled);if(state.skipNotice&&Date.now()-state.skipNotice.at<30000){const n=state.skipNotice.text;state.skipNotice=null;setTimeout(()=>toast(n,true),3200);}
 };
 $('cancel').onclick=()=>state.controller?.abort();
 const counted=new WeakSet();
@@ -182,7 +182,7 @@ $('demo').onclick=async()=>{
   x.fillStyle='#fbefcb';x.beginPath();x.arc(1750,470,150,0,Math.PI*2);x.fill();
   for(const [y,col] of [[1000,'#92bab0'],[1250,'#397d77'],[1500,'#18353f']]){x.fillStyle=col;x.beginPath();x.moveTo(0,1800);x.lineTo(0,y);for(let z=0;z<=2400;z+=100)x.lineTo(z,y-170*Math.sin(z/460+y));x.lineTo(2400,1800);x.fill();}
   const data=x.getImageData(0,0,c.width,c.height);let seed=42;for(let i=0;i<data.data.length;i+=4){seed=(Math.imul(seed,1664525)+1013904223)|0;const noise=((seed>>>24)-128)*.18;data.data[i]+=noise;data.data[i+1]+=noise;data.data[i+2]+=noise;}x.putImageData(data,0,0);
-  const blob=await new Promise(res=>c.toBlob(res,'image/png'));c.width=c.height=1;if(!blob)throw Error();await addFiles([new File([blob],'사진집사_샘플_풍경.png',{type:'image/png'})]);toast('샘플 풍경을 담았어요. 저장 조건을 골라 결과를 비교해보세요.');
+  const blob=await new Promise(res=>c.toBlob(res,'image/png'));c.width=c.height=1;if(!blob)throw Error();await addFiles([new File([blob],(window.photoSokFileName||(n=>n))('사진집사_샘플_풍경.png'),{type:'image/png'})]);toast('샘플 풍경을 담았어요. 저장 조건을 골라 결과를 비교해보세요.');
  }catch(e){toast('예시를 불러오지 못했어요. 사진을 직접 선택해주세요.',true);}finally{$('demo').disabled=false;}
 };
 $('exactSize').onchange=()=>{$('exactFields').hidden=!$('exactSize').checked;if(!$('exactSize').checked)state.spec=null;else state.quality=null;updatePresets();invalidate();};
