@@ -1238,7 +1238,7 @@
     src.width = src.height = 1;
     const decoBlob = await new Promise(res => out.toBlob(res, 'image/jpeg', 0.95));
     if (!decoBlob) throw new Error();
-    const stem = (item.originalFile?.name || item.file.name || '사진').replace(/\.[^.]+$/, '').replace(/_(글씨|꾸미기)$/, '');
+    const stem = (item.originalFile?.name || item.file.name || '사진').replace(/\.[^.]+$/, '').replace(/_(글씨|꾸미기|text|decorated)$/, '');
     let finalBlob = decoBlob;
     if (item.textSpec && window.PhotoSokText) {
       try { await document.fonts.load('700 40px Pretendard', item.textSpec.text); } catch (_) {}
@@ -1247,14 +1247,14 @@
       PhotoSokText.paint(out.getContext('2d'), copy, out.width, out.height, item.textSpec);
       copy.width = copy.height = 1;
       finalBlob = await new Promise(res => out.toBlob(res, 'image/jpeg', 0.95));
-      item.textBase = { file: new File([decoBlob], stem + '_꾸미기.jpg', { type: 'image/jpeg' }), rotation: 0 };
+      item.textBase = { file: new File([decoBlob], (window.photoSokFileName||(n=>n))(stem + '_꾸미기.jpg'), { type: 'image/jpeg' }), rotation: 0 };
     }
     const width = out.width, height = out.height; out.width = out.height = 1;
     if (!item.editBackup) item.editBackup = { file: item.file, sourceType: item.sourceType, pageIndex: item.pageIndex, width: item.width, height: item.height, rotation: item.rotation, url: item.url };
     else if (item.url !== item.editBackup.url) URL.revokeObjectURL(item.url);
     item.decoBase = base; item.decoSpec = JSON.parse(JSON.stringify(spec)); item.decoSecond = secondFile && spec.dbl ? secondFile : null;
     item.decoExtras = used.size ? extras.map(e => e && { file: e.file, rotation: e.rotation, key: e.key }) : null;
-    const name = stem + '_꾸미기.jpg';
+    const name = (window.photoSokFileName||(n=>n))(stem + '_꾸미기.jpg');
     item.file = new File([finalBlob], name, { type: 'image/jpeg' });
     item.sourceType = 'photo'; delete item.pageIndex;
     item.url = URL.createObjectURL(item.file); item.width = width; item.height = height; item.rotation = 0;

@@ -5,6 +5,7 @@
 (m, n, c, x, y) => 'Ecke ' + n + ' (' + C(c).toLowerCase() + '), x ' + x + ' %, y ' + y + ' %. Mit Pfeiltasten verschieben',
 (m, n, a) => ({ '앞으로': 'Seite ' + n + ' nach oben', '뒤로': 'Seite ' + n + ' nach unten', '90도 회전': 'Seite ' + n + ' um 90° drehen', '서류 보정': 'Dokumentseite ' + n + ' korrigieren' }[a]),
 (m, x) => C(x) + ' entfernen',
+(m, n, r) => n + (n === '1' ? ' Seite' : ' Seiten') + ' · ' + C(r),
 (m, n, t) => n + (n === '1' ? ' Foto ' : ' Fotos ') + ({ '용량 줄이기': 'verkleinern', '크기 조절': 'skalieren', '형식 변환': 'umwandeln' }[t]),
 (m, n, w) => n + ' in ' + C(w) + ' gespeichert.',
 (m, w) => 'In ' + C(w) + ' gespeichert.',

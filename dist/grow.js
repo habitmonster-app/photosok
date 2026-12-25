@@ -172,8 +172,8 @@
     const bar = setBar(`<button type="button" class="primary fs-main" id="growSave">${k ? '저장' : '앨범 만들기'}</button>`);
     const submit = () => {
       const name = $('growName').value.trim(), birth = $('growBirth').value;
-      if (!name) { $('growName').focus(); return; }
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(birth) || birth > max) { $('growBirth').focus(); return; }
+      if (!name) { $('growName').focus(); window.toast?.('이름을 적어 주세요.', true); return; }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(birth) || birth > max) { $('growBirth').focus(); window.toast?.(birth > max ? '오늘이나 그 전 날짜를 골라 주세요.' : '날짜를 골라 주세요.', true); return; }
       if (k) {
         if (k.birth !== birth) gallery = null;
         k.name = name; k.birth = birth; k.type = type;

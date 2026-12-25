@@ -123,7 +123,7 @@
       else if (item.url !== item.editBackup.url) URL.revokeObjectURL(item.url);
       const stem = (item.originalFile?.name || item.file.name || '사진').replace(/\.[^.]+$/, '');
       const oldFace = faceCache.get(item.file);
-      item.file = new File([blob], stem.replace(/_(흰배경|배경)$/, '') + bg.suffix + '.jpg', { type: 'image/jpeg' });
+      item.file = new File([blob], (window.photoSokFileName||(n=>n))(stem.replace(/_(흰배경|배경|white_bg|bg)$/, '') + bg.suffix + '.jpg'), { type: 'image/jpeg' });
       if (oldFace) faceCache.set(item.file, oldFace);
       item.sourceType = 'photo'; delete item.pageIndex;
       item.url = URL.createObjectURL(item.file); item.width = width; item.height = height; item.rotation = 0; item.whiteBg = true; item.bgColor = bg.color;

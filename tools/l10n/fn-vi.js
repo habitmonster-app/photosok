@@ -5,6 +5,7 @@
 (m, n, c, x, y) => 'Góc ' + n + ' (' + C(c).toLowerCase() + '), ngang ' + x + '%, dọc ' + y + '%. Dùng phím mũi tên để di chuyển',
 (m, n, a) => ({ '앞으로': 'Đưa trang ' + n + ' lên', '뒤로': 'Đưa trang ' + n + ' xuống', '90도 회전': 'Xoay trang ' + n + ' 90°', '서류 보정': 'Chỉnh trang ' + n }[a]),
 (m, x) => 'Xóa ' + C(x).toLowerCase(),
+(m, n, r) => n + ' trang · ' + C(r),
 (m, n, t) => ({ '용량 줄이기': 'Giảm dung lượng', '크기 조절': 'Đổi kích thước', '형식 변환': 'Đổi định dạng' }[t]) + ' ' + n + ' ảnh',
 (m, n, w) => 'Đã lưu ' + n + ' vào ' + C(w) + '.',
 (m, w) => 'Đã lưu vào ' + C(w) + '.',

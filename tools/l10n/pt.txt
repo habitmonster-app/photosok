@@ -276,7 +276,7 @@
 275|O tamanho do arquivo varia conforme a foto.
 276|Tamanhos de foto prontos (cm)
 277|Tamanhos de foto para inscrições
-278|Meio corpo
+278|Meio tamanho
 279|Pequeno
 280|3×4 cm · JPG com menos de 200 KB
 281|2,5×3,5 cm · JPG com menos de 200 KB
@@ -1300,3 +1300,104 @@
 1299|Limpar fotos duplicadas
 1300|Limpar fotos parecidas
 1301|Reduzir fotos grandes para liberar espaço
+1302|O HEIC convertido ficou grande demais. Escolha uma foto menor.
+1303|Não foi possível carregar o conversor HEIC. Verifique a conexão e tente de novo.
+1304|Não foi possível iniciar a conversão HEIC. Tente em outro navegador.
+1305|Conversão HEIC cancelada.
+1306|A conversão HEIC demorou demais e foi interrompida. Tente com uma foto menor.
+1307|Não foi possível ler o tamanho da foto HEIC. Escolha outra foto.
+1308|Não foi possível converter a foto HEIC. O arquivo está danificado ou usa um formato HEIC não compatível.
+1309|Não é possível abrir esta foto HEIC. O arquivo está danificado ou usa um formato HEIC não compatível.
+1310|Escolha JPG, PNG ou WebP.
+1311|Não foi possível carregar as ferramentas de PDF. Recarregue e tente de novo.
+1312|Não foi possível carregar as ferramentas de PDF. Verifique a conexão e tente de novo.
+1313|Não foi possível carregar a prévia do PDF. Recarregue e tente de novo.
+1314|Verifique a opção de salvar o PDF.
+1315|O PDF passou do tamanho desejado. Aumente um pouco o limite.
+1316|Escolha um arquivo PDF. Fotos entram por Adicionar fotos.
+1317|O número da página está fora do PDF original.
+1318|Verifique o número da página do PDF.
+1319|Não foi possível ler o tamanho da página do PDF.
+1320|Verifique o tamanho da página do PDF.
+1321|Cada PDF pode ter de 1 a 20 páginas. Separe as páginas necessárias e escolha de novo.
+1322|Escolha de 1 a 20 fotos para o PDF.
+1323|Não foi possível ler o PDF. Verifique se o arquivo não está danificado.
+1324|Digite largura e altura de 100 a 4.000 px cada.
+1325|Adicionamos dois documentos de exemplo. Escolha as opções e junte em um PDF.
+1326|Arquivo enviado para o menu de compartilhar.
+1327|Não foi possível abrir o menu de compartilhar. Salve o arquivo e depois envie.
+1328|Compartilhamento cancelado. Você também pode baixar ou abrir o arquivo.
+1329|Ainda não é possível editar PDFs existentes. Escolha fotos para juntar em um PDF.
+1330|Esta foto está vazia.
+1331|Este arquivo está vazio. Escolha outra foto.
+1332|Não foi possível iniciar o download.
+1333|Não foi possível iniciar o download. Use Abrir arquivo ou Compartilhar.
+1334|Os cantos estão muito próximos. Aumente um pouco a área.
+1335|Afaste os cantos para que não se sobreponham.
+1336|Defina um limite de pelo menos 1 KB.
+1337|O tamanho da prévia deve ser de 64 a 3.200 px.
+1338|Não foi possível criar a prévia.
+1339|Não foi possível corrigir. Tente de novo.
+1340|Páginas de PDF corrigidas viram imagens e o texto deixa de ser pesquisável. Processe de novo para aplicar.
+1341|Não foi possível iniciar a edição da foto.
+1342|Arquivos vazios não podem ser usados. Escolha o arquivo de novo.
+1343|Não foi possível iniciar a conversão da foto.
+1344|O tamanho da foto deve ser de 1 a 8.192 px.
+1345|As fotos teriam de ficar pequenas demais. Aumente o tamanho total ou use menos fotos.
+1346|Cada foto deve ter até 40 MB.
+1347|Verifique a rotação da foto.
+1348|Escolha uma rotação de 0°, 90°, 180° ou 270°.
+1349|As fotos só giram de 90° em 90°.
+1350|Não foi possível abrir a foto. Tente de novo.
+1351|Não é possível salvar a foto. Tente com uma menor.
+1352|A foto é pequena demais. Escolha uma com pelo menos 2 px de largura e altura.
+1353|Não foi possível corrigir o documento.
+1354|Os arquivos escolhidos devem somar até 200 MB.
+1355|Os arquivos escolhidos devem somar até 200 MB. Remova os que não precisar.
+1356|Não é possível abrir PDFs com senha. Remova a senha no app original e escolha de novo.
+1357|O arquivo ZIP ficou grande demais. Salve as fotos em partes.
+1358|Conclua primeiro a janela de salvar aberta.
+1359|Conclua primeiro a edição aberta.
+1360|Não foi possível carregar o exemplo. Escolha uma foto.
+1361|O PDF final passou de 200 MB. Use menos páginas ou escolha Ajustar tamanho.
+1362|GIFs animados não são compatíveis. Escolha uma foto JPG, PNG ou WebP.
+1363|PNGs animados não são compatíveis. Escolha uma foto estática.
+1364|WebP animado não é compatível. Escolha uma foto estática.
+1365|Esta foto HEIC é grande demais. Escolha uma de até 32 megapixels.
+1366|Os dados desta foto HEIC são grandes demais para abrir com segurança. Escolha outra foto.
+1367|Este formato é difícil de corrigir. Ajuste os cantos de novo.
+1368|Não é possível salvar no formato escolhido. Escolha JPG ou PNG.
+1369|Não foi possível desenhar a página do PDF.
+1370|Não foi possível iniciar o processamento da foto.
+1371|Não é possível abrir esta foto. Escolha JPG, PNG ou WebP.
+1372|A conversão HEIC não é compatível aqui. Escolha uma foto JPG ou PNG.
+1373|Não é possível compartilhar arquivos diretamente aqui. Salve o arquivo e depois envie.
+1374|Não é possível abrir esta foto. Use JPG, PNG ou WebP.
+1375|Verifique o tipo de tarefa.
+1376|Cancelado.
+1377|Verifique as fotos a salvar.
+1378|Não há fotos para salvar.
+1379|Até 20 páginas no total. Use um PDF com menos páginas.
+1380|O tamanho total do PDF deve ser de 10 KB a 200 MB.
+1381|Escolha de 1 a 20 páginas no total.
+1382|Não foi possível salvar direto, então virou download. Veja nos downloads se terminou.
+1383|O nome do arquivo é longo demais.
+1384|Cada arquivo deve ter até 40 MB.
+1385|Não foi possível abrir o arquivo.
+1386|A imagem da página é grande demais. Divida o PDF e processe em partes.
+1387|Não foi possível converter a página em imagem.
+1388|Verifique os dados da página.
+1389|As páginas só giram de 90° em 90°.
+1390|Não foi possível salvar a foto editada. Tente de novo.
+1391|Não foi possível carregar a foto para editar.
+1392|Fotos demais para salvar de uma vez.
+1393|Digite um nome.
+1394|Escolha uma data.
+1395|Escolha hoje ou uma data anterior.
+1396|Você pode adicionar até 50 fotos de uma vez e até 20 páginas ao juntar em PDF. Cada arquivo pode ter até 40 MB e todos os originais juntos até 200 MB. Fotos muito grandes podem ser reduzidas para 24 megapixels. Fotos HEIC são convertidas no seu aparelho, e as acima de 32 megapixels podem não abrir, para proteger o aparelho.
+1397|As informações da câmera são removidas das fotos e dos PDFs ajustados ao tamanho. 'Manter texto · juntar' não apaga informações dentro de PDFs existentes nem texto nas fotos. O app salva as fotos na Galeria (Fotos no iPhone) e PDFs e ZIPs na pasta Arquivos, e você pode enviar na hora com Compartilhar.
+1398|As fotos apagadas em Liberar espaço e Faxina diária vão para a lixeira do celular (Apagados no iPhone) e podem ser recuperadas em até 30 dias. Fotos e vídeos nunca são enviados a um servidor; tudo é processado neste aparelho.
+1399|Girada $1°
+1400|$1 / $2
+1401|$1 página(s) com resolução baixa. Confira o texto pequeno.
+1402|Página $1 do PDF original

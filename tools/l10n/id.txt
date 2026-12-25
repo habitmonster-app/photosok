@@ -276,7 +276,7 @@
 275|Ukuran file berbeda tiap foto.
 276|Preset ukuran foto (cm)
 277|Ukuran foto untuk pengajuan
-278|Setengah badan
+278|Setengah ukuran
 279|Kecil
 280|3×4 cm · JPG di bawah 200 KB
 281|2,5×3,5 cm · JPG di bawah 200 KB
@@ -1300,3 +1300,104 @@
 1299|Rapikan foto kembar
 1300|Rapikan foto mirip
 1301|Kecilkan foto besar untuk mengosongkan ruang
+1302|Hasil konversi HEIC terlalu besar. Pilih foto yang lebih kecil.
+1303|Tidak bisa memuat pengubah HEIC. Periksa koneksi lalu coba lagi.
+1304|Konversi HEIC tidak bisa dimulai. Coba lagi di browser lain.
+1305|Konversi HEIC dibatalkan.
+1306|Konversi HEIC terlalu lama dan dihentikan. Coba dengan foto yang lebih kecil.
+1307|Ukuran foto HEIC tidak terbaca. Pilih foto lain.
+1308|Foto HEIC tidak bisa dikonversi. File rusak atau format HEIC-nya tidak didukung.
+1309|Foto HEIC ini tidak bisa dibuka. File rusak atau format HEIC-nya tidak didukung.
+1310|Pilih JPG, PNG, atau WebP.
+1311|Alat PDF tidak bisa dimuat. Muat ulang lalu coba lagi.
+1312|Alat PDF tidak bisa dimuat. Periksa koneksi lalu coba lagi.
+1313|Pratinjau PDF tidak bisa dimuat. Muat ulang lalu coba lagi.
+1314|Periksa opsi simpan PDF.
+1315|PDF melebihi ukuran target. Naikkan target sedikit.
+1316|Pilih file PDF. Foto bisa ditambahkan lewat Tambah foto.
+1317|Nomor halaman di luar PDF asli.
+1318|Periksa nomor halaman PDF.
+1319|Ukuran halaman PDF tidak terbaca.
+1320|Periksa ukuran halaman PDF.
+1321|Satu PDF bisa berisi 1–20 halaman. Pisahkan halaman yang perlu lalu pilih lagi.
+1322|Pilih 1–20 foto untuk PDF.
+1323|PDF tidak terbaca. Pastikan file tidak rusak.
+1324|Masukkan lebar dan tinggi masing-masing 100–4.000 px.
+1325|Dua dokumen contoh ditambahkan. Pilih opsi simpan lalu gabungkan jadi PDF.
+1326|File dikirim ke menu bagikan.
+1327|Menu bagikan tidak bisa dibuka. Simpan file dulu lalu kirim.
+1328|Berbagi dibatalkan. Kamu juga bisa mengunduh atau membuka file.
+1329|Belum bisa mengedit PDF yang sudah ada. Pilih foto untuk digabung jadi PDF.
+1330|Foto ini kosong.
+1331|File ini kosong. Pilih foto lain.
+1332|Unduhan tidak bisa dimulai.
+1333|Unduhan tidak bisa dimulai. Gunakan Buka file atau Bagikan.
+1334|Sudut-sudutnya terlalu dekat. Lebarkan areanya sedikit.
+1335|Renggangkan sudut-sudutnya agar tidak bertumpuk.
+1336|Atur target minimal 1 KB.
+1337|Ukuran pratinjau harus 64–3.200 px.
+1338|Pratinjau tidak bisa dibuat.
+1339|Gagal memperbaiki. Coba lagi.
+1340|Halaman PDF yang diperbaiki menjadi gambar sehingga teksnya tidak bisa dicari. Proses ulang untuk menerapkan.
+1341|Pengeditan foto tidak bisa dimulai.
+1342|File kosong tidak bisa dipakai. Pilih file lagi.
+1343|Konversi foto tidak bisa dimulai.
+1344|Ukuran foto harus 1–8.192 px.
+1345|Foto harus diperkecil terlalu banyak. Naikkan ukuran total atau kurangi jumlah foto.
+1346|Setiap foto maksimal 40 MB.
+1347|Periksa rotasi foto.
+1348|Pilih rotasi 0°, 90°, 180°, atau 270°.
+1349|Foto hanya bisa diputar per 90°.
+1350|Foto tidak bisa dibuka. Coba lagi.
+1351|Foto tidak bisa disimpan. Coba foto yang lebih kecil.
+1352|Foto terlalu kecil. Pilih foto minimal 2 px lebar dan tinggi.
+1353|Dokumen tidak bisa diperbaiki.
+1354|Total file yang dipilih maksimal 200 MB.
+1355|Total file yang dipilih maksimal 200 MB. Hapus file yang tidak perlu.
+1356|PDF yang dikunci kata sandi tidak bisa dibuka. Hapus kata sandinya di aplikasi asal lalu pilih lagi.
+1357|File ZIP terlalu besar. Simpan foto secara bertahap.
+1358|Selesaikan dulu jendela simpan yang terbuka.
+1359|Selesaikan dulu pengeditan yang terbuka.
+1360|Contoh tidak bisa dimuat. Pilih foto.
+1361|PDF jadi lebih dari 200 MB. Kurangi halaman atau pilih Sesuaikan ukuran.
+1362|GIF animasi tidak didukung. Pilih foto JPG, PNG, atau WebP.
+1363|PNG animasi tidak didukung. Pilih foto diam.
+1364|WebP animasi tidak didukung. Pilih foto diam.
+1365|Foto HEIC ini terlalu besar. Pilih foto maksimal 32 megapiksel.
+1366|Data foto HEIC ini terlalu besar untuk dibuka dengan aman. Pilih foto lain.
+1367|Bentuk ini sulit diperbaiki. Atur ulang sudut-sudutnya.
+1368|Tidak bisa menyimpan dalam format yang dipilih. Pilih JPG atau PNG.
+1369|Halaman PDF tidak bisa ditampilkan.
+1370|Pemrosesan foto tidak bisa dimulai.
+1371|Foto ini tidak bisa dibuka. Pilih JPG, PNG, atau WebP.
+1372|Konversi HEIC tidak didukung di sini. Pilih foto JPG atau PNG.
+1373|Berbagi file langsung tidak didukung di sini. Simpan file dulu, lalu kirim.
+1374|Foto ini tidak bisa dibuka. Gunakan JPG, PNG, atau WebP.
+1375|Periksa jenis tugas.
+1376|Dibatalkan.
+1377|Periksa foto yang akan disimpan.
+1378|Tidak ada foto untuk disimpan.
+1379|Maksimal total 20 halaman. Gunakan PDF dengan halaman lebih sedikit.
+1380|Ukuran total PDF harus 10 KB–200 MB.
+1381|Pilih total 1–20 halaman.
+1382|Tidak bisa menyimpan langsung, jadi dialihkan ke unduhan. Cek daftar unduhan untuk memastikan selesai.
+1383|Nama file terlalu panjang.
+1384|Setiap file maksimal 40 MB.
+1385|File tidak bisa dibuka.
+1386|Gambar halaman terlalu besar. Pisahkan PDF dan proses sebagian-sebagian.
+1387|Halaman tidak bisa diubah menjadi gambar.
+1388|Periksa info halaman.
+1389|Halaman hanya bisa diputar per 90°.
+1390|Foto yang diedit tidak bisa disimpan. Coba lagi.
+1391|Foto untuk diedit tidak bisa dimuat.
+1392|Terlalu banyak foto untuk disimpan sekaligus.
+1393|Masukkan nama.
+1394|Pilih tanggal.
+1395|Pilih hari ini atau tanggal sebelumnya.
+1396|Kamu bisa menambahkan hingga 50 foto sekaligus, dan hingga 20 halaman saat menggabungkan ke PDF. Setiap file maksimal 40 MB, dan total semua file asli maksimal 200 MB. Foto yang sangat besar bisa diperkecil hingga 24 megapiksel. Foto HEIC diubah di perangkatmu, dan HEIC di atas 32 megapiksel mungkin tidak dibuka demi melindungi perangkat.
+1397|Info kamera dihapus dari foto dan PDF yang disesuaikan ukurannya. 'Pertahankan teks · gabung' tidak menghapus info di dalam PDF yang ada atau teks di foto. Aplikasi menyimpan foto ke Galeri (Foto di iPhone) dan PDF serta ZIP ke folder File, dan kamu bisa langsung mengirimnya lewat Bagikan.
+1398|Foto yang dihapus di Kosongkan ruang dan Rapikan harian masuk ke sampah ponsel (Baru Dihapus di iPhone) dan bisa dipulihkan dalam 30 hari. Foto dan video tidak pernah diunggah ke server; semuanya diproses di perangkat ini.
+1399|Diputar $1°
+1400|$1 / $2
+1401|$1 halaman beresolusi rendah. Periksa teks kecil.
+1402|Halaman $1 dari PDF asli

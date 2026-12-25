@@ -183,5 +183,18 @@
     apply();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
-  window.PhotoSokLang = Object.freeze({ get: () => lang, set, list: () => LANGS.map(l => l.code), t: s => lang === 'ko' ? s : tr(s) });
+  // 앱이 만드는 파일 이름(사진집사_…, _꾸미기 …)은 한국어가 아닐 때 영어로. 사용자가 고른 원래 파일 이름은 그대로 둔다.
+  const FILE_WORDS = [
+    [/(\d+)장\.zip$/, '$1_photos.zip'], [/사진집사/g, 'PhotoButler'], [/_샘플_풍경/g, '_sample'], [/_규격/g, '_size'],
+    [/_꾸미기/g, '_decorated'], [/_보정/g, '_fixed'], [/_흰배경/g, '_white_bg'], [/_배경/g, '_bg'], [/_가림/g, '_hidden'],
+    [/_인화용/g, '_print'], [/_선명/g, '_sharp'], [/_스티커/g, '_sticker'], [/_글씨/g, '_text'], [/_촬영/g, '_camera'], [/_파일/g, '_file'],
+  ];
+  function fileName(name) {
+    if (lang === 'ko' || !name) return name;
+    let out = String(name);
+    for (const [re, rep] of FILE_WORDS) out = out.replace(re, rep);
+    return out;
+  }
+  window.PhotoSokLang = Object.freeze({ get: () => lang, set, list: () => LANGS.map(l => l.code), t: s => lang === 'ko' ? s : tr(s), fileName });
+  window.photoSokFileName = n => fileName(n);
 })();

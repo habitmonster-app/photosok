@@ -5,6 +5,7 @@
 (m, n, c, x, y) => 'Coin ' + n + ' (' + C(c).toLowerCase() + '), x ' + x + ' %, y ' + y + ' %. Flèches pour déplacer',
 (m, n, a) => ({ '앞으로': 'Monter la page ' + n, '뒤로': 'Descendre la page ' + n, '90도 회전': 'Pivoter la page ' + n + ' de 90°', '서류 보정': 'Corriger la page ' + n }[a]),
 (m, x) => 'Retirer : ' + C(x).toLowerCase(),
+(m, n, r) => n + (n === '1' ? ' page' : ' pages') + ' · ' + C(r),
 (m, n, t) => ({ '용량 줄이기': 'Réduire', '크기 조절': 'Redimensionner', '형식 변환': 'Convertir' }[t]) + ' ' + n + (n === '1' ? ' photo' : ' photos'),
 (m, n, w) => n + ' enregistrée(s) dans ' + C(w) + '.',
 (m, w) => 'Enregistré dans ' + C(w) + '.',

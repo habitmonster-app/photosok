@@ -5,6 +5,7 @@
 (m, n, c, x, y) => 'Sudut ' + n + ' (' + C(c).toLowerCase() + '), x ' + x + '%, y ' + y + '%. Pakai tombol panah untuk memindahkan',
 (m, n, a) => ({ '앞으로': 'Naikkan halaman ' + n, '뒤로': 'Turunkan halaman ' + n, '90도 회전': 'Putar halaman ' + n + ' 90°', '서류 보정': 'Perbaiki halaman ' + n }[a]),
 (m, x) => 'Hapus ' + C(x).toLowerCase(),
+(m, n, r) => n + ' halaman · ' + C(r),
 (m, n, t) => ({ '용량 줄이기': 'Kecilkan', '크기 조절': 'Ubah dimensi', '형식 변환': 'Ubah format' }[t]) + ' ' + n + ' foto',
 (m, n, w) => n + ' disimpan ke ' + C(w) + '.',
 (m, w) => 'Disimpan ke ' + C(w) + '.',
