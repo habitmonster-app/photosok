@@ -167,7 +167,7 @@ const CAM_GALLERY = document.documentElement.classList.contains('ios-app') ? '�
     c.width = c.height = 1;
     if (!blob) { toast('사진을 찍지 못했어요. 다시 시도해주세요.', true); return; }
     const d = new Date(), p = n => String(n).padStart(2, '0');
-    const name = `사진집사_규격_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}.jpg`;
+    const name = (window.photoSokFileName||(n=>n))(`사진집사_규격_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}.jpg`);
     dialog.close();
     await addFiles([new File([blob], name, { type: 'image/jpeg', lastModified: Date.now() })]);
     toast('찍은 사진을 담았어요. 얼굴 기준으로 맞춰요.');
@@ -187,7 +187,7 @@ const CAM_GALLERY = document.documentElement.classList.contains('ios-app') ? '�
     const blob = await new Promise(r => cv.toBlob(r, 'image/jpeg', .93)); 
     const thumb = cv.toDataURL('image/jpeg', .5); cv.width = cv.height = 1;
     if (!blob) { toast('사진을 찍지 못했어요. 다시 시도해주세요.', true); return; }
-    let name = `사진집사_${stamp()}.jpg`; if (shots.some(x => x.name === name)) name = name.replace('.jpg', '_' + (shots.length + 1) + '.jpg');
+    let name = (window.photoSokFileName||(n=>n))(`사진집사_${stamp()}.jpg`); if (shots.some(x => x.name === name)) name = name.replace('.jpg', '_' + (shots.length + 1) + '.jpg');
     const file = new File([blob], name, { type: 'image/jpeg', lastModified: Date.now() });
     shots.push(file);
     $('camThumb').src = thumb; $('camDone').hidden = false; $('camDone').querySelector('span').textContent = '완료 ' + shots.length;

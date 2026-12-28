@@ -14,10 +14,10 @@
   let historySettled = Promise.resolve();
 
   function sanitizeName(value, mime = '') {
-    let name = String(value || '사진집사_파일').normalize('NFC')
+    let name = (window.photoSokFileName||(n=>n))(String(value || '사진집사_파일')).normalize('NFC')
       .replace(/[\u0000-\u001f\u007f-\u009f]/g, '')
       .replace(/[<>:"/\\|?*]/g, '_').replace(/^[.\s]+|[.\s]+$/g, '');
-    if (!name) name = '사진집사_파일';
+    if (!name) name = (window.photoSokFileName||(n=>n))('사진집사_파일');
     if (/^(con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i.test(name)) name = '_' + name;
     const type = MIME[mime];
     if (type && !type.accept.some(ext => name.toLowerCase().endsWith(ext))) {

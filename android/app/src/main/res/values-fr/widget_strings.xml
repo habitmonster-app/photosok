@@ -9,8 +9,14 @@
     <string name="widget_desc">Voyez l\'espace de stockage restant. Touchez pour libérer de l\'espace.</string>
     <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
     <string name="widget_daily">Rangement du jour 5 min ›</string>
-    <string name="widget_daily_streak">%1$d jours d\'affilée ›</string>
-    <string name="widget_daily_done">%1$d jours d\'affilée ✓</string>
+    <plurals name="widget_daily_streak">
+        <item quantity="one">%1$d jour d\'affilée ›</item>
+        <item quantity="other">%1$d jours d\'affilée ›</item>
+    </plurals>
+    <plurals name="widget_daily_done">
+        <item quantity="one">%1$d jour d\'affilée ✓</item>
+        <item quantity="other">%1$d jours d\'affilée ✓</item>
+    </plurals>
     <string name="weekly_channel">Rappel de rangement hebdo</string>
     <string name="weekly_shots_title">%1$d nouvelles captures cette semaine</string>
     <string name="weekly_photos_title">%1$d nouvelles photos cette semaine</string>

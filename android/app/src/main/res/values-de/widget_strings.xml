@@ -9,8 +9,14 @@
     <string name="widget_desc">Zeigt, wie viel Speicher noch frei ist. Tippen, um Speicher freizugeben.</string>
     <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
     <string name="widget_daily">5-Minuten-Aufräumen ›</string>
-    <string name="widget_daily_streak">%1$d Tage in Folge ›</string>
-    <string name="widget_daily_done">%1$d Tage in Folge ✓</string>
+    <plurals name="widget_daily_streak">
+        <item quantity="one">%1$d Tag in Folge ›</item>
+        <item quantity="other">%1$d Tage in Folge ›</item>
+    </plurals>
+    <plurals name="widget_daily_done">
+        <item quantity="one">%1$d Tag in Folge ✓</item>
+        <item quantity="other">%1$d Tage in Folge ✓</item>
+    </plurals>
     <string name="weekly_channel">Wöchentliche Aufräum-Erinnerung</string>
     <string name="weekly_shots_title">%1$d neue Screenshots diese Woche</string>
     <string name="weekly_photos_title">%1$d neue Fotos diese Woche</string>

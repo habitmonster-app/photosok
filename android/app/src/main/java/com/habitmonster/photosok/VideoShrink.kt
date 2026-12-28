@@ -212,12 +212,12 @@ class VideoShrink(private val activity: Activity, private val js: (String) -> Un
 
     // ---- 저장 / 보내기 ----
     /** 갤러리 '사진집사' 앨범(동영상/Movies/사진집사)에 저장한다. 권한 필요 없음(안드로이드 10 이상). */
-    fun save(where: String, failMessage: String): String = try {
+    fun save(album: String, where: String, failMessage: String): String = try {
         val file = output ?: throw IllegalStateException("missing")
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, file.name)
             put(MediaStore.MediaColumns.MIME_TYPE, "video/mp4")
-            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/사진집사")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_MOVIES + "/" + album)
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }
         val resolver = activity.contentResolver

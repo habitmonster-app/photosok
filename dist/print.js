@@ -87,7 +87,7 @@
     dialog.querySelectorAll('[data-gap]').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.gap) === GAP));
     try {
       const r = await compose(photo.blob, spec.w, spec.h);
-      current = { ...r, name: stem + '_인화용_' + SHEET.file + '.jpg' };
+      current = { ...r, name: (window.photoSokFileName||(n=>n))(stem + '_인화용_' + SHEET.file + '.jpg') };
       $('printPreview').src = r.url;
       const cm = (spec.w / 300 * 2.54).toFixed(1) + '×' + (spec.h / 300 * 2.54).toFixed(1) + 'cm';
       $('printSummary').textContent = cm + ' 사진 ' + r.n + '장 (' + r.cols + '×' + r.rows + ')' + (r.landscape ? ' · 가로로 배치' : '');
@@ -105,7 +105,7 @@
       const input = await itemInputFile(item);
       // 인화용은 용량 제한 없이 높은 화질로 규격 크기만 맞춘다.
       const p = await PhotoEngine.transform(input, { mode: 'compress', targetBytes: 4000000, exactWidth: spec.w, exactHeight: spec.h, fit: 'cover', crop: item.crop, rotation: item.sourceType === 'pdf' ? 0 : (item.rotation || 0), quality: .95, stripMetadata: true, format: 'image/jpeg' });
-      const stem = (item.originalFile?.name || item.file.name || '사진').replace(/\.[^.]+$/, '').replace(/_(글씨|꾸미기|가림|흰배경|배경|선명)$/, '');
+      const stem = (item.originalFile?.name || item.file.name || '사진').replace(/\.[^.]+$/, '').replace(/_(글씨|꾸미기|가림|흰배경|배경|선명|text|decorated|hidden|white_bg|bg|sharp)$/, '');
       photo = { blob: p.blob, spec, stem };
       if (!dialog) build();
       await refresh();

@@ -298,7 +298,7 @@
   const blurList = () => (blur.items || []).filter(p => p.score < BLUR_LIMIT[blur.level]);
   function renderBlur(body) {
     if (!blur.items) {
-      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#i-focus"/></svg></div><h3>흐린 사진 찾기</h3><p>최근 사진 ${RECENT.toLocaleString()}장에서 초점이 안 맞거나 흔들려서 흐린 사진을 찾아요. 스크린샷과 너무 어두운 사진은 빼고 찾아요.</p></div>`));
+      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#i-focus"/></svg></div><h3>흐린 사진 찾기</h3><p>최근 사진 ${RECENT.toLocaleString('en-US')}장에서 초점이 안 맞거나 흔들려서 흐린 사진을 찾아요. 스크린샷과 너무 어두운 사진은 빼고 찾아요.</p></div>`));
       setBar(`<button type="button" class="primary fs-main" id="blurGo">흐린 사진 찾기</button>`).querySelector('#blurGo').onclick = findBlur;
       return;
     }
@@ -306,7 +306,7 @@
     body.querySelectorAll('[data-blur]').forEach(b => b.onclick = () => { blur.level = b.dataset.blur; const ok = new Set(blurList().map(p => p.id)); blur.selected = new Set([...blur.selected].filter(id => ok.has(id))); render(); });
     const list = blurList();
     const total = list.reduce((s, p) => s + p.size, 0);
-    body.append(el(`<div class="fs-summary"><strong>${list.length}장 · ${fmt(total)}</strong><span>최근 ${blur.scanned.toLocaleString()}장에서 찾았어요</span></div>`));
+    body.append(el(`<div class="fs-summary"><strong>${list.length}장 · ${fmt(total)}</strong><span>최근 ${blur.scanned.toLocaleString('en-US')}장에서 찾았어요</span></div>`));
     if (!list.length) {
       body.append(el(`<p class="fs-note">${blur.level === 'strong' ? '많이 흐린 사진이 없어요. ‘조금 흐린 것도’를 눌러 보세요.' : '흐린 사진이 없어요.'}</p>`));
       setBar(`<button type="button" class="small-button fs-main" id="blurAgain">다시 찾기</button>`).querySelector('#blurAgain').onclick = findBlur;
@@ -435,13 +435,13 @@
   function renderGroups(body, st) {
     const c = COPY[st.mode];
     if (!st.groups) {
-      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#${c.badge}"/></svg></div><h3>${c.title}</h3><p>${c.intro(RECENT.toLocaleString())}</p></div>`));
+      body.append(el(`<div class="fs-empty"><div class="fs-badge"><svg><use href="#${c.badge}"/></svg></div><h3>${c.title}</h3><p>${c.intro(RECENT.toLocaleString('en-US'))}</p></div>`));
       setBar(`<button type="button" class="primary fs-main" id="grpGo">${c.title}</button>`).querySelector('#grpGo').onclick = () => findGroups(st);
       return;
     }
     const groups = st.groups;
     const extra = groups.reduce((s, g) => s + g.items.length - 1, 0);
-    body.append(el(`<div class="fs-summary"><strong>${groups.length}묶음 · ${extra}장</strong><span>최근 ${st.scanned.toLocaleString()}장에서 찾았어요</span></div>`));
+    body.append(el(`<div class="fs-summary"><strong>${groups.length}묶음 · ${extra}장</strong><span>최근 ${st.scanned.toLocaleString('en-US')}장에서 찾았어요</span></div>`));
     if (!groups.length) { body.append(el(`<p class="fs-note">${c.none}</p>`)); setBar(`<button type="button" class="small-button fs-main" id="grpAgain">다시 찾기</button>`).querySelector('#grpAgain').onclick = () => findGroups(st); return; }
     body.append(el(`<p class="fs-note">${c.star}</p>`));
     for (const g of groups) {

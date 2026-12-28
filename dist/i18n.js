@@ -49,7 +49,22 @@
     const lead = text.match(/^\s*/)[0], tail = text.match(/\s*$/)[0];
     const t = text.trim();
     if (!t || !HANGUL.test(t)) return text;
-    return lead + core(t) + tail;
+    return lead + one(core(t)) + tail;
+  }
+  // 숫자 1 뒤 복수형 고치기("1 photos" → "1 photo"). 규칙 하나로 여러 숫자를 받는 문장이 많아서 결과에서 바꾼다.
+  const ONE = {
+    en: 'photos:photo videos:video months:month years:year pages:page faces:face days:day stickers:sticker periods:period groups:group tries:try cleanups:cleanup minutes:minute',
+    es: 'fotos:foto páginas:página días:día videos:video meses:mes años:año caras:cara minutos:minuto periodos:periodo grupos:grupo intentos:intento limpiezas:limpieza',
+    pt: 'fotos:foto páginas:página dias:dia vídeos:vídeo meses:mês anos:ano rostos:rosto minutos:minuto períodos:período grupos:grupo tentativas:tentativa limpezas:limpeza figurinhas:figurinha',
+    de: 'Fotos:Foto Seiten:Seite Videos:Video Tage:Tag Monate:Monat Jahre:Jahr Jahren:Jahr Gesichter:Gesicht Zeiträumen:Zeitraum Minuten:Minute',
+    fr: 'photos:photo pages:page jours:jour vidéos:vidéo ans:an visages:visage stickers:sticker périodes:période groupes:groupe essais:essai nettoyages:nettoyage minutes:minute',
+  };
+  const ONE_MAP = {};
+  for (const [c, list] of Object.entries(ONE)) ONE_MAP[c] = Object.fromEntries(list.split(' ').map(x => x.split(':')));
+  function one(s) {
+    const maps = [ONE_MAP[lang], lang === 'en' ? null : ONE_MAP.en].filter(Boolean);
+    if (!maps.length || !/(^|[^\d.,:\/])1 /.test(s)) return s;
+    return s.replace(/(^|[^\d.,:\/])1 (\p{L}+)(?![\p{L}\d])/gu, (m, pre, w) => { for (const M of maps) if (M[w]) return pre + '1 ' + M[w]; return m; });
   }
   function core(t) { return coreIn(D, t); }
   function coreIn(X, t) {
@@ -183,5 +198,18 @@
     apply();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
-  window.PhotoSokLang = Object.freeze({ get: () => lang, set, list: () => LANGS.map(l => l.code), t: s => lang === 'ko' ? s : tr(s) });
+  // 앱이 만드는 파일 이름(사진집사_…, _꾸미기 …)은 한국어가 아닐 때 영어로. 사용자가 고른 원래 파일 이름은 그대로 둔다.
+  const FILE_WORDS = [
+    [/(\d+)장\.zip$/, '$1_photos.zip'], [/사진집사/g, 'PhotoButler'], [/_샘플서류_/g, '_sample_doc_'], [/_샘플_풍경/g, '_sample'], [/_규격/g, '_size'],
+    [/_꾸미기/g, '_decorated'], [/_보정/g, '_fixed'], [/_흰배경/g, '_white_bg'], [/_배경/g, '_bg'], [/_가림/g, '_hidden'],
+    [/_인화용/g, '_print'], [/_선명/g, '_sharp'], [/_스티커/g, '_sticker'], [/_글씨/g, '_text'], [/_촬영/g, '_camera'], [/_파일/g, '_file'],
+  ];
+  function fileName(name) {
+    if (lang === 'ko' || !name) return name;
+    let out = String(name);
+    for (const [re, rep] of FILE_WORDS) out = out.replace(re, rep);
+    return out;
+  }
+  window.PhotoSokLang = Object.freeze({ get: () => lang, set, list: () => LANGS.map(l => l.code), t: s => lang === 'ko' ? s : tr(s), fileName });
+  window.photoSokFileName = n => fileName(n);
 })();

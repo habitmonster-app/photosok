@@ -15,6 +15,7 @@
   });
 
   async function upload(blob, name) {
+    name = (window.photoSokFileName||(n=>n))(name);
     const id = bridge.begin(name, blob.type || '');
     for (let offset = 0; offset < blob.size; offset += CHUNK) {
       const ok = bridge.append(id, await toBase64(blob.slice(offset, offset + CHUNK)));

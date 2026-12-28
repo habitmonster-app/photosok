@@ -128,7 +128,7 @@
       q('.de-shade').setAttribute('d', `M0,0 H${canvas.width} V${canvas.height} H0 Z M${points.map(p => `${p.x},${p.y}`).join(' L')} Z`);
       dialog.querySelectorAll('.de-handle').forEach((button, i) => { button.style.left = `${points[i].x / (canvas.width - 1) * 100}%`; button.style.top = `${points[i].y / (canvas.height - 1) * 100}%`; button.setAttribute('aria-label', `${i + 1} ${CORNERS[i]} 모서리, 가로 ${Math.round(points[i].x / (canvas.width - 1) * 100)}%, 세로 ${Math.round(points[i].y / (canvas.height - 1) * 100)}%. 방향키로 이동`); });
       const size = outputSize(points);
-      q('.de-dimensions').textContent = `예상 결과 ${size.width.toLocaleString()} × ${size.height.toLocaleString()}px`;
+      q('.de-dimensions').textContent = `예상 결과 ${size.width.toLocaleString('en-US')} × ${size.height.toLocaleString('en-US')}px`;
     }
     function move(index, x, y) {
       if (working || finished || previewShown) return;

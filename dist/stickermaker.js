@@ -156,7 +156,7 @@
       return;
     }
     const d = new Date(), p = n => String(n).padStart(2, '0');
-    const name = `사진집사_스티커_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}.png`;
+    const name = (window.photoSokFileName||(n=>n))(`사진집사_스티커_${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}.png`);
     const r = await FileDelivery.save(blob, name);
     if (r.status === 'saved') toast(r.message || '투명 배경 스티커를 저장했어요.');
     else if (r.status === 'failed') toast(r.message || '저장하지 못했어요. 다시 시도해주세요.', true);

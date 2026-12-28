@@ -54,8 +54,8 @@ class StorageWidget : AppWidgetProvider() {
             val streak = if (last == today || last == yesterday) p.getInt("dailyStreak", 0) else 0
             val dailyDone = p.getString("dailyDone", "") == today
             val dailyText = when {
-                dailyDone -> context.getString(R.string.widget_daily_done, streak)
-                streak > 0 -> context.getString(R.string.widget_daily_streak, streak)
+                dailyDone -> context.resources.getQuantityString(R.plurals.widget_daily_done, streak, streak)
+                streak > 0 -> context.resources.getQuantityString(R.plurals.widget_daily_streak, streak, streak)
                 else -> context.getString(R.string.widget_daily)
             }
             val openDaily = Intent(context, MainActivity::class.java).setAction(Weekly.ACTION_OPEN_DAILY)

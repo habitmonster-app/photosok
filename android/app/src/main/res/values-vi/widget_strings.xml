@@ -9,8 +9,12 @@
     <string name="widget_desc">Xem dung lượng còn trống trên điện thoại. Chạm để giải phóng dung lượng.</string>
     <!-- 1.35 오늘의 정리 단추 · 주간 알림 -->
     <string name="widget_daily">Dọn 5 phút hôm nay ›</string>
-    <string name="widget_daily_streak">Chuỗi %1$d ngày ›</string>
-    <string name="widget_daily_done">Chuỗi %1$d ngày ✓</string>
+    <plurals name="widget_daily_streak">
+        <item quantity="other">Chuỗi %1$d ngày ›</item>
+    </plurals>
+    <plurals name="widget_daily_done">
+        <item quantity="other">Chuỗi %1$d ngày ✓</item>
+    </plurals>
     <string name="weekly_channel">Nhắc dọn ảnh hằng tuần</string>
     <string name="weekly_shots_title">Tuần này có thêm %1$d ảnh chụp màn hình</string>
     <string name="weekly_photos_title">Tuần này có thêm %1$d ảnh</string>

@@ -107,6 +107,9 @@ class MainActivity : Activity() {
     private lateinit var root: LinearLayout
     /** 앱이 직접 그리는 글자(저장 카드 등)의 언어. 웹 화면이 PhotoSokNative.setLang으로 알려 준다. 처음 값은 폰 언어. */
     @Volatile private var uiLang: String = phoneLang()
+    /** 갤러리 앨범·다운로드 폴더 이름. 한국어가 아닌 사람은 읽을 수 있게 영어 이름으로. */
+    private val albumName: String get() = if (uiLang == "ko") "사진집사" else "Photo Butler"
+
     /** 한국어면 ko, 아니면 영어 문장을 그 나라 말로(NativeL10n). {0}이 있으면 arg로 바꾼다. */
     private fun tr(ko: String, en: String, arg: String? = null): String {
         if (uiLang == "ko") return ko
@@ -343,7 +346,7 @@ class MainActivity : Activity() {
 
     private fun launchCamera(): Boolean {
         val dir = File(cacheDir, "camera").apply { mkdirs() }
-        val file = File(dir, "사진집사_촬영_${System.currentTimeMillis()}.jpg")
+        val file = File(dir, (if (uiLang == "ko") "사진집사_촬영_" else "PhotoButler_camera_") + "${System.currentTimeMillis()}.jpg")
         val uri = FileProvider.getUriForFile(this, "$packageName.files", file)
         cameraUri = uri
         val intent = Intent(MediaStore.ACTION_IMAGE_CAPTURE).apply {
@@ -444,12 +447,12 @@ class MainActivity : Activity() {
 
     // ---- 저장 / 공유 보내기 ----
     private fun safeName(name: String): String =
-        name.replace(Regex("[\\\\/:*?\"<>|\\u0000-\\u001f]"), "_").trim().ifEmpty { "사진집사_파일" }.take(120)
+        name.replace(Regex("[\\\\/:*?\"<>|\\u0000-\\u001f]"), "_").trim().ifEmpty { if (uiLang == "ko") "사진집사_파일" else "PhotoButler_file" }.take(120)
 
     /** 이미지 → 갤러리 '사진집사' 앨범, PDF·ZIP → 다운로드/사진집사 폴더 */
     private fun saveToDevice(file: File, mime: String): JSONObject {
         val isImage = mime.startsWith("image/")
-        val folder = if (isImage) Environment.DIRECTORY_PICTURES + "/사진집사" else Environment.DIRECTORY_DOWNLOADS + "/사진집사"
+        val folder = if (isImage) Environment.DIRECTORY_PICTURES + "/" + albumName else Environment.DIRECTORY_DOWNLOADS + "/" + albumName
         val collection = if (isImage) MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
                          else MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
         val values = ContentValues().apply {
@@ -465,7 +468,7 @@ class MainActivity : Activity() {
         } catch (e: Exception) {
             contentResolver.delete(uri, null, null); throw e
         }
-        val where = if (isImage) tr("갤러리의 '사진집사' 앨범", "the '사진집사' album in Gallery") else tr("'내 파일 → 다운로드 → 사진집사' 폴더", "My Files › Download › 사진집사")
+        val where = if (isImage) tr("갤러리의 '사진집사' 앨범", "the 'Photo Butler' album in Gallery") else tr("'내 파일 → 다운로드 → 사진집사' 폴더", "My Files › Download › Photo Butler")
         return JSONObject().put("status", "saved").put("where", where)
     }
 
@@ -658,7 +661,7 @@ class MainActivity : Activity() {
     /** 줄인 사진(file)을 원본(id)과 같은 앨범에 새 사진으로 넣는다. 찍은 날짜·사진 정보(EXIF)는 원본에서 옮긴다. */
     private fun storeReplacement(file: File, originalId: Long): JSONObject {
         val orig = android.content.ContentUris.withAppendedId(imagesUri, originalId)
-        var name = "photo.jpg"; var rel = Environment.DIRECTORY_PICTURES + "/사진집사/"; var taken = 0L
+        var name = "photo.jpg"; var rel = Environment.DIRECTORY_PICTURES + "/" + albumName + "/"; var taken = 0L
         contentResolver.query(orig, arrayOf(MediaStore.Images.Media.DISPLAY_NAME, MediaStore.Images.Media.RELATIVE_PATH, MediaStore.Images.Media.DATE_TAKEN), null, null, null)?.use { c ->
             if (c.moveToFirst()) {
                 name = c.getString(0) ?: name
@@ -1020,8 +1023,8 @@ class MainActivity : Activity() {
         fun videoCancel() { runOnUiThread { video.cancel() } }
 
         @JavascriptInterface
-        fun videoSave(): String = video.save(
-            tr("갤러리의 '사진집사' 앨범", "the '사진집사' album in Gallery"),
+        fun videoSave(): String = video.save(albumName,
+            tr("갤러리의 '사진집사' 앨범", "the 'Photo Butler' album in Gallery"),
             tr("저장하지 못했어요. 저장 공간을 확인하고 다시 시도해주세요.", "Couldn't save. Check your storage space and try again."))
 
         @JavascriptInterface
