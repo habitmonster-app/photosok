@@ -1401,3 +1401,41 @@
 1400|$1 / $2
 1401|$1 página(s) con baja resolución. Revisa el texto pequeño.
 1402|Página $1 del PDF original
+1403|Página PDF
+1404|Vista previa de la página PDF original
+1405|resultado con los ajustes anteriores
+1406|Lista de anexos
+1407|Lista de ejemplo de Photo Butler
+1408|Elemento
+1409|Revisión
+1410|Es un documento de ejemplo para probar funciones. No es un documento real.
+1411|Mi filtro $1
+1412|Corrigiendo vista previa $1%
+1413|Corrigiendo foto $1%
+1414|Revisa el archivo de foto n.º $1.
+1415|Ejemplo de Photo Butler · documento de prueba · $1 / $2
+1416|$1. Documento a preparar
+1417|Documento $1
+1418|Punto a revisar $1
+1419|Álbum de crecimiento
+1420|Foto HEIC lista
+1421|Revisando la foto HEIC
+1422|Foto HEIC abierta
+1423|Cargando el convertidor HEIC
+1424|Foto HEIC preparada a un tamaño procesable
+1425|Mi día
+1426|#díaadía
+1427|Sitio top
+1428|De viaje
+1429|♥ Precioso
+1430|Arrastra un recuadro sobre lo que quieras ocultar.
+1431|Vista previa del documento corregido
+1432|Aa
+1433|Elige las opciones
+1434|Revisa el resultado
+1435|JPG · el original no cambia
+1436|Elige fotos primero
+1437|Solo permitiste algunas fotos, así que buscamos solo entre ellas. Para ordenar todo, elige
+1438|Solo permitiste algunos videos, así que buscamos solo entre ellos. Para ordenar todo, elige
+1439|Foto seleccionada
+1440|Páginas → fotos

@@ -722,7 +722,7 @@
       dialog.querySelectorAll('[data-pack]').forEach(b => { const on = b.dataset.pack === id; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
       const box = $('decoEmojis'); box.replaceChildren(); box.classList.toggle('labels', id === 'label'); const art = ART.find(p => p.id === id); box.classList.toggle('mine', id === 'mine' || !!art);
       if (id === 'label') {
-        LABELS.forEach(l => { const b = document.createElement('button'); b.type = 'button'; b.textContent = l.text; b.className = 'label-chip fx-' + l.fx; b.onclick = () => add({ t: 'text', text: l.text, fx: l.fx, color: l.color, s: .075 }); box.append(b); });
+        LABELS.forEach(l => { const b = document.createElement('button'); b.type = 'button'; b.textContent = l.text; b.className = 'label-chip fx-' + l.fx; b.onclick = () => add({ t: 'text', text: window.PhotoSokLang ? PhotoSokLang.t(l.text) : l.text, fx: l.fx, color: l.color, s: .075 }); box.append(b); });
       } else if (art) {
         art.items.forEach(src => { const b = document.createElement('button'); b.type = 'button'; const img = document.createElement('img'); img.src = src; img.alt = art.name + ' 스티커'; img.loading = 'lazy'; b.append(img); b.onclick = async () => { await warmOne(src); session.lastArt = src; add({ t: 'art', src, s: .26 }); }; box.append(b); });
       } else if (id === 'mine') {

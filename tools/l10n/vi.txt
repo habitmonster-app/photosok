@@ -1401,3 +1401,41 @@
 1400|$1 / $2
 1401|$1 trang có độ phân giải thấp. Hãy kiểm tra chữ nhỏ.
 1402|Trang $1 của PDF gốc
+1403|Trang PDF
+1404|Xem trước trang PDF gốc
+1405|kết quả theo cài đặt trước
+1406|Danh sách tài liệu đính kèm
+1407|Danh sách mẫu Photo Butler
+1408|Mục
+1409|Kiểm tra
+1410|Đây là tài liệu mẫu để thử tính năng, không phải tài liệu thật.
+1411|Bộ lọc của tôi $1
+1412|Đang sửa bản xem trước $1%
+1413|Đang sửa ảnh $1%
+1414|Hãy kiểm tra tệp ảnh thứ $1.
+1415|Mẫu Photo Butler · tài liệu thử · $1 / $2
+1416|$1. Tài liệu cần chuẩn bị
+1417|Tài liệu $1
+1418|Mục cần kiểm tra $1
+1419|Album lớn lên của bé
+1420|Ảnh HEIC đã sẵn sàng
+1421|Đang kiểm tra ảnh HEIC
+1422|Đã mở ảnh HEIC
+1423|Đang tải công cụ chuyển HEIC
+1424|Đã chuẩn bị ảnh HEIC ở kích thước xử lý được
+1425|Nhật ký hôm nay
+1426|#hằngngày
+1427|Quán ngon
+1428|Đang du lịch
+1429|♥ Quý giá
+1430|Kéo một ô vuông lên chỗ muốn che.
+1431|Xem trước tài liệu đã sửa
+1432|Aa
+1433|Chọn tùy chọn lưu
+1434|Xem kết quả
+1435|JPG · ảnh gốc giữ nguyên
+1436|Hãy chọn ảnh trước
+1437|Bạn mới cho phép một số ảnh nên chỉ tìm trong các ảnh đó. Để dọn tất cả, hãy chọn
+1438|Bạn mới cho phép một số video nên chỉ tìm trong các video đó. Để dọn tất cả, hãy chọn
+1439|Ảnh đã chọn
+1440|Trang → ảnh

@@ -236,7 +236,7 @@ window.PhotoSokBack = () => {
   $('sendFeedback')?.addEventListener('click', () => {
     window.PhotoSokStats?.log('feedback_open', {});
     const device = call('deviceInfo') || navigator.userAgent.slice(0, 120);
-    const subject = `[사진집사] ${t('의견')} (v${version()})`;
+    const subject = `[${(window.PhotoSokLang?.get?.() || 'ko') === 'ko' ? '사진집사' : 'Photo Butler'}] ${t('의견')} (v${version()})`;
     const body = `${t('불편한 점이나 원하는 기능을 적어 주세요. 화면을 캡처해 붙여 주시면 더 빨리 고칠 수 있어요.')}\n\n\n\n---\n${t('앱 버전')}: ${version()}\n${t('휴대폰')}: ${device}\n${t('언어')}: ${window.PhotoSokLang?.get?.() || 'ko'}`;
     location.href = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });

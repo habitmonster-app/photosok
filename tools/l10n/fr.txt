@@ -1401,3 +1401,41 @@
 1400|$1 / $2
 1401|$1 page(s) en basse résolution. Vérifiez les petits textes.
 1402|Page $1 du PDF d'origine
+1403|Page PDF
+1404|Aperçu de la page PDF d'origine
+1405|résultat avec les réglages précédents
+1406|Liste des pièces jointes
+1407|Liste d'exemple Photo Butler
+1408|Élément
+1409|Vérification
+1410|Ceci est un document d'exemple pour essayer les fonctions. Ce n'est pas un vrai document.
+1411|Mon filtre $1
+1412|Correction de l'aperçu $1 %
+1413|Correction de la photo $1 %
+1414|Vérifiez le fichier photo n° $1.
+1415|Exemple Photo Butler · document de test · $1 / $2
+1416|$1. Pièce à préparer
+1417|Pièce $1
+1418|Point à vérifier $1
+1419|Album de croissance
+1420|Photo HEIC prête
+1421|Vérification de la photo HEIC
+1422|Photo HEIC ouverte
+1423|Chargement du convertisseur HEIC
+1424|Photo HEIC préparée à une taille traitable
+1425|Mon jour
+1426|#quotidien
+1427|Bonne adresse
+1428|En voyage
+1429|♥ Précieux
+1430|Tracez un rectangle sur ce que vous voulez masquer.
+1431|Aperçu du document corrigé
+1432|Aa
+1433|Choisir les options
+1434|Vérifier le résultat
+1435|JPG · l'original reste intact
+1436|Choisissez d'abord des photos
+1437|Seules certaines photos sont autorisées, nous cherchons donc uniquement parmi elles. Pour tout ranger, choisissez
+1438|Seules certaines vidéos sont autorisées, nous cherchons donc uniquement parmi elles. Pour tout ranger, choisissez
+1439|Photo sélectionnée
+1440|Pages → photos

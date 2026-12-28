@@ -1401,3 +1401,41 @@
 1400|$1 / $2
 1401|$1 halaman beresolusi rendah. Periksa teks kecil.
 1402|Halaman $1 dari PDF asli
+1403|Halaman PDF
+1404|Pratinjau halaman PDF asli
+1405|hasil pengaturan sebelumnya
+1406|Daftar lampiran
+1407|Daftar contoh Photo Butler
+1408|Item
+1409|Periksa
+1410|Ini dokumen contoh untuk mencoba fitur. Bukan dokumen asli.
+1411|Filter saya $1
+1412|Memperbaiki pratinjau $1%
+1413|Memperbaiki foto $1%
+1414|Periksa file foto ke-$1.
+1415|Contoh Photo Butler · dokumen uji · $1 / $2
+1416|$1. Dokumen yang disiapkan
+1417|Dokumen $1
+1418|Hal yang diperiksa $1
+1419|Album tumbuh kembang anak
+1420|Foto HEIC siap
+1421|Memeriksa foto HEIC
+1422|Foto HEIC dibuka
+1423|Memuat pengonversi HEIC
+1424|Foto HEIC disiapkan dalam ukuran yang bisa diproses
+1425|Catatan hari ini
+1426|#keseharian
+1427|Tempat enak
+1428|Lagi liburan
+1429|♥ Berharga
+1430|Seret kotak di atas bagian yang ingin disembunyikan.
+1431|Pratinjau hasil perbaikan dokumen
+1432|Aa
+1433|Pilih opsi simpan
+1434|Periksa hasil
+1435|JPG · file asli tetap utuh
+1436|Pilih foto dulu
+1437|Hanya sebagian foto yang diizinkan, jadi kami hanya mencari di situ. Untuk merapikan semuanya, pilih
+1438|Hanya sebagian video yang diizinkan, jadi kami hanya mencari di situ. Untuk merapikan semuanya, pilih
+1439|Foto terpilih
+1440|Halaman → foto

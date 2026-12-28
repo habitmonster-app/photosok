@@ -1401,3 +1401,41 @@
 1400|$1 / $2
 1401|Low save resolution on $1 page(s). Please check small text.
 1402|Original PDF page $1
+1403|PDF page
+1404|Original PDF page preview
+1405|result from previous settings
+1406|Attachment checklist
+1407|Photo Butler sample list
+1408|Item
+1409|Check
+1410|This is a sample document for trying features. It is not a real document.
+1411|My filter $1
+1412|Fixing preview $1%
+1413|Fixing photo $1%
+1414|Please check photo file #$1.
+1415|Photo Butler sample · not a real document · $1 / $2
+1416|$1. Item to prepare
+1417|Document $1
+1418|Check item $1
+1419|Child growth album
+1420|HEIC photo ready
+1421|Checking the HEIC photo
+1422|Opened the HEIC photo
+1423|Loading the HEIC converter
+1424|Prepared the HEIC photo at a size we can process
+1425|Today's log
+1426|#daily
+1427|Must-try spot
+1428|On a trip
+1429|♥ Precious
+1430|Drag a box over what you want to hide.
+1431|Document fix preview
+1432|Aa
+1433|Choose save options
+1434|Check the result
+1435|JPG · originals untouched
+1436|Choose photos first
+1437|Only some photos are allowed, so we only search those. To clean up everything, choose
+1438|Only some videos are allowed, so we only search those. To clean up everything, choose
+1439|Selected photo
+1440|Pages → photos

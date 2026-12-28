@@ -88,7 +88,7 @@
       ctx.strokeStyle = 'rgba(80,170,255,.9)'; ctx.lineWidth = Math.max(1.5, w / 220); ctx.setLineDash([w / 40, w / 60]);
       line(w * .22, y1, w * .78, y1); line(w * .3, y2, w * .7, y2);
       ctx.setLineDash([]); ctx.fillStyle = 'rgba(80,170,255,.95)'; ctx.font = `600 ${Math.round(w / 26)}px sans-serif`;
-      ctx.fillText('정수리', w * .79, y1 + w / 80); ctx.fillText('턱', w * .71, y2 + w / 80);
+      const tt = v => (window.PhotoSokLang ? PhotoSokLang.t(v) : v); ctx.fillText(tt('정수리'), w * .79, y1 + w / 80); ctx.fillText(tt('턱'), w * .71, y2 + w / 80);
     }
     ctx.restore();
     if (session.face) { const r = PhotoSokID.check(session.face, session.w, session.h, PhotoSokID.currentHead(), session.crop); $('cropFace').hidden = false; $('cropFace').textContent = r.note; $('cropFace').classList.toggle('warn', !r.ok); }

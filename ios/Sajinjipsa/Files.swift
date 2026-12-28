@@ -14,7 +14,7 @@ enum Files {
     static func safeName(_ name: String) -> String {
         let bad = CharacterSet(charactersIn: "\\/:*?\"<>|").union(.controlCharacters)
         let cleaned = name.components(separatedBy: bad).joined(separator: "_").trimmingCharacters(in: .whitespacesAndNewlines)
-        return String((cleaned.isEmpty ? "사진집사_파일" : cleaned).prefix(120))
+        return String((cleaned.isEmpty ? (Lang.current == "ko" ? "사진집사_파일" : "PhotoButler_file") : cleaned).prefix(120))
     }
 
     static func begin(name: String) -> String {

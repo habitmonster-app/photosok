@@ -1401,3 +1401,41 @@
 1400|$1 / $2
 1401|$1 Seite(n) mit niedriger Auflösung. Prüfe kleine Schrift.
 1402|Seite $1 des Original-PDFs
+1403|PDF-Seite
+1404|Vorschau der Original-PDF-Seite
+1405|Ergebnis mit vorherigen Einstellungen
+1406|Anlagen-Checkliste
+1407|Photo Butler Beispielliste
+1408|Punkt
+1409|Prüfung
+1410|Dies ist ein Beispieldokument zum Ausprobieren. Es ist kein echtes Dokument.
+1411|Mein Filter $1
+1412|Vorschau wird korrigiert $1 %
+1413|Foto wird korrigiert $1 %
+1414|Prüfe Fotodatei Nr. $1.
+1415|Photo Butler Beispiel · Testdokument · $1 / $2
+1416|$1. Vorzubereitende Unterlage
+1417|Unterlage $1
+1418|Prüfpunkt $1
+1419|Wachstumsalbum
+1420|HEIC-Foto bereit
+1421|HEIC-Foto wird geprüft
+1422|HEIC-Foto geöffnet
+1423|HEIC-Konverter wird geladen
+1424|HEIC-Foto auf verarbeitbare Größe gebracht
+1425|Mein Tag
+1426|#Alltag
+1427|Top-Lokal
+1428|Unterwegs
+1429|♥ Kostbar
+1430|Ziehe ein Rechteck über das, was du verbergen willst.
+1431|Vorschau des korrigierten Dokuments
+1432|Aa
+1433|Optionen wählen
+1434|Ergebnis prüfen
+1435|JPG · Original bleibt unverändert
+1436|Wähle zuerst Fotos
+1437|Nur einige Fotos sind freigegeben, daher suchen wir nur darin. Um alles aufzuräumen, wähle
+1438|Nur einige Videos sind freigegeben, daher suchen wir nur darin. Um alles aufzuräumen, wähle
+1439|Ausgewähltes Foto
+1440|Seiten → Fotos
