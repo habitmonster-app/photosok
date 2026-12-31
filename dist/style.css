@@ -1252,3 +1252,8 @@ body[data-screen="work"] .cb-goal, body[data-screen="work"] .cb-bank { display: 
 details[open] > summary > span, .custom-toggle[aria-expanded="true"] > span { transform: rotate(180deg); }
 .faq { margin-top: 10px; padding: 0 16px; border: 0; border-radius: 18px; background: var(--panel); }
 .faq summary { font-weight: 600; }
+
+/* 1.40: 아랍어(오른쪽→왼쪽)에서 뒤로·넘어가기·전후 화살표 방향을 뒤집는다. */
+[dir="rtl"] svg:has(> use[href="#i-back"]),
+[dir="rtl"] svg:has(> use[href="#i-chev"]),
+[dir="rtl"] svg:has(> use[href="#i-arrow"]) { transform: scaleX(-1); }
