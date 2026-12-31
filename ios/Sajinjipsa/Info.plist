@@ -52,6 +52,8 @@
 	<string>공간 확보와 오늘의 정리에서 큰 사진·똑같은 사진·스크린샷을 찾을 때 사진 보관함을 살펴봐요. 사진은 휴대폰 밖으로 보내지 않아요.</string>
 	<key>NSUserTrackingUsageDescription</key>
 	<string>허용하면 관심사에 맞는 광고가 나와요. 허용하지 않아도 앱의 모든 기능을 똑같이 쓸 수 있어요.</string>
+	<key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
+	<true/>
 	<key>PSAdBanner</key>
 	<string>$(ADMOB_BANNER)</string>
 	<key>PSAdNative</key>
