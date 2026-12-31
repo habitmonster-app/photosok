@@ -37,12 +37,15 @@ targets:
     platform: iOS
     sources:
       - path: Sajinjipsa
+        excludes: ["*.entitlements"]
       - path: www
         type: folder
         buildPhase: resources
     dependencies:
       # 홈 화면 위젯(남은 저장공간). 앱 안에 함께 들어간다.
       - target: SajinjipsaWidget
+      # 사진 앱 등에서 "공유 → 사진집사" (1.37). 앱 그룹으로 파일을 넘긴다.
+      - target: SajinjipsaShare
       - package: GoogleMobileAds
       - package: GoogleUMP
         product: GoogleUserMessagingPlatform
@@ -53,6 +56,8 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.habitmonster.photosok
         PRODUCT_NAME: Sajinjipsa
         INFOPLIST_FILE: Sajinjipsa/Info.plist
+        # 앱 그룹(group.com.habitmonster.photosok): 공유 확장이 받은 파일을 앱이 가져간다.
+        CODE_SIGN_ENTITLEMENTS: Sajinjipsa/Sajinjipsa.entitlements
         # 아이폰 + 아이패드(1,2). 아이패드 지원으로 출시했으므로 빼면 안 된다(애플이 축소를 막음).
         TARGETED_DEVICE_FAMILY: "1,2"
       # 애드몹: 테스트(Debug)는 구글 테스트 광고, 출시(Release)는 실제 ID(비밀값 아님).
@@ -79,6 +84,23 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.habitmonster.photosok.StorageWidget
         PRODUCT_NAME: SajinjipsaWidget
         INFOPLIST_FILE: StorageWidget/Info.plist
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"]
+
+  # 공유 확장(1.37). 번들 ID는 앱 ID 뒤에 .Share. 앱 그룹이 필요하다(애플 개발자 사이트에서 켜고 프로필을 새로 만들어야 함).
+  SajinjipsaShare:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ShareExtension
+        excludes: ["*.entitlements"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.habitmonster.photosok.Share
+        PRODUCT_NAME: SajinjipsaShare
+        INFOPLIST_FILE: ShareExtension/Info.plist
+        CODE_SIGN_ENTITLEMENTS: ShareExtension/ShareExtension.entitlements
         TARGETED_DEVICE_FAMILY: "1,2"
         SKIP_INSTALL: YES
         LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks"]

@@ -75,6 +75,17 @@ final class VideoShrink: NSObject, PHPickerViewControllerDelegate {
         }
     }
 
+    /// 다른 앱에서 "공유 → 사진집사"로 받은 동영상(앱 그룹 폴더에서 옮겨 온 파일).
+    func receive(file: URL) {
+        emit("onLoading()")
+        let dir = root.appendingPathComponent("src", isDirectory: true)
+        try? FileManager.default.removeItem(at: dir)
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let dest = dir.appendingPathComponent(Files.safeName(file.lastPathComponent.replacingOccurrences(of: #"^\d+_"#, with: "", options: .regularExpression)))
+        do { try FileManager.default.moveItem(at: file, to: dest) } catch { emit("onError('read')"); return }
+        Task { await probe(dest) }
+    }
+
     private func probe(_ url: URL) async {
         do {
             let asset = AVURLAsset(url: url)
